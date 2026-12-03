@@ -11,6 +11,9 @@ on:
         description: 'Run ID of the reviewed-preview to publish'
         type: string
 
+  schedule:
+    - cron: '7,37 * * * *'
+
 permissions:
   contents: read
 concurrency:
@@ -19,7 +22,7 @@ concurrency:
 
 jobs:
   render:
-    if: (github.event_name == 'workflow_dispatch' && (inputs.mode == 'preview' || inputs.mode == 'reviewed-preview' || inputs.mode == 'queue-preview' || inputs.mode == 'queue-audit' || (inputs.mode == 'queue-publish' && vars.SPACE_GITHUB_AUTO == 'true') || (inputs.mode == 'reviewed-publish' && vars.SPACE_REVIEWED_SHA256 != ''))) || (vars.SPACE_CF_FREE_CONFIRMED == 'true' && ((github.event_name == 'workflow_dispatch' && (inputs.mode == 'publish' || inputs.mode == 'dry-run'))))
+    if: (github.event_name == 'workflow_dispatch' && (inputs.mode == 'preview' || inputs.mode == 'reviewed-preview' || inputs.mode == 'queue-preview' || inputs.mode == 'queue-audit' || (inputs.mode == 'queue-publish' && vars.SPACE_GITHUB_AUTO == 'true') || (inputs.mode == 'reviewed-publish' && vars.SPACE_REVIEWED_SHA256 != ''))) || (github.event_name == 'schedule' && vars.SPACE_GITHUB_AUTO == 'true' && vars.SPACE_CF_CRON_ACTIVE != 'true') || (vars.SPACE_CF_FREE_CONFIRMED == 'true' && ((github.event_name == 'workflow_dispatch' && (inputs.mode == 'publish' || inputs.mode == 'dry-run'))))
     permissions:
       contents: read
       actions: read
@@ -31,7 +34,7 @@ jobs:
           persist-credentials: false
       - name: Check whether a reviewed story is due
         id: queue
-        if: vars.SPACE_GITHUB_AUTO == 'true' && inputs.mode == 'queue-publish'
+        if: vars.SPACE_GITHUB_AUTO == 'true' && (github.event_name == 'schedule' || inputs.mode == 'queue-publish')
         env:
           SPACE_MODE: queue-check
           MATON_API_KEY: ${{ secrets.MATON_API_KEY }}
@@ -90,7 +93,7 @@ jobs:
       - name: Assemble VDstudio Short
         if: steps.queue.outputs.ready != 'false'
         env:
-          SPACE_MODE: ${{ inputs.mode }}
+          SPACE_MODE: ${{ github.event_name == 'schedule' && 'queue-publish' || inputs.mode }}
           SPACE_AI_URL: ${{ vars.SPACE_AI_URL }}
           SPACE_AI_KEY: ${{ secrets.SPACE_AI_KEY }}
           SPACE_APPROVED_SHA256: ${{ vars.SPACE_REVIEWED_SHA256 }}
