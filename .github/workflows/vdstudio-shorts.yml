@@ -23,7 +23,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: vdstudio-space-shorts
+  group: ${{ inputs.mode == 'queue-audit' && 'vdstudio-space-shorts-audit' || 'vdstudio-space-shorts' }}
   cancel-in-progress: false
 
 jobs:
