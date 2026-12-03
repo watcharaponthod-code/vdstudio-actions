@@ -11,7 +11,7 @@ export default {
         'Content-Type': 'application/json',
         'User-Agent': 'vdstudio-shorts-scheduler',
       },
-      body: JSON.stringify({ ref: 'main', inputs: { mode: 'queue-publish' } }),
+      body: JSON.stringify({ ref: 'main', inputs: { mode: 'queue-publish', trigger: 'cloudflare' } }),
     });
     if (!response.ok) throw new Error('GitHub dispatch failed with HTTP ' + response.status);
     const run = response.status === 204 ? null : await response.json();

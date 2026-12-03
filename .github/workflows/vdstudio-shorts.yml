@@ -1,4 +1,5 @@
 name: VDstudio space Shorts
+run-name: "VDstudio Shorts${{ inputs.trigger == 'cloudflare' && ' / Cloudflare' || github.event_name == 'schedule' && ' / GitHub fallback' || '' }}"
 on:
   workflow_dispatch:
     inputs:
@@ -7,6 +8,11 @@ on:
         type: choice
         options: [preview, reviewed-preview, reviewed-publish, queue-preview, queue-audit, queue-publish, dry-run, publish]
         default: preview
+      trigger:
+        description: 'Where this dispatch originated'
+        type: choice
+        options: [manual, cloudflare]
+        default: manual
       reviewed_run_id:
         description: 'Run ID of the reviewed-preview to publish'
         type: string
@@ -22,7 +28,7 @@ concurrency:
 
 jobs:
   render:
-    if: (github.event_name == 'workflow_dispatch' && (inputs.mode == 'preview' || inputs.mode == 'reviewed-preview' || inputs.mode == 'queue-preview' || inputs.mode == 'queue-audit' || (inputs.mode == 'queue-publish' && vars.SPACE_GITHUB_AUTO == 'true') || (inputs.mode == 'reviewed-publish' && vars.SPACE_REVIEWED_SHA256 != ''))) || (github.event_name == 'schedule' && vars.SPACE_GITHUB_AUTO == 'true' && vars.SPACE_CF_CRON_ACTIVE != 'true') || (vars.SPACE_CF_FREE_CONFIRMED == 'true' && ((github.event_name == 'workflow_dispatch' && (inputs.mode == 'publish' || inputs.mode == 'dry-run'))))
+    if: (github.event_name == 'workflow_dispatch' && (inputs.mode == 'preview' || inputs.mode == 'reviewed-preview' || inputs.mode == 'queue-preview' || inputs.mode == 'queue-audit' || (inputs.mode == 'queue-publish' && vars.SPACE_GITHUB_AUTO == 'true') || (inputs.mode == 'reviewed-publish' && vars.SPACE_REVIEWED_SHA256 != ''))) || (github.event_name == 'schedule' && vars.SPACE_GITHUB_AUTO == 'true') || (vars.SPACE_CF_FREE_CONFIRMED == 'true' && ((github.event_name == 'workflow_dispatch' && (inputs.mode == 'publish' || inputs.mode == 'dry-run'))))
     permissions:
       contents: read
       actions: read
@@ -32,16 +38,29 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - name: Check whether Cloudflare already handled this interval
+        id: fallback
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cutoff=$(date -u -d '28 minutes ago' +%s)
+          cloudflare_run=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/vdstudio-shorts.yml/runs?event=workflow_dispatch&per_page=10" |
+            jq --argjson cutoff "$cutoff" 'any(.workflow_runs[];
+              .display_title == "VDstudio Shorts / Cloudflare" and
+              (.created_at | fromdateiso8601) >= $cutoff and
+              (.status != "completed" or .conclusion == "success"))')
+          echo "handled=$cloudflare_run" >> "$GITHUB_OUTPUT"
       - name: Check whether a reviewed story is due
         id: queue
-        if: vars.SPACE_GITHUB_AUTO == 'true' && (github.event_name == 'schedule' || inputs.mode == 'queue-publish')
+        if: vars.SPACE_GITHUB_AUTO == 'true' && steps.fallback.outputs.handled != 'true' && (github.event_name == 'schedule' || inputs.mode == 'queue-publish')
         env:
           SPACE_MODE: queue-check
           MATON_API_KEY: ${{ secrets.MATON_API_KEY }}
           MATON_VD_CONNECTION: ${{ secrets.MATON_VD_CONNECTION }}
         run: python3 -u space_shorts/render.py
       - name: Check media tools
-        if: steps.queue.outputs.ready != 'false'
+        if: steps.fallback.outputs.handled != 'true' && steps.queue.outputs.ready != 'false'
         run: |
           if ! command -v ffmpeg || ! command -v ffprobe; then
             tools="$RUNNER_TEMP/vdstudio-ffmpeg"
@@ -91,7 +110,7 @@ jobs:
           echo "SPACE_NARRATOR_PY=$RUNNER_TEMP/space-voice/bin/python" >> "$GITHUB_ENV"
           echo "SPACE_VOICE_DIR=$voice_dir" >> "$GITHUB_ENV"
       - name: Assemble VDstudio Short
-        if: steps.queue.outputs.ready != 'false'
+        if: steps.fallback.outputs.handled != 'true' && steps.queue.outputs.ready != 'false'
         env:
           SPACE_MODE: ${{ github.event_name == 'schedule' && 'queue-publish' || inputs.mode }}
           SPACE_AI_URL: ${{ vars.SPACE_AI_URL }}
