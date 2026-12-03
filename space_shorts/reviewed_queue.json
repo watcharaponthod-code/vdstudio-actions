@@ -187,38 +187,38 @@
       {
         "asset_id": "lava-pillow-shell-cam1",
         "in_point": 7,
-        "caption": "THOSE ROCKS WERE ONCE LAVA",
-        "voice": "Look closely at those rounded shapes on the ocean floor. They are solid rock now, but each one started as a hot blob of lava."
+        "caption": "WHY DID LAVA PUFF UP?",
+        "voice": "That rock looks inflated. It started as molten lava, so how did it end up in a pile of pillows on the ocean floor?"
       },
       {
         "asset_id": "lava-pillow-shell-cam2",
         "in_point": 0,
-        "caption": "LAVA MOVES BEFORE IT COOLS",
-        "voice": "To see why, look at molten rock on land first. The bright surface keeps moving while darker areas begin to cool and form a crust."
+        "caption": "ON LAND IT SPREADS",
+        "voice": "On land, look how easily the glowing stuff spreads. The dark patches are cooling, but plenty of hot lava can still move around them."
       },
       {
         "asset_id": "lava-pillow-shell-cam1",
         "in_point": 17,
-        "caption": "COLD WATER CHANGES THE SHAPE",
-        "voice": "Underwater, cold water takes heat from the outside quickly. That forms a skin around the lava while the material inside can still move and push outward."
+        "caption": "THE OCEAN HARDENS THE OUTSIDE",
+        "voice": "Give that same lava a blast of cold seawater and the outside goes stiff fast. The middle, though, can still be hot enough to flow."
       },
       {
         "asset_id": "lava-pillow-shell-cam3",
         "in_point": 6,
-        "caption": "THE SURFACE COOLS FIRST",
-        "voice": "This view on land shows you how freely the hot rock can move before it cools. Underwater, the early skin helps keep each new lobe rounded."
+        "caption": "THE MIDDLE IS STILL MOVING",
+        "voice": "That soft center is the part to watch. Fresh lava pushing from behind can stretch the skin for a moment before it cools all the way."
       },
       {
         "asset_id": "lava-pillow-shell-cam1",
         "in_point": 27,
-        "caption": "NEW PILLOWS KEEP GROWING",
-        "voice": "Hot lava can break through where the crust is weak. Another rounded lobe comes out, and when its outside cools, another pillow is left behind."
+        "caption": "IT BURSTS THROUGH A WEAK SPOT",
+        "voice": "If the pressure finds a weak spot, the skin splits. Another blob pushes out and gets its own shell. Then the whole thing happens again."
       },
       {
         "asset_id": "lava-pillow-shell-cam2",
         "in_point": 15,
-        "caption": "A CLUE TO A PAST ERUPTION",
-        "voice": "That is why the shapes matter. Long after the eruption ends, rounded rock like this can help geologists recognize lava that once flowed into water."
+        "caption": "THE SHAPE TELLS YOU WHERE",
+        "voice": "So those pillows are little snapshots of lava hardening underwater. Even after the water is gone, geologists can use the rock shape to tell where it flowed."
       }
     ]
   },
@@ -230,38 +230,38 @@
       {
         "asset_id": "deep-sea-dandelion-colony-cam1",
         "in_point": 11,
-        "caption": "THE FLOWER THAT IS ALIVE",
-        "voice": "This looks like a little orange flower growing on a rock. But the camera is deep in the ocean, and this is an animal colony."
+        "caption": "WHAT'S HOLDING THIS FLOWER DOWN?",
+        "voice": "That orange flower has no roots. So what are all those threads doing around it, hundreds of meters below the surface of the ocean?"
       },
       {
         "asset_id": "deep-sea-dandelion-colony-cam2",
         "in_point": 21,
-        "caption": "LOOK BEYOND THE ORANGE CENTER",
-        "voice": "The researchers found this other one in the North Atlantic. You can see a web of fine threads stretching far past the bright center."
+        "caption": "THE THREADS GO PAST IT",
+        "voice": "Watch where they lead. In this North Atlantic dive, some run clear past the orange center. The interesting part is where the others end up."
       },
       {
         "asset_id": "deep-sea-dandelion-colony-cam3",
         "in_point": 7,
-        "caption": "SOME COLONIES DRIFT",
-        "voice": "Siphonophores are made up of small connected animals. Some colonies float through open water, like this one, with different parts that handle different jobs."
+        "caption": "ONE BODY, A TEAM OF ANIMALS",
+        "voice": "It's a siphonophore. Think of it as a group of tiny animals physically joined together. Different members of the group handle different jobs."
       },
       {
         "asset_id": "deep-sea-dandelion-colony-cam2",
         "in_point": 42,
-        "caption": "THREADS HOLD IT IN PLACE",
-        "voice": "The dandelion kind does something unusual. Follow those threads out toward the edge. They help hold the colony in place right above the seafloor."
+        "caption": "THOSE THREADS ACT LIKE ANCHORS",
+        "voice": "Some relatives drift through open water. This kind does something different. The long threads attach to the ground and hold the colony in place."
       },
       {
         "asset_id": "deep-sea-dandelion-colony-cam1",
         "in_point": 25,
-        "caption": "THE SAME TRICK ON ANOTHER DIVE",
-        "voice": "This is a different dive in American Samoa. Here the camera shows how the colony attaches to rock on a deep slope with its tentacles."
+        "caption": "LOOK WHERE THEY TOUCH THE ROCK",
+        "voice": "You can see the trick again on another dive, this time off American Samoa. The colony sits above the slope while its tentacles grab the rock."
       },
       {
         "asset_id": "deep-sea-dandelion-colony-cam2",
         "in_point": 59,
-        "caption": "ONE SHAPE, MANY ANIMALS",
-        "voice": "So the flower shape is only what we see from a distance. Up close, it is many connected animals living together in one orange bundle."
+        "caption": "THE FLOWER IS A COLONY",
+        "voice": "So the part that looks like one flower is a team of animals, and the things doing the work of roots are actually their tentacles."
       }
     ]
   },
@@ -273,38 +273,38 @@
       {
         "asset_id": "glass-squid-transparent-cam1",
         "in_point": 18,
-        "caption": "THOSE EYES LOOK DISCONNECTED",
-        "voice": "At first you might see two eyes without a body. Then look between them and down. This is a glass squid, and much of it is transparent."
+        "caption": "FIND THE BODY BETWEEN THE EYES",
+        "voice": "See the two eyes? There's an entire squid attached to them. Give it a second and see if you can find where its body ends."
       },
       {
         "asset_id": "glass-squid-transparent-cam2",
         "in_point": 4,
-        "caption": "A ROBOT DIVE OFF ALASKA",
-        "voice": "The camera came from a research dive off Alaska. A remotely operated vehicle carried its own lights to a part of the ocean we rarely get to see."
+        "caption": "THE LIGHT CAME FROM A ROBOT",
+        "voice": "A dive robot filmed this off Alaska. It carried its own lights, which is handy when you're looking for something with a nearly invisible body."
       },
       {
         "asset_id": "glass-squid-transparent-cam1",
         "in_point": 32,
-        "caption": "ABOUT SEVEN HUNDRED METERS DOWN",
-        "voice": "This squid was filmed about seven hundred meters down. The transparent tissue makes much of its outline difficult to see, even when the camera is close."
+        "caption": "LOOK PAST THE BRIGHTEST PARTS",
+        "voice": "At about seven hundred meters down, the eyes stand out right away. The clear tissue barely separates itself from the water behind it."
       },
       {
         "asset_id": "glass-squid-transparent-cam3",
         "in_point": 42,
-        "caption": "A DIFFERENT SQUID",
-        "voice": "Compare that with a bigfin squid from a different dive. Here the sharp bends and long lines are what stand out, even when the body is small."
+        "caption": "A SQUID YOU CAN TRACE",
+        "voice": "Compare that with this bigfin squid from a different dive. Here, the long lines and elbow shapes practically show you where to look."
       },
       {
         "asset_id": "glass-squid-transparent-cam1",
         "in_point": 49,
-        "caption": "LOOK FOR THE EYES FIRST",
-        "voice": "Go back to the glass squid. Its eyes are easy to spot. Once you find them, follow the faint edges to see the rest of the animal."
+        "caption": "BACK TO THOSE TWO EYES",
+        "voice": "Now go back to the glass squid. Start at the eyes and trace down between them. There should be a faint edge just below."
       },
       {
         "asset_id": "glass-squid-transparent-cam2",
         "in_point": 30,
-        "caption": "THE BODY WAS THERE THE WHOLE TIME",
-        "voice": "Without that close view, it is easy to miss the body completely. The next time you see two floating eyes, look at the water around them."
+        "caption": "THE OUTLINE WAS THERE ALL ALONG",
+        "voice": "Once that edge clicks, you can see why it looked like two eyes floating on their own. Most of the animal was right there the whole time."
       }
     ]
   },
@@ -316,38 +316,38 @@
       {
         "asset_id": "auroras-jupiter-webb-cam1",
         "in_point": 0,
-        "caption": "JUPITER HAS ITS OWN NORTHERN LIGHTS",
-        "voice": "That bright ring is an aurora on Jupiter. The small view shows where it sits on the planet. The large view shows the same region in infrared."
+        "caption": "WHY DID JUPITER'S AURORA SHIFT?",
+        "voice": "That ring moves while Webb is watching it. What is changing up there, and how do you see it when the glow is in infrared?"
       },
       {
         "asset_id": "auroras-jupiter-webb-cam2",
         "in_point": 0,
-        "caption": "JUNO SAW THE OTHER POLE",
-        "voice": "Here is a different view from Juno, this time looking at the southern aurora. The colors are assigned so researchers can see patterns in the data."
+        "caption": "JUNO WATCHED THE OPPOSITE POLE",
+        "voice": "This is Juno's view from the other pole. The color helps you pick out details in the data, and it uses a different kind of light."
       },
       {
         "asset_id": "auroras-jupiter-webb-cam1",
         "in_point": 9,
-        "caption": "LIGHT FROM CHARGED HYDROGEN",
-        "voice": "Webb can pick out infrared light from a charged molecule made of three hydrogen atoms. That glow helps scientists see what is happening high above the clouds."
+        "caption": "WEBB PICKED UP CHARGED HYDROGEN",
+        "voice": "In Webb's observations, there's a useful clue. A charged molecule made of three hydrogen atoms emits infrared light high above Jupiter's visible clouds."
       },
       {
         "asset_id": "auroras-jupiter-webb-cam2",
         "in_point": 4,
-        "caption": "THE PATTERN CHANGES",
-        "voice": "The ring is not one fixed band. Bright areas appear in different parts of it. Different cameras and wavelengths can show different pieces of that changing pattern."
+        "caption": "THE BRIGHT SPOTS KEEP MOVING",
+        "voice": "Trace the brightest part of the ring. As it shifts, the patch you were following can fade while another one lights up somewhere else."
       },
       {
         "asset_id": "auroras-jupiter-webb-cam1",
         "in_point": 19,
-        "caption": "FASTER THAN EXPECTED",
-        "voice": "Watch the close view at the left as Webb runs through its observations. The glow changed more quickly than the people studying the planet initially expected."
+        "caption": "IT SHIFTED DURING THE OBSERVATION",
+        "voice": "The changes came quicker than scientists expected. That's the benefit of running these observations in sequence instead of looking at one bright picture."
       },
       {
         "asset_id": "auroras-jupiter-webb-cam2",
         "in_point": 7,
-        "caption": "THE COLORS HELP REVEAL THE STRUCTURE",
-        "voice": "These colors help make an invisible signal readable. They show where the aurora is bright, so scientists can compare different regions and see how its shape changes."
+        "caption": "THE RING IS MOTION MADE VISIBLE",
+        "voice": "The glow gives scientists a way to track where that hydrogen is lighting up. What looked like a solid ring is actually changing as you watch."
       }
     ]
   },
@@ -359,38 +359,38 @@
       {
         "asset_id": "mars-dust-devil-heard-cam1",
         "in_point": 4,
-        "caption": "A DUST DEVIL CROSSED THE ROVER",
-        "voice": "This is what a surprise on Mars looks like in the data. A small spinning column of dust passed over the Perseverance rover while its instruments were recording."
+        "caption": "WHAT HIT THE ROVER ON MARS?",
+        "voice": "Something passed right over the Mars rover. Its camera saw dust, but the microphone picked up a clue the pictures couldn't give you."
       },
       {
         "asset_id": "mars-dust-devil-heard-cam2",
         "in_point": 14,
-        "caption": "WHAT A DUST DEVIL LOOKS LIKE",
-        "voice": "This separate NASA visualization shows the shape of a Martian dust devil. Spinning air picks up loose grains, and those grains make the column visible."
+        "caption": "THIS IS HOW A DUST DEVIL FORMS",
+        "voice": "Picture a column of spinning air sweeping over dry ground. Once it lifts enough dust, you can see that column moving. This is NASA's illustration."
       },
       {
         "asset_id": "mars-dust-devil-heard-cam1",
         "in_point": 10,
-        "caption": "THE CAMERA WAS ONE CLUE",
-        "voice": "Back at the rover, the top panel shows what the navigation camera could see. The enhanced view below helps reveal the moving dust in the scene."
+        "caption": "THE ROVER SAW THE DUST MOVE",
+        "voice": "Now back to what Perseverance recorded. The upper panel is the navigation camera. The enhanced view below makes the moving dust easier to see."
       },
       {
         "asset_id": "mars-dust-devil-heard-cam3",
         "in_point": 78,
-        "caption": "A CAMERA CANNOT TELL YOU EVERYTHING",
-        "voice": "This earlier view from the landing cameras shows the dusty terrain from above. On the ground, the rover also had instruments that could record an encounter directly."
+        "caption": "LANDING CAMERAS SAW THE TERRAIN",
+        "voice": "This earlier landing video gives you a look at the terrain. Once the rover was on the ground, it had another way to study the same dust."
       },
       {
         "asset_id": "mars-dust-devil-heard-cam1",
         "in_point": 17,
-        "caption": "THERE WAS ALSO A MICROPHONE",
-        "voice": "The microphone recorded wind and the sound of particles as they struck the rover. The pressure reading and images helped scientists interpret what the microphone picked up."
+        "caption": "THE MICROPHONE CAUGHT THE WIND",
+        "voice": "When the dust devil came by, the microphone recorded the wind. It also picked up the little grains as they struck the rover."
       },
       {
         "asset_id": "mars-dust-devil-heard-cam2",
         "in_point": 26,
-        "caption": "ONE EVENT, SEVERAL CLUES",
-        "voice": "A dust devil can move past in seconds. A camera can catch its shape, and the instruments on the rover can help show what it was doing."
+        "caption": "THOSE TAPS WERE MARTIAN DUST",
+        "voice": "Put the camera, microphone, and pressure readings together and you get more than a shape on a screen. You get dust actually hitting the rover."
       }
     ]
   },
@@ -402,38 +402,38 @@
       {
         "asset_id": "octopus-robot-zoom-cam1",
         "in_point": 8,
-        "caption": "THE BEST CAMERA TEST MOVED",
-        "voice": "This octopus helped test a deep sea robot. The team was checking its cameras on a dive, and the animal gave them a target that could move."
+        "caption": "SPOT THE TUBE ON THIS OCTOPUS",
+        "voice": "This octopus accidentally became a camera test for a deep sea robot. Wait until you can make out the little tube the camera reveals."
       },
       {
         "asset_id": "octopus-robot-zoom-cam2",
         "in_point": 4,
-        "caption": "THE CAMERA BELONGS TO A ROBOT",
-        "voice": "Here is what preparing a research vehicle looks like on another expedition. Down below, a camera has to work with artificial light and very little room to maneuver."
+        "caption": "THE CAMERA RIDES ON A ROBOT",
+        "voice": "On a dive like this, the camera brings its own light. From the surface, the scientists have to work out where to point it."
       },
       {
         "asset_id": "octopus-robot-zoom-cam1",
         "in_point": 28,
-        "caption": "FIRST FIND IT IN THE WIDE VIEW",
-        "voice": "Start with the wide view to see where the octopus sits. Then watch how much more the camera can reveal when the researchers move in for detail."
+        "caption": "FIRST, FIND IT IN THE WIDE SHOT",
+        "voice": "Start wide. That's how you find the octopus and see what it's sitting against. Once you know where it is, there's a reason to zoom."
       },
       {
         "asset_id": "octopus-robot-zoom-cam3",
         "in_point": 12,
-        "caption": "WHY THE WIDE VIEW STILL MATTERS",
-        "voice": "This separate wide view shows why context matters on a dive. With just a close view, you might miss what an animal is attached to or hiding beside."
+        "caption": "THE WIDE SHOT GIVES YOU CONTEXT",
+        "voice": "On another dive, you can see why you need this big view. If you started zoomed in, you might miss whatever is hiding just outside the frame."
       },
       {
         "asset_id": "octopus-robot-zoom-cam1",
         "in_point": 42,
         "caption": "THAT TUBE IS A SIPHON",
-        "voice": "In the close view, you can see a tube called a siphon. Water passes through it, and forcing water out is one way an octopus can move."
+        "voice": "Now look right up close. The tube on the octopus is its siphon. If it pushes water out fast enough, it can propel itself."
       },
       {
         "asset_id": "octopus-robot-zoom-cam2",
         "in_point": 15,
-        "caption": "BOTH VIEWS ANSWER A QUESTION",
-        "voice": "Wide views tell the team where to look. Close views show which details are worth noticing. Using both turned one encounter into a test of the camera."
+        "caption": "THE CAMERA FOUND A JET",
+        "voice": "So one view tells you where the animal is, and the other shows a little jet it can use to move. That's a pretty good camera test."
       }
     ]
   },
@@ -444,8 +444,8 @@
     "scenes": [
       {
         "asset_id": "frb-close-flare",
-        "caption": "A FLASH FROM OUR OWN GALAXY",
-        "voice": "One day in April 2020, radio telescopes caught a flash from inside our own galaxy. The whole burst lasted roughly one millisecond."
+        "caption": "ONE MILLISECOND. TWO CLUES.",
+        "voice": "A radio flash lasted one millisecond. Blink and you'd miss it. So how did astronomers figure out where it came from inside our galaxy?"
       },
       {
         "asset_id": "frb-wide-storm",
@@ -469,8 +469,8 @@
       },
       {
         "asset_id": "frb-field-emergence",
-        "caption": "THE MYSTERY IS STILL BIGGER",
-        "voice": "That flash showed magnetars can make fast radio bursts. Whether every burst has the same explanation is a different question, and it remains open."
+        "caption": "THE SECOND SIGNAL GAVE IT AWAY",
+        "voice": "Together, the radio flash and the X ray flare pointed at one star. That settled what a magnetar can do, and left the other bursts open."
       }
     ]
   },
@@ -481,8 +481,8 @@
     "scenes": [
       {
         "asset_id": "voyager-beauty-1",
-        "caption": "A MESSAGE WITH NO SHARED LANGUAGE",
-        "voice": "Imagine finding a record made on another world, with no idea how to play it. That was the problem behind NASA's Golden Record."
+        "caption": "HOW WOULD YOU PLAY THIS?",
+        "voice": "You've found a record made by aliens. How do you play it without sharing a single word with them? NASA asked that same question."
       },
       {
         "asset_id": "voyager-beauty-2",
@@ -506,8 +506,8 @@
       },
       {
         "asset_id": "voyager-beauty-1",
-        "caption": "THE RECIPIENT IS UNKNOWN",
-        "voice": "The spacecraft views are artist depictions. The real records are traveling out there, but whether anyone will ever find them is still unknown."
+        "caption": "THE COVER IS THE INSTRUCTION MANUAL",
+        "voice": "So if someone ever finds Voyager, the first clue is right on the cover. They can try the instructions before they ever hear a voice."
       }
     ]
   },
@@ -518,8 +518,8 @@
     "scenes": [
       {
         "asset_id": "star-shredding-svs",
-        "caption": "A STAR GETS TOO CLOSE",
-        "voice": "A star can survive an orbit around a black hole. But if it passes close enough, gravity can start pulling the star apart."
+        "caption": "WHY DOES THE STAR STRETCH?",
+        "voice": "A star swings past a black hole and stretches into a ribbon. Why does it stretch first, instead of dropping in as one piece?"
       },
       {
         "asset_id": "black-hole-disk-orbit",
@@ -543,8 +543,8 @@
       },
       {
         "asset_id": "black-hole-disk-edge",
-        "caption": "A BLACK HOLE CAN GIVE ITSELF AWAY",
-        "voice": "The black hole itself gives off no light from beyond its horizon. A star getting torn apart can show astronomers where it is hiding."
+        "caption": "THE STAR GIVES THE BLACK HOLE AWAY",
+        "voice": "The giveaway is that uneven pull. It shreds the star, and the gas can light up a place that would otherwise look dark."
       }
     ]
   },
@@ -555,8 +555,8 @@
     "scenes": [
       {
         "asset_id": "lunar-shadow",
-        "caption": "THE MOON ENTERS EARTH'S SHADOW",
-        "voice": "If Earth blocks the Sun during a total lunar eclipse, why can you still see the Moon glowing red deep inside the shadow?"
+        "caption": "WHERE DOES THAT RED LIGHT COME FROM?",
+        "voice": "Earth blocks direct sunlight during a lunar eclipse. So where does the red light on the Moon come from, right in the middle of the shadow?"
       },
       {
         "asset_id": "earth-red-rim",
@@ -580,8 +580,8 @@
       },
       {
         "asset_id": "earth-red-rim",
-        "caption": "WHY THE SHADE CAN CHANGE",
-        "voice": "It's the same kind of filtering that can redden a sunset. The exact shade varies because the atmosphere is never quite the same."
+        "caption": "THE MOON IS LIT BY FILTERED SUNLIGHT",
+        "voice": "Think about all the sunsets around Earth's rim at once. The light that comes through that rim is what can turn the dark Moon copper."
       }
     ]
   },
@@ -592,8 +592,8 @@
     "scenes": [
       {
         "asset_id": "moon-spin-orbit",
-        "caption": "THE MOON REALLY DOES SPIN",
-        "voice": "If the Moon spins, why do the same broad markings keep showing up when you look at it? The trick is the timing."
+        "caption": "TRY TO TURN WITHOUT TURNING AWAY",
+        "voice": "The Moon spins, yet you keep seeing the same face. It sounds impossible until you try walking around someone without taking your eyes off them."
       },
       {
         "asset_id": "moon-near-far",
@@ -617,8 +617,8 @@
       },
       {
         "asset_id": "moon-near-far",
-        "caption": "SAME FACE FROM EARTH",
-        "voice": "That far side still gets sunlight. Same face toward Earth and same face toward the Sun are very different things, which is how phases happen."
+        "caption": "ONE WALK. ONE TURN.",
+        "voice": "You can turn a full circle without turning away from your friend. The Moon does the same to us, once on every trip around Earth."
       }
     ]
   },
@@ -629,8 +629,8 @@
     "scenes": [
       {
         "asset_id": "webb-first-wing",
-        "caption": "THE MIRROR WAS TOO WIDE",
-        "voice": "The James Webb Space Telescope needed a huge mirror to gather faint light. The problem was that the mirror was wider than its rocket."
+        "caption": "THIS MIRROR DIDN'T FIT THE ROCKET",
+        "voice": "NASA built a mirror too wide for its rocket. To launch it anyway, the engineers had to make the sides do something unusual."
       },
       {
         "asset_id": "webb-second-wing",
@@ -654,8 +654,8 @@
       },
       {
         "asset_id": "webb-second-wing",
-        "caption": "THE SEGMENTS HAD TO WORK AS ONE",
-        "voice": "Even fully unfolded, the segments needed detailed alignment to behave as one mirror. The design made it possible to launch that whole surface."
+        "caption": "IT LAUNCHED FOLDED. IT WORKED AS ONE.",
+        "voice": "The wings saved space at launch. Once the segments were aligned, the light saw one big mirror. The rocket never needed to be wider."
       }
     ]
   },
@@ -666,8 +666,8 @@
     "scenes": [
       {
         "asset_id": "iss-southern-lights",
-        "caption": "A GREEN GLOW ABOVE EARTH",
-        "voice": "You might call this the northern lights, but this footage from orbit actually shows their southern counterpart. The green glow comes from the same process."
+        "caption": "WHY DOES THE SKY GLOW GREEN?",
+        "voice": "This green curtain wraps around Earth. The color gives away something you can't normally see, a particular gas high above the air you're breathing."
       },
       {
         "asset_id": "image-satellite-aurora",
@@ -691,8 +691,8 @@
       },
       {
         "asset_id": "image-satellite-aurora",
-        "caption": "A CLUE TO THE AIR ABOVE US",
-        "voice": "So the light tells you something about the invisible atmosphere it came from. That familiar green points straight to oxygen high above Earth."
+        "caption": "GREEN IS A CLUE TO OXYGEN",
+        "voice": "So next time you see that green light, you're watching oxygen give its energy back, far above where any of us are standing."
       }
     ]
   },
@@ -703,8 +703,8 @@
     "scenes": [
       {
         "asset_id": "orion-trajectory",
-        "caption": "WHY FLY PAST WITHOUT LANDING",
-        "voice": "Why send four astronauts all the way to the Moon without landing? Artemis Two had a job that began long before touching the surface."
+        "caption": "WHY FLY THERE WITHOUT LANDING?",
+        "voice": "Four astronauts traveled to the Moon and came home without landing. So what did NASA need to learn that it couldn't test back on Earth?"
       },
       {
         "asset_id": "orion-path-comparison",
@@ -728,8 +728,8 @@
       },
       {
         "asset_id": "orion-path-comparison",
-        "caption": "A FLIGHT TO TEST THE SYSTEM",
-        "voice": "The route makes sense when you think of it as testing a spacecraft with people inside. The purpose of this mission was the journey."
+        "caption": "THE REAL TEST INCLUDED GETTING HOME",
+        "voice": "The point was to prove Orion could take a crew around the Moon and bring them back. For this flight, a safe return was the payoff."
       }
     ]
   }
