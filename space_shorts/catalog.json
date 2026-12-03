@@ -3,7 +3,9 @@
     "id": "lava-pillow-shell",
     "category": "natural-events",
     "question": "Why Underwater Lava Looks Like Pillows",
-    "hashtags": "#shorts #science #natural",
+    "hashtags": "#Shorts #PillowLava #Volcano",
+    "summary": "Cold seawater cools molten lava, helping it form rounded lobes called pillow lava.",
+    "tags": ["pillow lava", "underwater volcano", "submarine eruption", "pillow basalt", "volcanology"],
     "facts": [
       "Look closely at those rounded shapes on the ocean floor. They are solid rock now, but each one started as a hot blob of lava.",
       "To see why, look at molten rock on land first. The bright surface keeps moving while darker areas begin to cool and form a crust.",
@@ -52,7 +54,9 @@
     "id": "deep-sea-dandelion-colony",
     "category": "ocean-discoveries",
     "question": "This Underwater Dandelion Is a Whole Colony",
-    "hashtags": "#shorts #science #ocean",
+    "hashtags": "#Shorts #DeepSea #Siphonophore",
+    "summary": "NOAA footage shows the delicate threads of a deep-sea dandelion, an animal colony that looks like a flower.",
+    "tags": ["deep sea dandelion", "dandelion siphonophore", "siphonophore", "animal colony", "deep sea animals"],
     "facts": [
       "This looks like a little orange flower growing on a rock. But the camera is deep in the ocean, and this is an animal colony.",
       "The researchers found this other one in the North Atlantic. You can see a web of fine threads stretching far past the bright center.",
@@ -97,7 +101,9 @@
     "id": "glass-squid-transparent",
     "category": "ocean-discoveries",
     "question": "How the Glass Squid Nearly Disappears",
-    "hashtags": "#shorts #science #ocean",
+    "hashtags": "#Shorts #GlassSquid #DeepSea",
+    "summary": "A research dive off Alaska reveals a glass squid whose transparent body almost disappears around its eyes.",
+    "tags": ["glass squid", "transparent squid", "deep sea squid", "cephalopod", "NOAA Ocean Exploration"],
     "facts": [
       "At first you might see two eyes without a body. Then look between them and down. This is a glass squid, and much of it is transparent.",
       "The camera came from a research dive off Alaska. A remotely operated vehicle carried its own lights to a part of the ocean we rarely get to see.",
@@ -147,7 +153,9 @@
     "id": "auroras-jupiter-webb",
     "category": "planetary-science",
     "question": "What Webb Saw Inside Jupiter\u2019s Aurora",
-    "hashtags": "#shorts #science #planetary",
+    "hashtags": "#Shorts #Jupiter #JWST",
+    "summary": "Compare Webb's infrared observations of Jupiter's aurora with Juno's view of the southern aurora.",
+    "tags": ["Jupiter aurora", "James Webb Space Telescope", "JWST", "Juno spacecraft", "infrared astronomy"],
     "facts": [
       "That bright ring is an aurora on Jupiter. The small view shows where it sits on the planet. The large view shows the same region in infrared.",
       "Here is a different view from Juno, this time looking at the southern aurora. The colors are assigned so researchers can see patterns in the data.",
@@ -185,7 +193,9 @@
     "id": "mars-dust-devil-heard",
     "category": "planetary-science",
     "question": "The Day a Dust Devil Passed Over a Mars Rover",
-    "hashtags": "#shorts #science #planetary",
+    "hashtags": "#Shorts #Mars #Perseverance",
+    "summary": "A dust devil passed over Perseverance while the NASA rover's instruments were recording on Mars.",
+    "tags": ["Mars dust devil", "Perseverance rover", "NASA Mars rover", "Mars weather", "Martian dust devil"],
     "facts": [
       "This is what a surprise on Mars looks like in the data. A small spinning column of dust passed over the Perseverance rover while its instruments were recording.",
       "This separate NASA visualization shows the shape of a Martian dust devil. Spinning air picks up loose grains, and those grains make the column visible.",
@@ -233,7 +243,9 @@
     "id": "octopus-robot-zoom",
     "category": "ocean-technology",
     "question": "Why a Deep Sea Robot Used an Octopus to Test Its Camera",
-    "hashtags": "#shorts #science #ocean",
+    "hashtags": "#Shorts #Octopus #OceanRobotics",
+    "summary": "An octopus gave an ocean exploration team a moving subject for testing a remotely operated vehicle's cameras.",
+    "tags": ["octopus", "deep sea robot", "ROV camera", "remotely operated vehicle", "marine robotics"],
     "facts": [
       "This octopus helped test a deep sea robot. The team was checking its cameras on a dive, and the animal gave them a target that could move.",
       "Here is what preparing a research vehicle looks like on another expedition. Down below, a camera has to work with artificial light and very little room to maneuver.",
@@ -280,7 +292,9 @@
   {
     "id": "casper-octopus-four-km",
     "category": "ocean-discoveries",
-    "hashtags": "#shorts #deepsea #octopus",
+    "hashtags": "#Shorts #Octopus #DeepSea",
+    "summary": "NOAA explorers found a pale, finless octopus nicknamed Casper more than 4,000 meters beneath the ocean near Hawaii.",
+    "tags": ["Casper octopus", "ghost octopus", "deep sea octopus", "NOAA Ocean Exploration"],
     "question": "Why did a ghostlike octopus surprise a dive team near Hawaii?",
     "facts": [
       "In 2016 an ROV found a pale, finless octopod on the seafloor deeper than 4,000 meters near Hawaii. It was nicknamed Casper.",
@@ -336,7 +350,9 @@
   {
     "id": "perseverance-sky-crane",
     "category": "missions-and-instruments",
-    "hashtags": "#shorts #mars #nasa",
+    "hashtags": "#Shorts #NASA #Mars",
+    "summary": "NASA used a rocket-powered sky crane to lower the Perseverance rover onto Mars.",
+    "tags": ["Perseverance rover", "Mars rover landing", "NASA sky crane", "Mars 2020"],
     "question": "How did NASA lower a car-sized rover to Mars without a landing platform?",
     "facts": [
       "NASA landed Perseverance in February 2021. The parachute slowed the vehicle, and the heat shield fell away, giving the vehicle a view of the ground.",
@@ -381,7 +397,9 @@
   {
     "id": "bigfin-squid-cables",
     "category": "ocean-discoveries",
-    "hashtags": "#shorts #deepsea #squid",
+    "hashtags": "#Shorts #BigfinSquid #DeepSea",
+    "summary": "NOAA filmed a bigfin squid off the West Florida Escarpment, with long limbs that bend at elbow-like angles.",
+    "tags": ["bigfin squid", "big fin squid", "Magnapinna", "deep sea squid", "West Florida Escarpment"],
     "question": "What was the strange bundle of threads that NOAA filmed 2.4 kilometers down?",
     "facts": [
       "In 2021 NOAA filmed a bigfin squid around 2,385 meters deep off the West Florida Escarpment.",
@@ -428,7 +446,9 @@
   {
     "id": "glass-sponges-seafloor-forest",
     "category": "ocean-ecosystems",
-    "hashtags": "#shorts #deepsea #ocean",
+    "hashtags": "#Shorts #GlassSponges #DeepSea",
+    "summary": "NOAA footage shows how glass sponges build a seafloor habitat and filter particles from ocean currents.",
+    "tags": ["glass sponges", "glass sponge forest", "deep sea sponge", "Ridge Seamount", "NOAA Ocean Exploration", "marine biology"],
     "question": "Why did the remotely operated vehicle find a forest of glass sponges?",
     "facts": [
       "NOAA saw glass sponges aligned with the water current on Ridge Seamount in 2017.",

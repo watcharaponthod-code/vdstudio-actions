@@ -139,7 +139,7 @@
   {
     "topic_id": "glass-sponges-seafloor-forest",
     "available_from": "2026-12-03",
-    "title": "A Forest Made of Animals on the Ocean Floor",
+    "title": "Glass Sponges Form a Forest on the Ocean Floor",
     "scenes": [
       {
         "asset_id": "glass-forest",
@@ -182,7 +182,7 @@
   {
     "topic_id": "lava-pillow-shell",
     "available_from": "2026-12-03",
-    "title": "Why Underwater Lava Looks Like Pillows",
+    "title": "Pillow Lava: Why Underwater Eruptions Make Round Rocks",
     "scenes": [
       {
         "asset_id": "lava-pillow-shell-cam1",
@@ -225,7 +225,7 @@
   {
     "topic_id": "deep-sea-dandelion-colony",
     "available_from": "2026-12-03",
-    "title": "This Underwater Dandelion Is a Whole Colony",
+    "title": "Deep-Sea Dandelions Are Colonies of Animals",
     "scenes": [
       {
         "asset_id": "deep-sea-dandelion-colony-cam1",
@@ -268,7 +268,7 @@
   {
     "topic_id": "glass-squid-transparent",
     "available_from": "2026-12-03",
-    "title": "How the Glass Squid Nearly Disappears",
+    "title": "Glass Squid: The Deep-Sea Animal You Can See Through",
     "scenes": [
       {
         "asset_id": "glass-squid-transparent-cam1",
@@ -311,7 +311,7 @@
   {
     "topic_id": "auroras-jupiter-webb",
     "available_from": "2026-12-03",
-    "title": "What Webb Saw Inside Jupiter\u2019s Aurora",
+    "title": "Jupiter's Aurora in Infrared: What Webb Saw",
     "scenes": [
       {
         "asset_id": "auroras-jupiter-webb-cam1",
@@ -354,7 +354,7 @@
   {
     "topic_id": "mars-dust-devil-heard",
     "available_from": "2026-12-03",
-    "title": "The Day a Dust Devil Passed Over a Mars Rover",
+    "title": "Mars Dust Devil Passes Over NASA's Perseverance Rover",
     "scenes": [
       {
         "asset_id": "mars-dust-devil-heard-cam1",
@@ -397,7 +397,7 @@
   {
     "topic_id": "octopus-robot-zoom",
     "available_from": "2026-12-03",
-    "title": "Why a Deep Sea Robot Used an Octopus to Test Its Camera",
+    "title": "How an Octopus Helped Test a Deep-Sea Robot's Camera",
     "scenes": [
       {
         "asset_id": "octopus-robot-zoom-cam1",

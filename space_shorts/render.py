@@ -311,10 +311,12 @@ def verified_uploads_playlist(response_headers=None):
 
 def upload(final, topic, title, assets):
     credits = dict.fromkeys(f"{asset['credit']} — {asset['source']}" for asset in assets.values())
-    description = '\n'.join([title, '', 'Sources and footage credits', *topic['sources'], *credits, MUSIC,
-                             '', topic.get('hashtags', '#shorts #space #astronomy'), TOPIC_MARKER + topic['id']])
+    hashtags = topic.get('hashtags', '#Shorts #Space #Astronomy')
+    tags = topic.get('tags') or [topic['question'], *(word[1:] for word in hashtags.split() if word.startswith('#'))]
+    description = '\n'.join([topic.get('summary', title), '', 'Sources and footage credits',
+                             *topic['sources'], *credits, MUSIC, '', hashtags, TOPIC_MARKER + topic['id']])
     metadata = {'snippet': {'title': title, 'description': description, 'defaultLanguage': 'en',
-                            'defaultAudioLanguage': 'en', 'categoryId': '28'},
+                            'defaultAudioLanguage': 'en', 'categoryId': '28', 'tags': tags},
                 'status': {'privacyStatus': 'public', 'selfDeclaredMadeForKids': False}}
     boundary = uuid.uuid4().hex
     message = (f'--{boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n{json.dumps(metadata)}\r\n'
