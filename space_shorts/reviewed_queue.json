@@ -1,0 +1,440 @@
+[
+  {
+    "topic_id": "casper-octopus-four-km",
+    "available_from": "2026-12-03",
+    "title": "The Ghost Octopus Found Four Kilometers Down",
+    "scenes": [
+      {
+        "asset_id": "casper-rov",
+        "in_point": 4,
+        "caption": "THE GHOST OCTOPUS",
+        "voice": "Look at this little white animal on the rocks. A robot found it near Hawaii, more than four kilometers below the surface.",
+        "focus_x": 0.67
+      },
+      {
+        "asset_id": "casper-dumbo-arctic",
+        "in_point": 10,
+        "caption": "LOOK FOR THE FINS",
+        "voice": "Most people notice the pale color first. But the scientists noticed something else. Compare it with this dumbo octopus, filmed on a different dive.",
+        "focus_x": 0.575
+      },
+      {
+        "asset_id": "casper-rov",
+        "in_point": 13,
+        "caption": "NO FINS ON THIS ONE",
+        "voice": "The dumbo has two fins for swimming. The pale one has none. And at the time, that made its location the strangest part.",
+        "focus_x": 0.65
+      },
+      {
+        "asset_id": "casper-dumbo-gulf",
+        "in_point": 25,
+        "caption": "TWO DIFFERENT OCTOPUSES",
+        "voice": "Finned octopuses were already known from very deep water. But scientists had not published a sighting of a finless octopus below four kilometers.",
+        "focus_x": 0.615
+      },
+      {
+        "asset_id": "casper-dumbo-se",
+        "in_point": 30,
+        "caption": "THE DEEP SEA HIDES A LOT",
+        "voice": "These animals can look like relatives at first glance. Then a close look at the way they move makes their differences easier to spot.",
+        "focus_x": 0.53
+      },
+      {
+        "asset_id": "casper-rov",
+        "in_point": 24.7,
+        "caption": "THE NICKNAME CASPER",
+        "voice": "People nicknamed the pale one Casper. A single dive had shown an animal living deeper than the records suggested for octopuses like it.",
+        "focus_x": 0.735
+      }
+    ]
+  },
+  {
+    "topic_id": "perseverance-sky-crane",
+    "available_from": "2026-12-03",
+    "title": "How NASA Landed a Rover With a Flying Crane",
+    "scenes": [
+      {
+        "asset_id": "mars-sky-crane",
+        "in_point": 172,
+        "caption": "A ROVER HANGING BY CABLES",
+        "voice": "Those are cables, and that is a rover hanging from a rocket powered crane. This was how NASA set Perseverance down on Mars.",
+        "focus_x": 0.225
+      },
+      {
+        "asset_id": "mars-parachute",
+        "in_point": 1,
+        "caption": "FIRST, THE PARACHUTE",
+        "voice": "The first big job was slowing down. A parachute opened above the spacecraft. Cameras on the spacecraft caught the whole thing from underneath."
+      },
+      {
+        "asset_id": "mars-sky-crane",
+        "in_point": 35,
+        "caption": "A CLEAR VIEW OF THE GROUND",
+        "voice": "Then the heat shield dropped away. The rover could finally see the ground below, while the descent system looked for a safe place to land."
+      },
+      {
+        "asset_id": "mars-world-watches",
+        "in_point": 36,
+        "caption": "THE TEAM COULD ONLY WAIT",
+        "voice": "Here on Earth, the mission team watched for a signal. The rover had to do this on its own, far too far away to steer live."
+      },
+      {
+        "asset_id": "mars-sky-crane",
+        "in_point": 175,
+        "caption": "LOWERED ON CABLES",
+        "voice": "The rocket powered platform slowed beside the ground and lowered the rover on cables. The rover was going down with its wheels already out.",
+        "focus_x": 0.225
+      },
+      {
+        "asset_id": "mars-world-watches",
+        "in_point": 67,
+        "caption": "TOUCHDOWN",
+        "voice": "When the wheels were on the ground, the cables were cut. The platform flew away. The rover stayed behind, ready to explore Mars."
+      }
+    ]
+  },
+  {
+    "topic_id": "bigfin-squid-cables",
+    "available_from": "2026-12-03",
+    "title": "The Squid That Looked Like a Coil of Cables",
+    "scenes": [
+      {
+        "asset_id": "bigfin-original",
+        "in_point": 41,
+        "caption": "THOSE THREADS ARE ALIVE",
+        "voice": "That strange shape is a squid. In twenty twenty one, a camera caught it more than two kilometers down, off the coast of Florida."
+      },
+      {
+        "asset_id": "bigfin-rov-context",
+        "in_point": 3,
+        "caption": "CAMERA ON A RESEARCH VEHICLE",
+        "voice": "Scientists get a look at this world with cameras on remotely operated vehicles. This is a separate team preparing one for a deep ocean dive."
+      },
+      {
+        "asset_id": "bigfin-original",
+        "in_point": 18,
+        "caption": "LOOK AT THE BENDS",
+        "voice": "The threads belong to the squid. The limbs hang at sharp angles, then trail away into the darkness. Those bends make this animal easy to recognize."
+      },
+      {
+        "asset_id": "bigfin-glass-compare",
+        "in_point": 16,
+        "caption": "A GLASS SQUID FOR COMPARISON",
+        "voice": "Here is a different squid from Alaska for comparison. You can see its eyes and its compact body. The bigfin looks nothing like this silhouette."
+      },
+      {
+        "asset_id": "bigfin-original",
+        "in_point": 52,
+        "caption": "A RARE SIGHTING",
+        "voice": "Bring back the bigfin. Look at the tiny body and then follow the long lines downward. The adult animal is rarely seen on these dives."
+      },
+      {
+        "asset_id": "bigfin-glass-compare",
+        "in_point": 35,
+        "caption": "THE NEXT DIVE COULD FIND MORE",
+        "voice": "Much of the deep ocean is hard to reach. That is why keeping a camera on as a robot moves through the water matters so much."
+      }
+    ]
+  },
+  {
+    "topic_id": "glass-sponges-seafloor-forest",
+    "available_from": "2026-12-03",
+    "title": "A Forest Made of Animals on the Ocean Floor",
+    "scenes": [
+      {
+        "asset_id": "glass-forest",
+        "in_point": 21,
+        "caption": "THIS FOREST IS MADE OF ANIMALS",
+        "voice": "The stalks in this deep ocean forest are animals. A NOAA robot found them growing on a seamount in the middle of the Pacific."
+      },
+      {
+        "asset_id": "glass-water",
+        "in_point": 17,
+        "caption": "WHAT THE CURRENT CARRIES",
+        "voice": "There are tiny particles in the water above the sea floor. Sponges are filter feeders. The current helps bring that water past them."
+      },
+      {
+        "asset_id": "glass-forest",
+        "in_point": 34,
+        "caption": "LOOK WHICH WAY THEY LEAN",
+        "voice": "Look closely at the colony in this dive. Many of the sponges face the same way. The team saw them lined up with the current."
+      },
+      {
+        "asset_id": "glass-tall",
+        "in_point": 35,
+        "caption": "A TWO METER SPONGE",
+        "voice": "On another expedition near American Samoa, a robot found a single glass sponge about two meters tall. This time you can see the stalk up close."
+      },
+      {
+        "asset_id": "glass-forest",
+        "in_point": 53,
+        "caption": "SKELETONS MADE WITH SILICA",
+        "voice": "Glass sponges get their name from the silica in their skeletons. At this scale, the robot can show you shapes that look almost like flowers."
+      },
+      {
+        "asset_id": "glass-tall",
+        "in_point": 78,
+        "caption": "A FOREST THAT FILTERS WATER",
+        "voice": "From a distance, it looks like an underwater garden. Up close, these are animals holding their place in the current and filtering the water around them."
+      }
+    ]
+  },
+  {
+    "topic_id": "lava-pillow-shell",
+    "available_from": "2026-12-03",
+    "title": "Why Underwater Lava Looks Like Pillows",
+    "scenes": [
+      {
+        "asset_id": "lava-pillow-shell-cam1",
+        "in_point": 7,
+        "caption": "THOSE ROCKS WERE ONCE LAVA",
+        "voice": "Look closely at those rounded shapes on the ocean floor. They are solid rock now, but each one started as a hot blob of lava."
+      },
+      {
+        "asset_id": "lava-pillow-shell-cam2",
+        "in_point": 0,
+        "caption": "LAVA MOVES BEFORE IT COOLS",
+        "voice": "To see why, look at molten rock on land first. The bright surface keeps moving while darker areas begin to cool and form a crust."
+      },
+      {
+        "asset_id": "lava-pillow-shell-cam1",
+        "in_point": 17,
+        "caption": "COLD WATER CHANGES THE SHAPE",
+        "voice": "Underwater, cold water takes heat from the outside quickly. That forms a skin around the lava while the material inside can still move and push outward."
+      },
+      {
+        "asset_id": "lava-pillow-shell-cam3",
+        "in_point": 6,
+        "caption": "THE SURFACE COOLS FIRST",
+        "voice": "This view on land shows you how freely the hot rock can move before it cools. Underwater, the early skin helps keep each new lobe rounded."
+      },
+      {
+        "asset_id": "lava-pillow-shell-cam1",
+        "in_point": 27,
+        "caption": "NEW PILLOWS KEEP GROWING",
+        "voice": "Hot lava can break through where the crust is weak. Another rounded lobe comes out, and when its outside cools, another pillow is left behind."
+      },
+      {
+        "asset_id": "lava-pillow-shell-cam2",
+        "in_point": 15,
+        "caption": "A CLUE TO A PAST ERUPTION",
+        "voice": "That is why the shapes matter. Long after the eruption ends, rounded rock like this can help geologists recognize lava that once flowed into water."
+      }
+    ]
+  },
+  {
+    "topic_id": "deep-sea-dandelion-colony",
+    "available_from": "2026-12-03",
+    "title": "This Underwater Dandelion Is a Whole Colony",
+    "scenes": [
+      {
+        "asset_id": "deep-sea-dandelion-colony-cam1",
+        "in_point": 11,
+        "caption": "THE FLOWER THAT IS ALIVE",
+        "voice": "This looks like a little orange flower growing on a rock. But the camera is deep in the ocean, and this is an animal colony."
+      },
+      {
+        "asset_id": "deep-sea-dandelion-colony-cam2",
+        "in_point": 21,
+        "caption": "LOOK BEYOND THE ORANGE CENTER",
+        "voice": "The researchers found this other one in the North Atlantic. You can see a web of fine threads stretching far past the bright center."
+      },
+      {
+        "asset_id": "deep-sea-dandelion-colony-cam3",
+        "in_point": 7,
+        "caption": "SOME COLONIES DRIFT",
+        "voice": "Siphonophores are made up of small connected animals. Some colonies float through open water, like this one, with different parts that handle different jobs."
+      },
+      {
+        "asset_id": "deep-sea-dandelion-colony-cam2",
+        "in_point": 42,
+        "caption": "THREADS HOLD IT IN PLACE",
+        "voice": "The dandelion kind does something unusual. Follow those threads out toward the edge. They help hold the colony in place right above the seafloor."
+      },
+      {
+        "asset_id": "deep-sea-dandelion-colony-cam1",
+        "in_point": 25,
+        "caption": "THE SAME TRICK ON ANOTHER DIVE",
+        "voice": "This is a different dive in American Samoa. Here the camera shows how the colony attaches to rock on a deep slope with its tentacles."
+      },
+      {
+        "asset_id": "deep-sea-dandelion-colony-cam2",
+        "in_point": 59,
+        "caption": "ONE SHAPE, MANY ANIMALS",
+        "voice": "So the flower shape is only what we see from a distance. Up close, it is many connected animals living together in one orange bundle."
+      }
+    ]
+  },
+  {
+    "topic_id": "glass-squid-transparent",
+    "available_from": "2026-12-03",
+    "title": "How the Glass Squid Nearly Disappears",
+    "scenes": [
+      {
+        "asset_id": "glass-squid-transparent-cam1",
+        "in_point": 18,
+        "caption": "THOSE EYES LOOK DISCONNECTED",
+        "voice": "At first you might see two eyes without a body. Then look between them and down. This is a glass squid, and much of it is transparent."
+      },
+      {
+        "asset_id": "glass-squid-transparent-cam2",
+        "in_point": 4,
+        "caption": "A ROBOT DIVE OFF ALASKA",
+        "voice": "The camera came from a research dive off Alaska. A remotely operated vehicle carried its own lights to a part of the ocean we rarely get to see."
+      },
+      {
+        "asset_id": "glass-squid-transparent-cam1",
+        "in_point": 32,
+        "caption": "ABOUT SEVEN HUNDRED METERS DOWN",
+        "voice": "This squid was filmed about seven hundred meters down. The transparent tissue makes much of its outline difficult to see, even when the camera is close."
+      },
+      {
+        "asset_id": "glass-squid-transparent-cam3",
+        "in_point": 42,
+        "caption": "A DIFFERENT SQUID",
+        "voice": "Compare that with a bigfin squid from a different dive. Here the sharp bends and long lines are what stand out, even when the body is small."
+      },
+      {
+        "asset_id": "glass-squid-transparent-cam1",
+        "in_point": 49,
+        "caption": "LOOK FOR THE EYES FIRST",
+        "voice": "Go back to the glass squid. Its eyes are easy to spot. Once you find them, follow the faint edges to see the rest of the animal."
+      },
+      {
+        "asset_id": "glass-squid-transparent-cam2",
+        "in_point": 30,
+        "caption": "THE BODY WAS THERE THE WHOLE TIME",
+        "voice": "Without that close view, it is easy to miss the body completely. The next time you see two floating eyes, look at the water around them."
+      }
+    ]
+  },
+  {
+    "topic_id": "auroras-jupiter-webb",
+    "available_from": "2026-12-03",
+    "title": "What Webb Saw Inside Jupiter\u2019s Aurora",
+    "scenes": [
+      {
+        "asset_id": "auroras-jupiter-webb-cam1",
+        "in_point": 0,
+        "caption": "JUPITER HAS ITS OWN NORTHERN LIGHTS",
+        "voice": "That bright ring is an aurora on Jupiter. The small view shows where it sits on the planet. The large view shows the same region in infrared."
+      },
+      {
+        "asset_id": "auroras-jupiter-webb-cam2",
+        "in_point": 0,
+        "caption": "JUNO SAW THE OTHER POLE",
+        "voice": "Here is a different view from Juno, this time looking at the southern aurora. The colors are assigned so researchers can see patterns in the data."
+      },
+      {
+        "asset_id": "auroras-jupiter-webb-cam1",
+        "in_point": 9,
+        "caption": "LIGHT FROM CHARGED HYDROGEN",
+        "voice": "Webb can pick out infrared light from a charged molecule made of three hydrogen atoms. That glow helps scientists see what is happening high above the clouds."
+      },
+      {
+        "asset_id": "auroras-jupiter-webb-cam2",
+        "in_point": 4,
+        "caption": "THE PATTERN CHANGES",
+        "voice": "The ring is not one fixed band. Bright areas appear in different parts of it. Different cameras and wavelengths can show different pieces of that changing pattern."
+      },
+      {
+        "asset_id": "auroras-jupiter-webb-cam1",
+        "in_point": 19,
+        "caption": "FASTER THAN EXPECTED",
+        "voice": "Watch the close view at the left as Webb runs through its observations. The glow changed more quickly than the people studying the planet initially expected."
+      },
+      {
+        "asset_id": "auroras-jupiter-webb-cam2",
+        "in_point": 7,
+        "caption": "THE COLORS HELP REVEAL THE STRUCTURE",
+        "voice": "These colors help make an invisible signal readable. They show where the aurora is bright, so scientists can compare different regions and see how its shape changes."
+      }
+    ]
+  },
+  {
+    "topic_id": "mars-dust-devil-heard",
+    "available_from": "2026-12-03",
+    "title": "The Day a Dust Devil Passed Over a Mars Rover",
+    "scenes": [
+      {
+        "asset_id": "mars-dust-devil-heard-cam1",
+        "in_point": 4,
+        "caption": "A DUST DEVIL CROSSED THE ROVER",
+        "voice": "This is what a surprise on Mars looks like in the data. A small spinning column of dust passed over the Perseverance rover while its instruments were recording."
+      },
+      {
+        "asset_id": "mars-dust-devil-heard-cam2",
+        "in_point": 14,
+        "caption": "WHAT A DUST DEVIL LOOKS LIKE",
+        "voice": "This separate NASA visualization shows the shape of a Martian dust devil. Spinning air picks up loose grains, and those grains make the column visible."
+      },
+      {
+        "asset_id": "mars-dust-devil-heard-cam1",
+        "in_point": 10,
+        "caption": "THE CAMERA WAS ONE CLUE",
+        "voice": "Back at the rover, the top panel shows what the navigation camera could see. The enhanced view below helps reveal the moving dust in the scene."
+      },
+      {
+        "asset_id": "mars-dust-devil-heard-cam3",
+        "in_point": 78,
+        "caption": "A CAMERA CANNOT TELL YOU EVERYTHING",
+        "voice": "This earlier view from the landing cameras shows the dusty terrain from above. On the ground, the rover also had instruments that could record an encounter directly."
+      },
+      {
+        "asset_id": "mars-dust-devil-heard-cam1",
+        "in_point": 17,
+        "caption": "THERE WAS ALSO A MICROPHONE",
+        "voice": "The microphone recorded wind and the sound of particles as they struck the rover. The pressure reading and images helped scientists interpret what the microphone picked up."
+      },
+      {
+        "asset_id": "mars-dust-devil-heard-cam2",
+        "in_point": 26,
+        "caption": "ONE EVENT, SEVERAL CLUES",
+        "voice": "A dust devil can move past in seconds. A camera can catch its shape, and the instruments on the rover can help show what it was doing."
+      }
+    ]
+  },
+  {
+    "topic_id": "octopus-robot-zoom",
+    "available_from": "2026-12-03",
+    "title": "Why a Deep Sea Robot Used an Octopus to Test Its Camera",
+    "scenes": [
+      {
+        "asset_id": "octopus-robot-zoom-cam1",
+        "in_point": 8,
+        "caption": "THE BEST CAMERA TEST MOVED",
+        "voice": "This octopus helped test a deep sea robot. The team was checking its cameras on a dive, and the animal gave them a target that could move."
+      },
+      {
+        "asset_id": "octopus-robot-zoom-cam2",
+        "in_point": 4,
+        "caption": "THE CAMERA BELONGS TO A ROBOT",
+        "voice": "Here is what preparing a research vehicle looks like on another expedition. Down below, a camera has to work with artificial light and very little room to maneuver."
+      },
+      {
+        "asset_id": "octopus-robot-zoom-cam1",
+        "in_point": 28,
+        "caption": "FIRST FIND IT IN THE WIDE VIEW",
+        "voice": "Start with the wide view to see where the octopus sits. Then watch how much more the camera can reveal when the researchers move in for detail."
+      },
+      {
+        "asset_id": "octopus-robot-zoom-cam3",
+        "in_point": 12,
+        "caption": "WHY THE WIDE VIEW STILL MATTERS",
+        "voice": "This separate wide view shows why context matters on a dive. With just a close view, you might miss what an animal is attached to or hiding beside."
+      },
+      {
+        "asset_id": "octopus-robot-zoom-cam1",
+        "in_point": 42,
+        "caption": "THAT TUBE IS A SIPHON",
+        "voice": "In the close view, you can see a tube called a siphon. Water passes through it, and forcing water out is one way an octopus can move."
+      },
+      {
+        "asset_id": "octopus-robot-zoom-cam2",
+        "in_point": 15,
+        "caption": "BOTH VIEWS ANSWER A QUESTION",
+        "voice": "Wide views tell the team where to look. Close views show which details are worth noticing. Using both turned one encounter into a test of the camera."
+      }
+    ]
+  }
+]

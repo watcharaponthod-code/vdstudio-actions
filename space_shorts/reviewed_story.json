@@ -1,0 +1,36 @@
+{
+  "topic_id": "kilauea-200-meter-lava-fountain",
+  "title": "How This Volcano Shot Lava 200 Meters Into the Air",
+  "scenes": [
+    {
+      "asset_id": "kilauea-v3",
+      "caption": "LAVA. 200 METERS HIGH.",
+      "voice": "That orange jet is molten rock. At its peak, this Hawaiian volcano threw lava about two hundred meters into the air. How?"
+    },
+    {
+      "asset_id": "kilauea-v1",
+      "caption": "HAWAII / NOVEMBER 5, 2026",
+      "voice": "Look at the crater floor before the big fountain. Red lava starts spilling from the north vent. Then the jet begins to rise."
+    },
+    {
+      "asset_id": "kilauea-k2",
+      "caption": "GAS DRIVES THE FOUNTAIN",
+      "voice": "As magma moves upward, the pressure on it drops. Gas bubbles expand and help drive the molten rock out of the vent."
+    },
+    {
+      "asset_id": "kilauea-kp",
+      "caption": "THE PLUME FROM A DISTANCE",
+      "voice": "From a camera on another volcano, the fountain looks tiny. You can still see its plume rising above the crater and drifting away."
+    },
+    {
+      "asset_id": "kilauea-kw",
+      "caption": "LAVA SPREADS ACROSS THE FLOOR",
+      "voice": "Back at the rim, the fountain throws lava up while streams spread across the crater floor. The whole episode lasts nearly six hours."
+    },
+    {
+      "asset_id": "kilauea-b1",
+      "caption": "6:01 P.M. / THE FOUNTAIN STOPS",
+      "voice": "At six oh one in the evening, the fountain stops. The lava below still glows. That is hot rock left behind after the pressure dropped."
+    }
+  ]
+}

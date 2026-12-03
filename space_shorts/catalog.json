@@ -1,0 +1,826 @@
+[
+  {
+    "id": "lava-pillow-shell",
+    "category": "natural-events",
+    "question": "Why Underwater Lava Looks Like Pillows",
+    "hashtags": "#shorts #science #natural",
+    "facts": [
+      "Look closely at those rounded shapes on the ocean floor. They are solid rock now, but each one started as a hot blob of lava.",
+      "To see why, look at molten rock on land first. The bright surface keeps moving while darker areas begin to cool and form a crust.",
+      "Underwater, cold water takes heat from the outside quickly. That forms a skin around the lava while the material inside can still move and push outward.",
+      "This view on land shows you how freely the hot rock can move before it cools. Underwater, the early skin helps keep each new lobe rounded.",
+      "Hot lava can break through where the crust is weak. Another rounded lobe comes out, and when its outside cools, another pillow is left behind.",
+      "That is why the shapes matter. Long after the eruption ends, rounded rock like this can help geologists recognize lava that once flowed into water."
+    ],
+    "assets": [
+      {
+        "id": "lava-pillow-shell-cam1",
+        "source": "https://oceanexplorer.noaa.gov/multimedia/video-shorts-ex1702-pillowlava/",
+        "download": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/04/ex1702-pillowlava.mp4",
+        "credit": "NOAA Ocean Exploration, 2017 American Samoa",
+        "description": "Basalt pillow formations after cooling underwater.",
+        "source_label": "NOAA OCEAN EXPLORATION"
+      },
+      {
+        "id": "lava-pillow-shell-cam2",
+        "description": "Early red overflow and spatter seen from the northwest rim.",
+        "source": "https://www.usgs.gov/media/videos/november-5-2026-video-kilauea-summit-episode-56-lava-fountain-v1cam",
+        "download": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/video/vlc-record-2026-11-09-09h43m57s-V1cam20261105M.avi--converted.mp4",
+        "credit": "USGS Hawaiian Volcano Observatory / V1cam (public domain)",
+        "source_label": "USGS TIMELAPSE  /  V1CAM",
+        "in_point": 0.45,
+        "focus_x": 0.48
+      },
+      {
+        "id": "lava-pillow-shell-cam3",
+        "description": "South rim close-up of the bright orange lava fountain.",
+        "source": "https://www.usgs.gov/media/videos/november-5-2026-video-kilauea-summit-episode-56-lava-fountain-v3cam",
+        "download": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/video/vlc-record-2026-11-09-09h41m44s-V3cam20261105M.avi--converted.mp4",
+        "credit": "USGS Hawaiian Volcano Observatory / V3cam (public domain)",
+        "source_label": "USGS TIMELAPSE  /  V3CAM",
+        "in_point": 6.2,
+        "focus_x": 0.51
+      }
+    ],
+    "sources": [
+      "https://oceanexplorer.noaa.gov/multimedia/video-shorts-ex1702-pillowlava/",
+      "https://www.usgs.gov/media/videos/november-5-2026-video-kilauea-summit-episode-56-lava-fountain-v1cam",
+      "https://www.usgs.gov/media/videos/november-5-2026-video-kilauea-summit-episode-56-lava-fountain-v3cam"
+    ]
+  },
+  {
+    "id": "deep-sea-dandelion-colony",
+    "category": "ocean-discoveries",
+    "question": "This Underwater Dandelion Is a Whole Colony",
+    "hashtags": "#shorts #science #ocean",
+    "facts": [
+      "This looks like a little orange flower growing on a rock. But the camera is deep in the ocean, and this is an animal colony.",
+      "The researchers found this other one in the North Atlantic. You can see a web of fine threads stretching far past the bright center.",
+      "Siphonophores are made up of small connected animals. Some colonies float through open water, like this one, with different parts that handle different jobs.",
+      "The dandelion kind does something unusual. Follow those threads out toward the edge. They help hold the colony in place right above the seafloor.",
+      "This is a different dive in American Samoa. Here the camera shows how the colony attaches to rock on a deep slope with its tentacles.",
+      "So the flower shape is only what we see from a distance. Up close, it is many connected animals living together in one orange bundle."
+    ],
+    "assets": [
+      {
+        "id": "deep-sea-dandelion-colony-cam1",
+        "source": "https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex1702-dandelion/",
+        "download": "https://oceanexplorer.noaa.gov/wp-content/uploads/2018/05/siphonophore_1280x720.mp4",
+        "credit": "NOAA Ocean Exploration, 2017 American Samoa",
+        "description": "Dandelion siphonophore attached to rocks.",
+        "source_label": "NOAA OCEAN EXPLORATION"
+      },
+      {
+        "id": "deep-sea-dandelion-colony-cam2",
+        "source": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2104-dives-dive13-media-dive13-dandelion/",
+        "download": "https://oceanexplorer.noaa.gov/wp-content/uploads/2025/05/dive13-dandelion-640x360-1.mp4",
+        "credit": "NOAA Ocean Exploration, 2021 North Atlantic Stepping Stones",
+        "description": "A different dandelion siphonophore at 2,447 meters.",
+        "source_label": "NOAA OCEAN EXPLORATION"
+      },
+      {
+        "id": "deep-sea-dandelion-colony-cam3",
+        "source": "https://oceanexplorer.noaa.gov/multimedia/video-shorts-ex1708-siphonophore/",
+        "download": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/02/ex1708-siphonophore.mp4",
+        "credit": "NOAA Ocean Exploration, Deep-Sea Symphony: Exploring the Musicians Seamounts",
+        "description": "A free swimming siphonophore, shown for comparison.",
+        "source_label": "NOAA OCEAN EXPLORATION"
+      }
+    ],
+    "sources": [
+      "https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex1702-dandelion/",
+      "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2104-dives-dive13-media-dive13-dandelion/",
+      "https://oceanexplorer.noaa.gov/multimedia/video-shorts-ex1708-siphonophore/"
+    ]
+  },
+  {
+    "id": "glass-squid-transparent",
+    "category": "ocean-discoveries",
+    "question": "How the Glass Squid Nearly Disappears",
+    "hashtags": "#shorts #science #ocean",
+    "facts": [
+      "At first you might see two eyes without a body. Then look between them and down. This is a glass squid, and much of it is transparent.",
+      "The camera came from a research dive off Alaska. A remotely operated vehicle carried its own lights to a part of the ocean we rarely get to see.",
+      "This squid was filmed about seven hundred meters down. The transparent tissue makes much of its outline difficult to see, even when the camera is close.",
+      "Compare that with a bigfin squid from a different dive. Here the sharp bends and long lines are what stand out, even when the body is small.",
+      "Go back to the glass squid. Its eyes are easy to spot. Once you find them, follow the faint edges to see the rest of the animal.",
+      "Without that close view, it is easy to miss the body completely. The next time you see two floating eyes, look at the water around them."
+    ],
+    "assets": [
+      {
+        "id": "glass-squid-transparent-cam1",
+        "source": "https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2304-glass-squid/",
+        "download": "https://oceanexplorer.noaa.gov/wp-content/uploads/2023/07/dive01-glass-squid-1280x720-1.mp4",
+        "credit": "NOAA Ocean Exploration, Seascape Alaska",
+        "description": "A glass squid in the water column, a different animal shown for comparison.",
+        "source_label": "NOAA OCEAN EXPLORATION",
+        "focus_x": 0.5
+      },
+      {
+        "id": "glass-squid-transparent-cam2",
+        "source": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-seascape-alaska-ex2304-gallery-media-dive01-unexplored-planet/",
+        "download": "https://oceanexplorer.noaa.gov/wp-content/uploads/2023/07/dive01-unexplored-planet-640x360-1.mp4",
+        "credit": "NOAA Ocean Exploration, Seascape Alaska",
+        "description": "A research vehicle being prepared aboard a ship during another expedition.",
+        "source_label": "NOAA OCEAN EXPLORATION",
+        "focus_x": 0.5,
+        "framing": "fit"
+      },
+      {
+        "id": "glass-squid-transparent-cam3",
+        "source": "https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2107-bigfinsquid/",
+        "download": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/11/dive10-bigfin-squid-640x360-1.mp4",
+        "credit": "NOAA Ocean Exploration, Windows to the Deep 2021",
+        "description": "Bigfin squid and its long threadlike limbs, observed at 2,385 meters.",
+        "source_label": "NOAA OCEAN EXPLORATION",
+        "focus_x": 0.5,
+        "framing": "fit"
+      }
+    ],
+    "sources": [
+      "https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2304-glass-squid/",
+      "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-seascape-alaska-ex2304-gallery-media-dive01-unexplored-planet/",
+      "https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2107-bigfinsquid/"
+    ]
+  },
+  {
+    "id": "auroras-jupiter-webb",
+    "category": "planetary-science",
+    "question": "What Webb Saw Inside Jupiter\u2019s Aurora",
+    "hashtags": "#shorts #science #planetary",
+    "facts": [
+      "That bright ring is an aurora on Jupiter. The small view shows where it sits on the planet. The large view shows the same region in infrared.",
+      "Here is a different view from Juno, this time looking at the southern aurora. The colors are assigned so researchers can see patterns in the data.",
+      "Webb can pick out infrared light from a charged molecule made of three hydrogen atoms. That glow helps scientists see what is happening high above the clouds.",
+      "The ring is not one fixed band. Bright areas appear in different parts of it. Different cameras and wavelengths can show different pieces of that changing pattern.",
+      "Watch the close view at the left as Webb runs through its observations. The glow changed more quickly than the people studying the planet initially expected.",
+      "These colors help make an invisible signal readable. They show where the aurora is bright, so scientists can compare different regions and see how its shape changes."
+    ],
+    "assets": [
+      {
+        "id": "auroras-jupiter-webb-cam1",
+        "framing": "fit",
+        "description": "Webb near-infrared aurora video next to a view of Jupiter that locates the aurora.",
+        "source": "https://science.nasa.gov/asset/webb/pullout-of-aurora-observations-on-jupiter/",
+        "download": "https://assets.science.nasa.gov/content/dam/science/missions/webb/science/2025/05/STScI-01JT5Z6J9QYHQWVKVCQ3XW0VX9.mp4",
+        "credit": "NASA, ESA, CSA, STScI and contributors listed on the source page",
+        "source_label": "WEBB / INFRARED OBSERVATIONS"
+      },
+      {
+        "id": "auroras-jupiter-webb-cam2",
+        "description": "False-color animation of southern auroras from Juno spacecraft data.",
+        "source": "https://science.nasa.gov/photojournal/jupiters-southern-lights/",
+        "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia21/pia21643/PIA21643_looped-M4-900x900.mp4",
+        "credit": "NASA/JPL-Caltech/SwRI/ASI/INAF/JIRAM",
+        "framing": "fit",
+        "source_label": "JUNO / FALSE-COLOR DATA"
+      }
+    ],
+    "sources": [
+      "https://science.nasa.gov/asset/webb/pullout-of-aurora-observations-on-jupiter/",
+      "https://science.nasa.gov/photojournal/jupiters-southern-lights/"
+    ]
+  },
+  {
+    "id": "mars-dust-devil-heard",
+    "category": "planetary-science",
+    "question": "The Day a Dust Devil Passed Over a Mars Rover",
+    "hashtags": "#shorts #science #planetary",
+    "facts": [
+      "This is what a surprise on Mars looks like in the data. A small spinning column of dust passed over the Perseverance rover while its instruments were recording.",
+      "This separate NASA visualization shows the shape of a Martian dust devil. Spinning air picks up loose grains, and those grains make the column visible.",
+      "Back at the rover, the top panel shows what the navigation camera could see. The enhanced view below helps reveal the moving dust in the scene.",
+      "This earlier view from the landing cameras shows the dusty terrain from above. On the ground, the rover also had instruments that could record an encounter directly.",
+      "The microphone recorded wind and the sound of particles as they struck the rover. The pressure reading and images helped scientists interpret what the microphone picked up.",
+      "A dust devil can move past in seconds. A camera can catch its shape, and the instruments on the rover can help show what it was doing."
+    ],
+    "assets": [
+      {
+        "id": "mars-dust-devil-heard-cam1",
+        "description": "NASA presentation of wind, imaging and microphone measurements from the rover encounter.",
+        "source": "https://science.nasa.gov/photojournal/nasas-perseverance-records-a-martian-dust-devil/",
+        "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25657/PIA25657.mp4",
+        "credit": "NASA/JPL-Caltech/LANL/CNES/CNRS/INTA-CSIC/Space Science Institute/ISAE-Supaero",
+        "source_label": "PERSEVERANCE / IMAGING AND SENSOR DATA",
+        "framing": "fit"
+      },
+      {
+        "id": "mars-dust-devil-heard-cam2",
+        "description": "NASA animation of a Martian dust devil in Amazonis Planitia.",
+        "source": "https://science.nasa.gov/resource/mars-whirling-dust-devil-2/",
+        "download": "https://assets.science.nasa.gov/content/dam/science/psd/mars/videos/2024/5219_mro20120404-640.mp4",
+        "credit": "NASA Science",
+        "source_label": "NASA / VISUALIZATION",
+        "framing": "fit"
+      },
+      {
+        "id": "mars-dust-devil-heard-cam3",
+        "source": "https://science.nasa.gov/resource/perseverance-rovers-descent-and-touchdown-on-mars-onboard-camera-views/",
+        "download": "https://images-assets.nasa.gov/video/JPL-20210222-M2020f-0001-Perseverance%20Rover%E2%80%99s%20Descent%20and%20Touchdown%20on%20Mars/JPL-20210222-M2020f-0001-Perseverance%20Rover%E2%80%99s%20Descent%20and%20Touchdown%20on%20Mars~small.mp4",
+        "description": "Actual views from cameras aboard the vehicle during descent and landing.",
+        "credit": "NASA/JPL-Caltech",
+        "source_label": "NASA/JPL-CALTECH",
+        "focus_x": 0.5
+      }
+    ],
+    "sources": [
+      "https://science.nasa.gov/photojournal/nasas-perseverance-records-a-martian-dust-devil/",
+      "https://science.nasa.gov/resource/mars-whirling-dust-devil-2/",
+      "https://science.nasa.gov/resource/perseverance-rovers-descent-and-touchdown-on-mars-onboard-camera-views/"
+    ]
+  },
+  {
+    "id": "octopus-robot-zoom",
+    "category": "ocean-technology",
+    "question": "Why a Deep Sea Robot Used an Octopus to Test Its Camera",
+    "hashtags": "#shorts #science #ocean",
+    "facts": [
+      "This octopus helped test a deep sea robot. The team was checking its cameras on a dive, and the animal gave them a target that could move.",
+      "Here is what preparing a research vehicle looks like on another expedition. Down below, a camera has to work with artificial light and very little room to maneuver.",
+      "Start with the wide view to see where the octopus sits. Then watch how much more the camera can reveal when the researchers move in for detail.",
+      "This separate wide view shows why context matters on a dive. With just a close view, you might miss what an animal is attached to or hiding beside.",
+      "In the close view, you can see a tube called a siphon. Water passes through it, and forcing water out is one way an octopus can move.",
+      "Wide views tell the team where to look. Close views show which details are worth noticing. Using both turned one encounter into a test of the camera."
+    ],
+    "assets": [
+      {
+        "id": "octopus-robot-zoom-cam1",
+        "source": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-express-ex2301-gallery-media-ex2301-dive04-octopus-3/",
+        "download": "https://oceanexplorer.noaa.gov/wp-content/uploads/2023/04/ex2301-dive04-octopus-3-640x360-1.mp4",
+        "credit": "NOAA Ocean Exploration, 2023 Shakedown + EXPRESS West Coast Exploration",
+        "description": "A deep sea octopus and close views of its siphon.",
+        "source_label": "NOAA OCEAN EXPLORATION"
+      },
+      {
+        "id": "octopus-robot-zoom-cam2",
+        "source": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-seascape-alaska-ex2304-gallery-media-dive01-unexplored-planet/",
+        "download": "https://oceanexplorer.noaa.gov/wp-content/uploads/2023/07/dive01-unexplored-planet-640x360-1.mp4",
+        "credit": "NOAA Ocean Exploration, Seascape Alaska",
+        "description": "A research vehicle being prepared aboard a ship during another expedition.",
+        "source_label": "NOAA OCEAN EXPLORATION",
+        "focus_x": 0.5,
+        "framing": "fit"
+      },
+      {
+        "id": "octopus-robot-zoom-cam3",
+        "source": "https://oceanexplorer.noaa.gov/multimedia/video-playlist-forestoftheweird/",
+        "download": "https://oceanexplorer.noaa.gov/wp-content/uploads/2018/05/forest-1280x720-1.mp4",
+        "credit": "NOAA Ocean Exploration, 2017 Laulima O Ka Moana",
+        "description": "A rocky seamount with many upright glass sponges, most facing the same direction.",
+        "source_label": "NOAA OCEAN EXPLORATION",
+        "focus_x": 0.5
+      }
+    ],
+    "sources": [
+      "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-express-ex2301-gallery-media-ex2301-dive04-octopus-3/",
+      "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-seascape-alaska-ex2304-gallery-media-dive01-unexplored-planet/",
+      "https://oceanexplorer.noaa.gov/multimedia/video-playlist-forestoftheweird/"
+    ]
+  },
+  {
+    "id": "casper-octopus-four-km",
+    "category": "ocean-discoveries",
+    "hashtags": "#shorts #deepsea #octopus",
+    "question": "Why did a ghostlike octopus surprise a dive team near Hawaii?",
+    "facts": [
+      "In 2016 an ROV found a pale, finless octopod on the seafloor deeper than 4,000 meters near Hawaii. It was nicknamed Casper.",
+      "The scientists noted there were no published reports of finless octopods deeper than 4,000 meters at the time. Dumbo octopuses have fins.",
+      "Distinguish the separate dumbo octopus footage from the original Casper sighting."
+    ],
+    "sources": [
+      "https://oceanexplorer.noaa.gov/multimedia/video-playlist-best-casper/",
+      "https://oceanexplorer.noaa.gov/multimedia/video-playlist-arctic-dumbo/",
+      "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex1903-logs-june28-media-ex1402-dumbo/",
+      "https://oceanexplorer.noaa.gov/multimedia/video-shorts-ex1907-dumbo1/"
+    ],
+    "assets": [
+      {
+        "id": "casper-rov",
+        "source": "https://oceanexplorer.noaa.gov/multimedia/video-playlist-best-casper/",
+        "download": "https://oceanexplorer.noaa.gov/wp-content/uploads/2025/04/EX1603_DIVE01_20160227_640x360.mp4",
+        "credit": "NOAA Ocean Exploration, 2016 Hohonu Moana",
+        "description": "Real footage of the pale octopod nicknamed Casper resting on the seafloor.",
+        "source_label": "NOAA OCEAN EXPLORATION",
+        "focus_x": 0.5
+      },
+      {
+        "id": "casper-dumbo-arctic",
+        "source": "https://oceanexplorer.noaa.gov/multimedia/video-playlist-arctic-dumbo/",
+        "download": "https://oceanexplorer.noaa.gov/wp-content/uploads/2018/05/dumbo_octopus_1280x720.mp4",
+        "credit": "The Hidden Ocean 2016: Chukchi Borderlands, Oceaneering-DSSI",
+        "description": "A finned Arctic dumbo octopus swimming in open water.",
+        "source_label": "NOAA OCEAN EXPLORATION",
+        "focus_x": 0.5
+      },
+      {
+        "id": "casper-dumbo-gulf",
+        "source": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex1903-logs-june28-media-ex1402-dumbo/",
+        "download": "https://oceanexplorer.noaa.gov/wp-content/uploads/2025/04/ex1402-dumbo-640x360-2.mp4",
+        "credit": "NOAA Ocean Exploration",
+        "description": "A finned octopod on a rocky slope, shown for comparison.",
+        "source_label": "NOAA OCEAN EXPLORATION",
+        "focus_x": 0.5
+      },
+      {
+        "id": "casper-dumbo-se",
+        "framing": "fit",
+        "source": "https://oceanexplorer.noaa.gov/multimedia/video-shorts-ex1907-dumbo1/",
+        "download": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/03/ex1907-dumbo1.mp4",
+        "credit": "NOAA Ocean Exploration, 2019 Southeastern U.S. Deep-sea Exploration",
+        "description": "A brown dumbo octopus on the bottom, in a separate NOAA dive.",
+        "source_label": "NOAA OCEAN EXPLORATION",
+        "focus_x": 0.5
+      }
+    ]
+  },
+  {
+    "id": "perseverance-sky-crane",
+    "category": "missions-and-instruments",
+    "hashtags": "#shorts #mars #nasa",
+    "question": "How did NASA lower a car-sized rover to Mars without a landing platform?",
+    "facts": [
+      "NASA landed Perseverance in February 2021. The parachute slowed the vehicle, and the heat shield fell away, giving the vehicle a view of the ground.",
+      "The rocket-powered descent stage lowered Perseverance on cables. When the rover was safely on its wheels the cables were cut and the descent stage flew away.",
+      "The vehicle had to land autonomously. Use real camera views and label Mission Control on Earth."
+    ],
+    "sources": [
+      "https://science.nasa.gov/resource/perseverance-rovers-descent-and-touchdown-on-mars-onboard-camera-views/",
+      "https://www.jpl.nasa.gov/videos/perseverance-rover-lands-on-mars-as-the-world-watches/",
+      "https://www.jpl.nasa.gov/news/nasas-mars-perseverance-rover-provides-front-row-seat-to-landing-first-audio-recording-of-red-planet/"
+    ],
+    "assets": [
+      {
+        "id": "mars-sky-crane",
+        "source": "https://science.nasa.gov/resource/perseverance-rovers-descent-and-touchdown-on-mars-onboard-camera-views/",
+        "download": "https://images-assets.nasa.gov/video/JPL-20210222-M2020f-0001-Perseverance%20Rover%E2%80%99s%20Descent%20and%20Touchdown%20on%20Mars/JPL-20210222-M2020f-0001-Perseverance%20Rover%E2%80%99s%20Descent%20and%20Touchdown%20on%20Mars~small.mp4",
+        "description": "Actual views from cameras aboard the vehicle during descent and landing.",
+        "credit": "NASA/JPL-Caltech",
+        "source_label": "NASA/JPL-CALTECH",
+        "focus_x": 0.5
+      },
+      {
+        "id": "mars-parachute",
+        "source": "https://science.nasa.gov/resource/perseverance-rovers-descent-and-touchdown-on-mars-onboard-camera-views/",
+        "download": "https://assets.science.nasa.gov/content/dam/science/psd/mars/downloadable_items/4/5/45732_nasa_perseverance_parachute_deployment.mp4",
+        "description": "The parachute opening on a real upward-facing camera.",
+        "credit": "NASA/JPL-Caltech",
+        "source_label": "NASA/JPL-CALTECH",
+        "focus_x": 0.5
+      },
+      {
+        "id": "mars-world-watches",
+        "source": "https://www.jpl.nasa.gov/videos/perseverance-rover-lands-on-mars-as-the-world-watches/",
+        "download": "https://images-assets.nasa.gov/video/JPL-20210305-M2020f-0001Perseverance%20Lands%20on%20Mars%20UHD%20Master/JPL-20210305-M2020f-0001Perseverance%20Lands%20on%20Mars%20UHD%20Master~medium.mp4",
+        "description": "Actual parachute shot and contemporaneous Mission Control footage. Parts of the master are animation and are excluded.",
+        "credit": "NASA/JPL-Caltech",
+        "source_label": "NASA/JPL-CALTECH",
+        "focus_x": 0.5
+      }
+    ]
+  },
+  {
+    "id": "bigfin-squid-cables",
+    "category": "ocean-discoveries",
+    "hashtags": "#shorts #deepsea #squid",
+    "question": "What was the strange bundle of threads that NOAA filmed 2.4 kilometers down?",
+    "facts": [
+      "In 2021 NOAA filmed a bigfin squid around 2,385 meters deep off the West Florida Escarpment.",
+      "The arms and tentacles can bend at elbow-like angles and trail long thin filaments. NOAA noted adult sightings are unusual.",
+      "Do not present footage from the separate Alaska expedition as the day the bigfin squid was filmed."
+    ],
+    "sources": [
+      "https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2107-bigfinsquid/",
+      "https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2304-glass-squid/",
+      "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-seascape-alaska-ex2304-gallery-media-dive01-unexplored-planet/"
+    ],
+    "assets": [
+      {
+        "id": "bigfin-original",
+        "source": "https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2107-bigfinsquid/",
+        "download": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/11/dive10-bigfin-squid-640x360-1.mp4",
+        "credit": "NOAA Ocean Exploration, Windows to the Deep 2021",
+        "description": "Bigfin squid and its long threadlike limbs, observed at 2,385 meters.",
+        "source_label": "NOAA OCEAN EXPLORATION",
+        "focus_x": 0.5,
+        "framing": "fit"
+      },
+      {
+        "id": "bigfin-glass-compare",
+        "source": "https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2304-glass-squid/",
+        "download": "https://oceanexplorer.noaa.gov/wp-content/uploads/2023/07/dive01-glass-squid-1280x720-1.mp4",
+        "credit": "NOAA Ocean Exploration, Seascape Alaska",
+        "description": "A glass squid in the water column, a different animal shown for comparison.",
+        "source_label": "NOAA OCEAN EXPLORATION",
+        "focus_x": 0.5
+      },
+      {
+        "id": "bigfin-rov-context",
+        "source": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-seascape-alaska-ex2304-gallery-media-dive01-unexplored-planet/",
+        "download": "https://oceanexplorer.noaa.gov/wp-content/uploads/2023/07/dive01-unexplored-planet-640x360-1.mp4",
+        "credit": "NOAA Ocean Exploration, Seascape Alaska",
+        "description": "A research vehicle being prepared aboard a ship during another expedition.",
+        "source_label": "NOAA OCEAN EXPLORATION",
+        "focus_x": 0.5,
+        "framing": "fit"
+      }
+    ]
+  },
+  {
+    "id": "glass-sponges-seafloor-forest",
+    "category": "ocean-ecosystems",
+    "hashtags": "#shorts #deepsea #ocean",
+    "question": "Why did the remotely operated vehicle find a forest of glass sponges?",
+    "facts": [
+      "NOAA saw glass sponges aligned with the water current on Ridge Seamount in 2017.",
+      "Sponges are animals that filter particles from water. Glass sponges have silica-based skeletons.",
+      "In a separate American Samoa dive in 2026 NOAA filmed a glass sponge about two meters high."
+    ],
+    "sources": [
+      "https://oceanexplorer.noaa.gov/multimedia/video-playlist-forestoftheweird/",
+      "https://oceanexplorer.noaa.gov/multimedia/large-deep-sea-glass-sponge/",
+      "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-seascape-alaska-ex2304-gallery-media-dive01-unexplored-planet/"
+    ],
+    "assets": [
+      {
+        "id": "glass-forest",
+        "source": "https://oceanexplorer.noaa.gov/multimedia/video-playlist-forestoftheweird/",
+        "download": "https://oceanexplorer.noaa.gov/wp-content/uploads/2018/05/forest-1280x720-1.mp4",
+        "credit": "NOAA Ocean Exploration, 2017 Laulima O Ka Moana",
+        "description": "A rocky seamount with many upright glass sponges, most facing the same direction.",
+        "source_label": "NOAA OCEAN EXPLORATION",
+        "focus_x": 0.5
+      },
+      {
+        "id": "glass-tall",
+        "source": "https://oceanexplorer.noaa.gov/multimedia/large-deep-sea-glass-sponge/",
+        "download": "https://oceanexplorer.noaa.gov/wp-content/uploads/2026/10/ex2606-dive07-sponge-640x360-1.mp4",
+        "credit": "NOAA Ocean Exploration, 2026 American Samoa ROV + Mapping Exploration",
+        "description": "A two-meter glass sponge from a separate dive in American Samoa.",
+        "source_label": "NOAA OCEAN EXPLORATION",
+        "focus_x": 0.5
+      },
+      {
+        "id": "glass-water",
+        "source": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-seascape-alaska-ex2304-gallery-media-dive01-unexplored-planet/",
+        "download": "https://oceanexplorer.noaa.gov/wp-content/uploads/2023/07/dive01-unexplored-planet-640x360-1.mp4",
+        "credit": "NOAA Ocean Exploration, Seascape Alaska",
+        "description": "Open-water animals from a separate NOAA expedition, used as context.",
+        "source_label": "NOAA OCEAN EXPLORATION",
+        "focus_x": 0.5,
+        "framing": "fit"
+      }
+    ]
+  },
+  {
+    "id": "kilauea-200-meter-lava-fountain",
+    "category": "natural-events",
+    "hashtags": "#shorts #volcano #kilauea",
+    "question": "How did a volcano in Hawaii throw lava 200 meters into the sky?",
+    "sources": [
+      "https://www.usgs.gov/observatories/hvo/news/photo-video-chronology-episode-56-lava-fountaining-summit-kilauea",
+      "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-11-06T18%3A16%3A51%2B00%3A00",
+      "https://www.usgs.gov/observatories/hvo/news/volcano-watch-such-great-heights-measuring-kilaueas-lava-fountains"
+    ],
+    "facts": [
+      "Episode 56 of the Kilauea summit eruption took place November 5, 2026. The north vent fountained for almost six hours and reached about 200 meters or 660 feet.",
+      "Volcanic gases expand as magma rises. Lava built up on and flowed across the crater floor. The pale plume above the vent carried volcanic gas and fine particles.",
+      "Fountaining stopped at 6:01 p.m. local time. The six videos are public-domain USGS webcam timelapses of this same event. Do not present the timelapses as real-time speed."
+    ],
+    "assets": [
+      {
+        "id": "kilauea-v3",
+        "description": "South rim close-up of the bright orange lava fountain.",
+        "source": "https://www.usgs.gov/media/videos/november-5-2026-video-kilauea-summit-episode-56-lava-fountain-v3cam",
+        "download": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/video/vlc-record-2026-11-09-09h41m44s-V3cam20261105M.avi--converted.mp4",
+        "credit": "USGS Hawaiian Volcano Observatory / V3cam (public domain)",
+        "source_label": "USGS TIMELAPSE  /  V3CAM",
+        "in_point": 6.2,
+        "focus_x": 0.51
+      },
+      {
+        "id": "kilauea-v1",
+        "description": "Early red overflow and spatter seen from the northwest rim.",
+        "source": "https://www.usgs.gov/media/videos/november-5-2026-video-kilauea-summit-episode-56-lava-fountain-v1cam",
+        "download": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/video/vlc-record-2026-11-09-09h43m57s-V1cam20261105M.avi--converted.mp4",
+        "credit": "USGS Hawaiian Volcano Observatory / V1cam (public domain)",
+        "source_label": "USGS TIMELAPSE  /  V1CAM",
+        "in_point": 0.45,
+        "focus_x": 0.48
+      },
+      {
+        "id": "kilauea-k2",
+        "description": "Wide view of the fountain under a large white volcanic plume.",
+        "source": "https://www.usgs.gov/media/videos/november-5-2026-video-kilauea-summit-episode-56-lava-fountain-k2cam",
+        "download": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/video/vlc-record-2026-11-09-09h47m08s-K2cam20261105M.avi--converted.mp4",
+        "credit": "USGS Hawaiian Volcano Observatory / K2cam (public domain)",
+        "source_label": "USGS TIMELAPSE  /  K2CAM",
+        "in_point": 8.1,
+        "focus_x": 0.49
+      },
+      {
+        "id": "kilauea-kp",
+        "description": "Distant plume above the caldera, seen from Mauna Loa.",
+        "source": "https://www.usgs.gov/media/videos/november-5-2026-video-kilauea-summit-episode-56-lava-fountain-and-plume-kpcam",
+        "download": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/video/vlc-record-2026-11-09-09h40m51s-KPcam20261105M.avi--converted.mp4",
+        "credit": "USGS Hawaiian Volcano Observatory / KPcam (public domain)",
+        "source_label": "USGS TIMELAPSE  /  KPCAM",
+        "in_point": 0.12,
+        "focus_x": 0.54
+      },
+      {
+        "id": "kilauea-kw",
+        "description": "Lava flows crossing the crater floor beside the north vent.",
+        "source": "https://www.usgs.gov/media/videos/november-5-2026-video-kilauea-summit-episode-56-lava-fountain-kwcam",
+        "download": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/video/vlc-record-2026-11-09-09h45m37s-KWcam20261105M.avi--converted.mp4",
+        "credit": "USGS Hawaiian Volcano Observatory / KWcam (public domain)",
+        "source_label": "USGS TIMELAPSE  /  KWCAM",
+        "in_point": 8.1,
+        "focus_x": 0.92
+      },
+      {
+        "id": "kilauea-b1",
+        "description": "The flows continue to glow after the fountain dies down.",
+        "source": "https://www.usgs.gov/media/videos/november-5-2026-video-kilauea-summit-episode-56-lava-fountain-b1cam",
+        "download": "https://usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/video/vlc-record-2026-11-09-09h49m31s-B1cam20261105M.avi--converted.mp4",
+        "credit": "USGS Hawaiian Volcano Observatory / B1cam (public domain)",
+        "source_label": "USGS TIMELAPSE  /  B1CAM",
+        "in_point": 20.4,
+        "focus_x": 0.47
+      }
+    ]
+  },
+  {
+    "id": "milky-way-radio-burst",
+    "category": "cosmic-mysteries",
+    "question": "Where did the radio flash that lasted one millisecond come from?",
+    "sources": [
+      "https://svs.gsfc.nasa.gov/13751/",
+      "https://www.nature.com/articles/s41586-020-2872-x"
+    ],
+    "facts": [
+      "On April 28, 2020, radio telescopes caught the first known fast radio burst from within the Milky Way. The radio flash lasted about a millisecond.",
+      "The radio flash came from a magnetar also producing an X-ray flare. A magnetar is the city-sized remnant of a dead star with an extremely strong magnetic field.",
+      "This event established that magnetars can make fast radio bursts. It did not establish a source for every fast radio burst. The orbital Swift shot and magnetar clips are visualizations."
+    ],
+    "assets": [
+      {
+        "id": "frb-close-flare",
+        "description": "Close-up artist illustration of the April 28 flare and plume.",
+        "source": "https://svs.gsfc.nasa.gov/13751/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a010000/a013700/a013751/CU_burst_final.mp4",
+        "credit": "NASA Goddard Space Flight Center / Chris Smith (USRA)",
+        "illustration": true
+      },
+      {
+        "id": "frb-wide-storm",
+        "description": "Wide view of the magnetar, showing a storm of X-ray flashes.",
+        "source": "https://svs.gsfc.nasa.gov/13751/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a010000/a013700/a013751/wideshotfinalnolensflare110220.mp4",
+        "credit": "NASA Goddard Space Flight Center / Chris Smith (USRA)",
+        "illustration": true
+      },
+      {
+        "id": "frb-swift",
+        "description": "Artist view of the Swift X-ray observatory passing Earth.",
+        "source": "https://svs.gsfc.nasa.gov/14786/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a010000/a014700/a014786/Swift_S1_v2_4k60.mp4",
+        "credit": "NASA Goddard Space Flight Center Conceptual Image Lab",
+        "illustration": true
+      },
+      {
+        "id": "frb-field-lines",
+        "description": "Flyby wrapping around the magnetar and its powerful field lines.",
+        "source": "https://svs.gsfc.nasa.gov/13751/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a010000/a013700/a013751/WS_flyby_field_lines_always_on_final.mp4",
+        "credit": "NASA Goddard Space Flight Center / Chris Smith (USRA)",
+        "illustration": true
+      },
+      {
+        "id": "frb-overhead-storm",
+        "description": "Overhead view illustrating smaller flashes on the magnetar surface.",
+        "source": "https://svs.gsfc.nasa.gov/13751/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a010000/a013700/a013751/MS_overhead_burst_storm_final.mp4",
+        "credit": "NASA Goddard Space Flight Center / Chris Smith (USRA)",
+        "illustration": true
+      },
+      {
+        "id": "frb-field-emergence",
+        "description": "Flyby during which the magnetar field lines appear.",
+        "source": "https://svs.gsfc.nasa.gov/13751/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a010000/a013700/a013751/WS_flyby_activate_field_lines_final.mp4",
+        "credit": "NASA Goddard Space Flight Center / Chris Smith (USRA)",
+        "illustration": true
+      }
+    ]
+  },
+  {
+    "id": "voyager-golden-record-alien-message",
+    "category": "search-for-life",
+    "question": "How would an alien figure out what is on the Voyager Golden Record?",
+    "sources": [
+      "https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/",
+      "https://science.nasa.gov/mission/voyager/golden-record-contents/"
+    ],
+    "facts": [
+      "Both Voyager spacecraft launched in 1977 with a gold-plated copper phonograph record. It is a time capsule in case another civilization ever finds a spacecraft.",
+      "The record contains images, sounds from Earth, music, and spoken greetings in 55 languages. The cover has pictures explaining playback and uses pulsars to point back to Earth.",
+      "No one knows whether a civilization will ever find it. The shots are artist depictions of the spacecraft, not footage filmed in deep space and not evidence of contact."
+    ],
+    "assets": [
+      {
+        "id": "voyager-beauty-1",
+        "description": "First NASA beauty shot of Voyager in space.",
+        "source": "https://svs.gsfc.nasa.gov/15120/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015120/15120_VoyagerBeauty_S01_1080.mp4",
+        "credit": "NASA / Jonathan North",
+        "illustration": true
+      },
+      {
+        "id": "voyager-beauty-2",
+        "description": "Second NASA beauty shot of Voyager in space from a different angle.",
+        "source": "https://svs.gsfc.nasa.gov/15120/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015120/15120_VoyagerBeauty_S02_1080.mp4",
+        "credit": "NASA / Jonathan North",
+        "illustration": true
+      },
+      {
+        "id": "voyager-beauty-3",
+        "description": "Third NASA beauty shot of Voyager in space.",
+        "source": "https://svs.gsfc.nasa.gov/15120/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015120/15120_VoyagerBeauty_S03_1080.mp4",
+        "credit": "NASA / Jonathan North",
+        "illustration": true
+      },
+      {
+        "id": "voyager-beauty-4",
+        "description": "Fourth NASA beauty shot of Voyager in space.",
+        "source": "https://svs.gsfc.nasa.gov/15120/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015120/15120_VoyagerBeauty_S04_1080.mp4",
+        "credit": "NASA / Jonathan North",
+        "illustration": true
+      },
+      {
+        "id": "voyager-beauty-5",
+        "description": "Fifth NASA beauty shot of Voyager in space.",
+        "source": "https://svs.gsfc.nasa.gov/15120/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015120/15120_VoyagerBeauty_S05_1080.mp4",
+        "credit": "NASA / Jonathan North",
+        "illustration": true
+      }
+    ]
+  },
+  {
+    "id": "black-hole-shreds-star-tides",
+    "category": "deep-universe",
+    "question": "How can a black hole tear a star into a glowing stream?",
+    "sources": [
+      "https://svs.gsfc.nasa.gov/14620/",
+      "https://svs.gsfc.nasa.gov/12499/",
+      "https://svs.gsfc.nasa.gov/13326/"
+    ],
+    "facts": [
+      "If a star passes too close to a supermassive black hole, the near side feels a stronger pull than the far side. Tidal forces can stretch and pull the star apart.",
+      "Some stellar material can spiral around the black hole. Debris can collide and heat up and emit light. The effect is called a tidal disruption event.",
+      "The visualizations show the disruption and illustrate an accretion disk. Disk simulations on the source page are generic examples, not direct footage of the same event."
+    ],
+    "assets": [
+      {
+        "id": "star-shredding-svs",
+        "description": "Artist animation of a star pulled into a long streamer by a black hole.",
+        "source": "https://svs.gsfc.nasa.gov/14620/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a010000/a014600/a014620/3-Tidal_disruption_by_black_hole-HD.mp4",
+        "credit": "NASA Goddard Space Flight Center",
+        "framing": "fit",
+        "illustration": true
+      },
+      {
+        "id": "black-hole-disk-orbit",
+        "description": "NASA simulation orbiting the bright disk surrounding a black hole.",
+        "source": "https://svs.gsfc.nasa.gov/13326/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a010000/a013300/a013326/BH_Accretion_Disk_Sim_360_1080.mp4",
+        "credit": "NASA Goddard Space Flight Center / Jeremy Schnittman",
+        "framing": "fit",
+        "illustration": true
+      },
+      {
+        "id": "black-hole-disk-edge",
+        "description": "Edge-on simulation of a black hole and luminous disk.",
+        "source": "https://svs.gsfc.nasa.gov/13326/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a010000/a013300/a013326/BH_AccretionDisk_Sim_Stationary_WebSize.mp4",
+        "credit": "NASA Goddard Space Flight Center / Jeremy Schnittman",
+        "framing": "fit",
+        "illustration": true
+      }
+    ]
+  },
+  {
+    "id": "saturn-rings-edge-on",
+    "category": "solar-system",
+    "question": "Why do Saturn's rings seem to vanish?",
+    "sources": ["https://science.nasa.gov/missions/hubble/hubble-views-saturn-ring-plane-crossing/", "https://science.nasa.gov/resource/the-great-crossing/"],
+    "facts": ["Saturn's rings are very wide and very thin. Their apparent angle from Earth changes as Saturn and Earth orbit the Sun.", "Near a ring-plane crossing, our view is nearly edge-on. The rings can look like a thin line or seem to disappear in a small telescope. The rings themselves are still present.", "A similar visual effect occurs as Cassini crosses the ring plane. The Great Crossing is a sequence made from Cassini images with interpolated frames. The Hubble clip is a visualization of moons crossing in front of Saturn."],
+    "assets": [
+      {"id":"cassini-crossing","description":"Cassini sequence of Saturn's rings tilting to edge-on and opening on the unlit side, with interpolated frames.","source":"https://science.nasa.gov/resource/the-great-crossing/","download":"https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/PIA08356.mp4","credit":"NASA/JPL/Space Science Institute"},
+      {"id":"hubble-moons","framing":"fit","description":"Hubble science visualization of Saturn with nearly edge-on rings and moons crossing in front.","source":"https://science.nasa.gov/asset/hubble/science-visualization-of-moons-crossing-the-face-of-saturn/","download":"https://assets.science.nasa.gov/content/dam/science/missions/hubble/solar-system/saturn/STScI-01EVSNZ5SYTNMHJNNABTMREH2J.mp4","credit":"NASA, ESA, Gregory Bacon (STScI)"}
+    ]
+  },
+  {
+    "id": "jupiter-auroras-infrared",
+    "category": "solar-system",
+    "question": "What can an infrared camera see in Jupiter's auroras?",
+    "sources": ["https://science.nasa.gov/asset/webb/pullout-of-aurora-observations-on-jupiter/", "https://science.nasa.gov/photojournal/jupiters-southern-lights/"],
+    "facts": ["Jupiter has auroras near its poles. The Webb aurora footage uses near-infrared observations, so it is not the view a person would see directly.", "Webb can detect light emitted by an ion called H3+, formed after energetic electrons collide with molecular hydrogen. The emission changed faster than scientists had expected.", "Juno's view of the southern aurora is a false-color animation. Distinguish it from the Webb observations and do not describe either palette as natural human-eye color."],
+    "assets": [
+      {"id":"webb-jupiter","framing":"fit","description":"Webb near-infrared aurora video next to a view of Jupiter that locates the aurora.","source":"https://science.nasa.gov/asset/webb/pullout-of-aurora-observations-on-jupiter/","download":"https://assets.science.nasa.gov/content/dam/science/missions/webb/science/2025/05/STScI-01JT5Z6J9QYHQWVKVCQ3XW0VX9.mp4","credit":"NASA, ESA, CSA, STScI and contributors listed on the source page"},
+      {"id":"juno-south","description":"False-color animation of southern auroras from Juno spacecraft data.","source":"https://science.nasa.gov/photojournal/jupiters-southern-lights/","download":"https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia21/pia21643/PIA21643_looped-M4-900x900.mp4","credit":"NASA/JPL-Caltech/SwRI/ASI/INAF/JIRAM"}
+    ]
+  },
+  {
+    "id": "lunar-eclipse-red-moon",
+    "category": "solar-system",
+    "question": "Why does the Moon turn red inside Earth's shadow?",
+    "sources": ["https://svs.gsfc.nasa.gov/11828/", "https://svs.gsfc.nasa.gov/5604/", "https://svs.gsfc.nasa.gov/4341/"],
+    "facts": ["A total lunar eclipse happens when the Moon moves into Earth's central shadow, the umbra, which blocks direct sunlight.", "Some sunlight passes through Earth's atmosphere and bends into the shadow. The atmosphere scatters more of the blue light, leaving redder light that can illuminate the Moon.", "The shadow-view footage visualizes the March 2026 eclipse. The view from the Moon is a visualization of the September 2015 eclipse. Do not imply they are recordings of the same event."],
+    "assets": [
+      {"id":"lunar-shadow","framing":"fit","description":"Diagram of the Moon moving through Earth's shadow during the March 2026 eclipse.","source":"https://svs.gsfc.nasa.gov/5604/","download":"https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005604/umbracam_gen_202603_720p30.mp4","credit":"NASA Scientific Visualization Studio / Ernie Wright"},
+      {"id":"earth-red-rim","description":"Animation from the Moon's point of view during a 2015 eclipse, showing a red rim around Earth.","source":"https://svs.gsfc.nasa.gov/4341/","download":"https://svs.gsfc.nasa.gov/vis/a000000/a004300/a004341/from_moon_1080p30.mp4","credit":"NASA Scientific Visualization Studio"}
+    ]
+  },
+  {
+    "id": "solar-eclipse-moving-shadow",
+    "category": "solar-system",
+    "question": "Why does a total solar eclipse trace a narrow path?",
+    "sources": ["https://svs.gsfc.nasa.gov/20233/", "https://svs.gsfc.nasa.gov/5656/"],
+    "facts": ["A solar eclipse occurs when the Moon passes between Earth and the Sun and casts a shadow on Earth.", "Only locations inside the central shadow see the solar disk completely covered. Farther out, a viewer in the partial shadow sees only part of the solar disk covered.", "As the Moon moves and Earth turns, the central shadow traces a moving path. The NASA globe animation visualizes the historical August 12, 2026 eclipse."],
+    "assets": [
+      {"id":"sun-moon-geometry","framing":"fit","description":"NASA animation of Moon passing between Earth and the Sun.","source":"https://svs.gsfc.nasa.gov/20233/","download":"https://svs.gsfc.nasa.gov/vis/a020000/a020200/a020233/Solar_eclipseHD.mp4","credit":"NASA Goddard Space Flight Center Conceptual Image Lab"},
+      {"id":"eclipse-path-globe","description":"Vertical NASA visualization following the Moon's shadow across Earth on August 12, 2026.","source":"https://svs.gsfc.nasa.gov/5656/","download":"https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005656/eclipse_202608_global_v_1920p30.mp4","credit":"NASA Scientific Visualization Studio / Ernie Wright"}
+    ]
+  },
+  {
+    "id": "why-moon-shows-same-face",
+    "category": "solar-system",
+    "question": "If the Moon spins, why do we keep seeing the same face?",
+    "sources": ["https://svs.gsfc.nasa.gov/4709/", "https://svs.gsfc.nasa.gov/14992/"],
+    "facts": ["The Moon turns once per orbit, keeping nearly the same hemisphere facing Earth. This is called synchronous rotation or tidal locking.", "Imagine walking a circle around a friend and always facing them. Your body makes a complete turn even though your friend sees your face.", "The far side still sees sunlight. Its phases are opposite those of the near side at the same time."],
+    "assets": [
+      {"id":"moon-spin-orbit","framing":"fit","description":"The Moon rotating once through one orbit, with a yellow orientation line.","source":"https://svs.gsfc.nasa.gov/4709/","download":"https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004709/orbit_720p30.mp4","credit":"NASA Scientific Visualization Studio / Ernie Wright"},
+      {"id":"moon-near-far","framing":"fit","description":"Side-by-side NASA animation of opposite lunar phases on the near and far sides.","source":"https://svs.gsfc.nasa.gov/14992/","download":"https://svs.gsfc.nasa.gov/vis/a010000/a014900/a014992/Moon_Phases_Near_Far_Waning_720.mp4","credit":"NASA Scientific Visualization Studio / Dan Gallagher"}
+    ]
+  },
+  {
+    "id": "artemis-ii-flyby-path",
+    "category": "missions-and-instruments",
+    "question": "Why did Artemis II loop around the Moon instead of landing?",
+    "sources": ["https://svs.gsfc.nasa.gov/20412/", "https://svs.gsfc.nasa.gov/5633/"],
+    "facts": ["Artemis II was a crewed test of Orion on a flyby around the far side of the Moon and back to Earth. NASA prepared the published route diagram before launch.", "The flyby was much higher than the close lunar orbits used by the Apollo missions and the Lunar Reconnaissance Orbiter.", "These are trajectory diagrams and artist's concepts. Do not claim footage is from a window or that the crew landed."],
+    "assets": [
+      {"id":"orion-trajectory","framing":"fit","description":"Nominal NASA Artemis II mission map showing departure, lunar flyby, and return.","source":"https://svs.gsfc.nasa.gov/20412/","download":"https://svs.gsfc.nasa.gov/vis/a020000/a020400/a020412/jsc2025m000169_Artemis_II_Mission_Map_720.mp4","credit":"NASA/JSC/Goddard"},
+      {"id":"orion-path-comparison","framing":"fit","description":"NASA artist concept comparing Orion flyby altitude with LRO and the Apollo missions.","source":"https://svs.gsfc.nasa.gov/20412/","download":"https://svs.gsfc.nasa.gov/vis/a020000/a020400/a020412/20412_Artemis_II_Path_Comparison_720.mp4","credit":"NASA Scientific Visualization Studio / Kim Dongjae and Jonathan North"}
+    ]
+  },
+  {
+    "id": "webb-folding-mirror",
+    "category": "missions-and-instruments",
+    "question": "How did Webb fit a mirror wider than its rocket?",
+    "sources": ["https://science.nasa.gov/mission/webb/webbs-mirrors/", "https://svs.gsfc.nasa.gov/20339/"],
+    "facts": ["Webb's primary mirror has eighteen hexagonal segments. It was wider than the available room in the rocket fairing.", "Two wings of the mirror folded for launch. Each wing carries three segments and unfolded in space.", "The footage shows NASA deployment animations. It is not live video from space."],
+    "assets": [
+      {"id":"webb-first-wing","description":"NASA animation showing one primary mirror wing unfolding.","source":"https://svs.gsfc.nasa.gov/20339/","download":"https://svs.gsfc.nasa.gov/vis/a020000/a020300/a020339/WEBB_Neg_J2_Primary_Mirror_Wing_Deployment_4k_30fps_h264.mp4","credit":"NASA Goddard Conceptual Image Lab / Adriana Manrique Gutierrez"},
+      {"id":"webb-second-wing","description":"NASA animation showing the other mirror wing unfolding.","source":"https://svs.gsfc.nasa.gov/20339/","download":"https://svs.gsfc.nasa.gov/vis/a020000/a020300/a020339/WEBB_Pos_J2_Primary_Mirror_Wing_Deployment_4k_30fps_h264.mp4","credit":"NASA Goddard Conceptual Image Lab / Adriana Manrique Gutierrez"}
+    ]
+  },
+  {
+    "id": "earth-aurora-green-light",
+    "category": "solar-system",
+    "question": "Why are the northern and southern lights so often green?",
+    "sources": ["https://science.nasa.gov/sun/auroras/", "https://svs.gsfc.nasa.gov/30179/", "https://svs.gsfc.nasa.gov/1175/"],
+    "facts": ["Auroras occur when energetic particles collide with atoms and molecules in Earth's upper atmosphere, causing them to emit light.", "Excited oxygen can emit green light near 100 kilometers altitude. Different gases and heights change the color.", "The ISS clip shows the southern lights. The IMAGE satellite material is a scientific observation, not the same event or an ordinary camera view."],
+    "assets": [
+      {"id":"iss-southern-lights","description":"Astronaut-photography timelapse of the southern lights over Earth.","source":"https://svs.gsfc.nasa.gov/30179/","download":"https://svs.gsfc.nasa.gov/vis/a030000/a030100/a030179/iss029_aurora_20110917_h265_720p.mp4","credit":"NASA Johnson Space Center Earth Science and Remote Sensing Unit"},
+      {"id":"image-satellite-aurora","description":"NASA IMAGE satellite view of an aurora, using a scientific instrument.","source":"https://svs.gsfc.nasa.gov/1175/","download":"https://svs.gsfc.nasa.gov/vis/a000000/a001100/a001175/a001175.mp4","credit":"NASA Scientific Visualization Studio and the IMAGE mission"}
+    ]
+  },
+  {
+    "id": "mars-rover-dust-devil",
+    "category": "missions-and-instruments",
+    "question": "What happened when a dust devil crossed a Mars rover?",
+    "sources": ["https://science.nasa.gov/photojournal/nasas-perseverance-records-a-martian-dust-devil/", "https://science.nasa.gov/blog/experiencing-a-dust-devil/"],
+    "facts": ["A dusty vortex passed over Perseverance on September 27, 2021. Its camera, weather instruments and microphone gathered complementary data.", "Scientists estimated it was 25 meters wide and at least 118 meters tall. These are estimates for that encounter only.", "One visual presents rover observations and a second is an animation from a different event or location. The edited Short replaces source audio, so do not tell viewers that a Martian recording is playing."],
+    "assets": [
+      {"id":"perseverance-vortex","description":"NASA presentation of wind, imaging and microphone measurements from the rover encounter.","source":"https://science.nasa.gov/photojournal/nasas-perseverance-records-a-martian-dust-devil/","download":"https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25657/PIA25657.mp4","credit":"NASA/JPL-Caltech/LANL/CNES/CNRS/INTA-CSIC/Space Science Institute/ISAE-Supaero"},
+      {"id":"mars-dust-animation","description":"NASA animation of a Martian dust devil in Amazonis Planitia.","source":"https://science.nasa.gov/resource/mars-whirling-dust-devil-2/","download":"https://assets.science.nasa.gov/content/dam/science/psd/mars/videos/2024/5219_mro20120404-640.mp4","credit":"NASA Science"}
+    ]
+  },
+  {
+    "id": "black-hole-bends-starlight",
+    "category": "solar-system",
+    "question": "How can a black hole distort the stars behind it?",
+    "sources": ["https://svs.gsfc.nasa.gov/14620/"],
+    "facts": ["A black hole's gravity curves the paths of light. Light from background stars can reach us by different paths, stretching or duplicating their apparent positions.", "The lensing changes as a virtual observer moves. A dark shadow is surrounded by distorted background starlight.", "These are simulations of an isolated black hole, not images taken by a camera near one. A bright disk is not necessary for lensing."],
+    "assets": [
+      {"id":"black-hole-orbit","description":"NASA simulation of a viewpoint orbiting a bare black hole among distorted background stars.","source":"https://svs.gsfc.nasa.gov/14620/","download":"https://svs.gsfc.nasa.gov/vis/a010000/a014600/a014620/1-Orbiting_a_bare_black_hole-HD.mp4","credit":"NASA Scientific Visualization Studio"},
+      {"id":"black-hole-approach","description":"NASA simulation of a camera approaching a bare black hole.","source":"https://svs.gsfc.nasa.gov/14620/","download":"https://svs.gsfc.nasa.gov/vis/a010000/a014600/a014620/2-Approaching_a_bare_black_hole-HD.mp4","credit":"NASA Scientific Visualization Studio"}
+    ]
+  }
+]
