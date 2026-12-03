@@ -17,7 +17,7 @@ VIDEO_API = 'https://gateway.maton.ai/youtube/'
 CHANNEL = 'UCovwtNBSLDVNAhOVuRduTew'
 MUSIC = 'Music: Dreamy Soundscape for Meditation, Relaxing Ambient Soundscape, Weightless Soundscape for Sleep by AmbiNet (Pixabay Content License).'
 THAI_ZONE = dt.timezone(dt.timedelta(hours=7))
-DAILY_LIMIT = 10
+DAILY_LIMIT = 15
 MATON_UPLOAD_RESERVE = 110
 TOPIC_MARKER = 'VDstudio Short: '
 SCENE_COUNT = 6

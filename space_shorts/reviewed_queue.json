@@ -436,5 +436,301 @@
         "voice": "Wide views tell the team where to look. Close views show which details are worth noticing. Using both turned one encounter into a test of the camera."
       }
     ]
+  },
+  {
+    "topic_id": "milky-way-radio-burst",
+    "available_from": "2026-12-04",
+    "title": "A One-Millisecond Radio Flash From Inside the Milky Way",
+    "scenes": [
+      {
+        "asset_id": "frb-close-flare",
+        "caption": "A FLASH FROM OUR OWN GALAXY",
+        "voice": "One day in April 2020, radio telescopes caught a flash from inside our own galaxy. The whole burst lasted roughly one millisecond."
+      },
+      {
+        "asset_id": "frb-wide-storm",
+        "caption": "THE SOURCE WAS A MAGNETAR",
+        "voice": "The source was a magnetar. That is the compact remnant of a dead star, with a magnetic field powerful enough to drive violent outbursts."
+      },
+      {
+        "asset_id": "frb-swift",
+        "caption": "A SURPRISING X RAY CLUE",
+        "voice": "What made it special was another clue. Satellites also detected an X ray flare from that magnetar, giving astronomers an independent signal to compare."
+      },
+      {
+        "asset_id": "frb-field-lines",
+        "caption": "LESS THAN AN EYEBLINK",
+        "voice": "The images here are visualizations. The discovery itself came from instruments measuring light across different wavelengths, even though the radio flash was so brief."
+      },
+      {
+        "asset_id": "frb-overhead-storm",
+        "caption": "ONE FLASH ANSWERED A QUESTION",
+        "voice": "Before then, most known fast radio bursts came from far outside the Milky Way. A source in our galaxy was easier to pin down."
+      },
+      {
+        "asset_id": "frb-field-emergence",
+        "caption": "THE MYSTERY IS STILL BIGGER",
+        "voice": "That flash showed magnetars can make fast radio bursts. Whether every burst has the same explanation is a different question, and it remains open."
+      }
+    ]
+  },
+  {
+    "topic_id": "voyager-golden-record-alien-message",
+    "available_from": "2026-12-04",
+    "title": "How an Alien Would Read Voyager's Golden Record",
+    "scenes": [
+      {
+        "asset_id": "voyager-beauty-1",
+        "caption": "A MESSAGE WITH NO SHARED LANGUAGE",
+        "voice": "Imagine finding a record made on another world, with no idea how to play it. That was the problem behind NASA's Golden Record."
+      },
+      {
+        "asset_id": "voyager-beauty-2",
+        "caption": "TWO COPIES LEFT EARTH",
+        "voice": "Both Voyager spacecraft carried a copy when they launched in 1977. Each record was made from gold plated copper and had a protective cover."
+      },
+      {
+        "asset_id": "voyager-beauty-3",
+        "caption": "HOW TO PLAY THE DISC",
+        "voice": "The cover had diagrams for placing the needle, choosing a rotation speed, and turning a recorded signal back into pictures. No written translation needed."
+      },
+      {
+        "asset_id": "voyager-beauty-4",
+        "caption": "WHY THE COVER SHOWS PULSARS",
+        "voice": "Another drawing points back toward Earth using pulsars. These are stars that give off regularly spaced pulses, so their timing can help identify them."
+      },
+      {
+        "asset_id": "voyager-beauty-5",
+        "caption": "A SMALL SAMPLE OF EARTH",
+        "voice": "The record carries photographs, music, natural sounds, and voices greeting a stranger in fifty five languages. It's a tiny collection from one planet."
+      },
+      {
+        "asset_id": "voyager-beauty-1",
+        "caption": "THE RECIPIENT IS UNKNOWN",
+        "voice": "The spacecraft views are artist depictions. The real records are traveling out there, but whether anyone will ever find them is still unknown."
+      }
+    ]
+  },
+  {
+    "topic_id": "black-hole-shreds-star-tides",
+    "available_from": "2026-12-04",
+    "title": "How a Black Hole Tears a Star Apart",
+    "scenes": [
+      {
+        "asset_id": "star-shredding-svs",
+        "caption": "A STAR GETS TOO CLOSE",
+        "voice": "A star can survive an orbit around a black hole. But if it passes close enough, gravity can start pulling the star apart."
+      },
+      {
+        "asset_id": "black-hole-disk-orbit",
+        "caption": "GRAVITY PULLS UNEVENLY",
+        "voice": "The side nearest the black hole feels a stronger pull than the far side. That difference produces a stretching force across the entire star."
+      },
+      {
+        "asset_id": "black-hole-disk-edge",
+        "caption": "THE STAR STRETCHES",
+        "voice": "When those tidal forces are strong enough, the material can be stretched into a stream. Astronomers call this a tidal disruption event."
+      },
+      {
+        "asset_id": "star-shredding-svs",
+        "caption": "DEBRIS CAN WRAP AROUND",
+        "voice": "Some of the gas can swing back around the black hole. In this illustration you can see how material might begin forming a disk."
+      },
+      {
+        "asset_id": "black-hole-disk-orbit",
+        "caption": "THE GAS STARTS TO GLOW",
+        "voice": "As streams collide or the gas moves through the disk, it can heat up and shine. Telescopes can pick up the resulting flare."
+      },
+      {
+        "asset_id": "black-hole-disk-edge",
+        "caption": "A BLACK HOLE CAN GIVE ITSELF AWAY",
+        "voice": "The black hole itself gives off no light from beyond its horizon. A star getting torn apart can show astronomers where it is hiding."
+      }
+    ]
+  },
+  {
+    "topic_id": "lunar-eclipse-red-moon",
+    "available_from": "2026-12-04",
+    "title": "Why the Moon Turns Red During a Lunar Eclipse",
+    "scenes": [
+      {
+        "asset_id": "lunar-shadow",
+        "caption": "THE MOON ENTERS EARTH'S SHADOW",
+        "voice": "If Earth blocks the Sun during a total lunar eclipse, why can you still see the Moon glowing red deep inside the shadow?"
+      },
+      {
+        "asset_id": "earth-red-rim",
+        "caption": "SUNLIGHT TAKES AN INDIRECT ROUTE",
+        "voice": "The Earth blocks direct sunlight. But some of that light passes through our atmosphere and bends, taking a different route into the shadow."
+      },
+      {
+        "asset_id": "lunar-shadow",
+        "caption": "BLUE LIGHT SCATTERS MORE",
+        "voice": "Our air scatters shorter blue wavelengths more strongly. As a beam travels along that long path, more of the blue light leaves it."
+      },
+      {
+        "asset_id": "earth-red-rim",
+        "caption": "RED LIGHT CAN STILL REACH THE MOON",
+        "voice": "The remaining light is redder, and some of it reaches the lunar surface. That is what can give the Moon its copper color."
+      },
+      {
+        "asset_id": "lunar-shadow",
+        "caption": "A VIEW FROM THE MOON",
+        "voice": "This illustration shows the idea from the Moon. Around the edge of Earth, the atmosphere would form a lit rim while the Sun is hidden."
+      },
+      {
+        "asset_id": "earth-red-rim",
+        "caption": "WHY THE SHADE CAN CHANGE",
+        "voice": "It's the same kind of filtering that can redden a sunset. The exact shade varies because the atmosphere is never quite the same."
+      }
+    ]
+  },
+  {
+    "topic_id": "why-moon-shows-same-face",
+    "available_from": "2026-12-04",
+    "title": "The Moon Spins. Why Do We See the Same Face?",
+    "scenes": [
+      {
+        "asset_id": "moon-spin-orbit",
+        "caption": "THE MOON REALLY DOES SPIN",
+        "voice": "If the Moon spins, why do the same broad markings keep showing up when you look at it? The trick is the timing."
+      },
+      {
+        "asset_id": "moon-near-far",
+        "caption": "ONE TURN PER ORBIT",
+        "voice": "The Moon takes about the same time to turn once as it takes to go around Earth once. Those two motions stay in sync."
+      },
+      {
+        "asset_id": "moon-spin-orbit",
+        "caption": "TRY WALKING IN A CIRCLE",
+        "voice": "Imagine walking in a circle around a friend while always looking at them. Halfway around, you're facing the opposite direction in the room."
+      },
+      {
+        "asset_id": "moon-near-far",
+        "caption": "THE FAR SIDE GETS SUNLIGHT",
+        "voice": "Keep walking and you end up facing your original direction. You've completed an entire turn without ever showing your friend the back of your head."
+      },
+      {
+        "asset_id": "moon-spin-orbit",
+        "caption": "THE ORBIT AND SPIN ARE IN SYNC",
+        "voice": "The Moon does something similar. We usually see nearly the same hemisphere, while spacecraft can image the lunar far side from another angle."
+      },
+      {
+        "asset_id": "moon-near-far",
+        "caption": "SAME FACE FROM EARTH",
+        "voice": "That far side still gets sunlight. Same face toward Earth and same face toward the Sun are very different things, which is how phases happen."
+      }
+    ]
+  },
+  {
+    "topic_id": "webb-folding-mirror",
+    "available_from": "2026-12-04",
+    "title": "How Webb Fit a Mirror Wider Than Its Rocket",
+    "scenes": [
+      {
+        "asset_id": "webb-first-wing",
+        "caption": "THE MIRROR WAS TOO WIDE",
+        "voice": "The James Webb Space Telescope needed a huge mirror to gather faint light. The problem was that the mirror was wider than its rocket."
+      },
+      {
+        "asset_id": "webb-second-wing",
+        "caption": "EIGHTEEN MIRROR SEGMENTS",
+        "voice": "Webb's main mirror is built from eighteen hexagonal segments. Together they form a much bigger light collecting surface than a single small mirror."
+      },
+      {
+        "asset_id": "webb-first-wing",
+        "caption": "THE SIDES FOLDED FOR LAUNCH",
+        "voice": "The segments on each outer wing could fold back. In that position, the telescope fit inside the protective shell on top of the rocket."
+      },
+      {
+        "asset_id": "webb-second-wing",
+        "caption": "THE FIRST WING UNFOLDED",
+        "voice": "After launch, the first wing swung outward. NASA's animation shows the movement that brought its three segments in line with the center."
+      },
+      {
+        "asset_id": "webb-first-wing",
+        "caption": "THE OTHER WING COMPLETED THE SHAPE",
+        "voice": "The other wing then unfurled to complete the shape. Both wings had to lock in place before the next part of the job."
+      },
+      {
+        "asset_id": "webb-second-wing",
+        "caption": "THE SEGMENTS HAD TO WORK AS ONE",
+        "voice": "Even fully unfolded, the segments needed detailed alignment to behave as one mirror. The design made it possible to launch that whole surface."
+      }
+    ]
+  },
+  {
+    "topic_id": "earth-aurora-green-light",
+    "available_from": "2026-12-04",
+    "title": "Why the Northern Lights Glow Green",
+    "scenes": [
+      {
+        "asset_id": "iss-southern-lights",
+        "caption": "A GREEN GLOW ABOVE EARTH",
+        "voice": "You might call this the northern lights, but this footage from orbit actually shows their southern counterpart. The green glow comes from the same process."
+      },
+      {
+        "asset_id": "image-satellite-aurora",
+        "caption": "ENERGY REACHES THE ATMOSPHERE",
+        "voice": "Energetic particles reach the upper atmosphere and hit atoms and molecules there. The collisions transfer energy to some of those gases."
+      },
+      {
+        "asset_id": "iss-southern-lights",
+        "caption": "OXYGEN CAN RELEASE GREEN LIGHT",
+        "voice": "When an excited oxygen atom gives up that energy, it can release green light. Multiply that by many atoms, and the air appears to glow."
+      },
+      {
+        "asset_id": "image-satellite-aurora",
+        "caption": "THE GLOW COMES FROM HIGH ABOVE",
+        "voice": "A lot of green emission happens about one hundred kilometers above the ground. Here, an instrument gives us a different view of auroral activity."
+      },
+      {
+        "asset_id": "iss-southern-lights",
+        "caption": "OTHER COLORS HAVE OTHER CAUSES",
+        "voice": "Auroras can be red or violet too. Which gases are involved and how high they are can change the colors that reach our eyes."
+      },
+      {
+        "asset_id": "image-satellite-aurora",
+        "caption": "A CLUE TO THE AIR ABOVE US",
+        "voice": "So the light tells you something about the invisible atmosphere it came from. That familiar green points straight to oxygen high above Earth."
+      }
+    ]
+  },
+  {
+    "topic_id": "artemis-ii-flyby-path",
+    "available_from": "2026-12-04",
+    "title": "Why Artemis II Flew Around the Moon Without Landing",
+    "scenes": [
+      {
+        "asset_id": "orion-trajectory",
+        "caption": "WHY FLY PAST WITHOUT LANDING",
+        "voice": "Why send four astronauts all the way to the Moon without landing? Artemis Two had a job that began long before touching the surface."
+      },
+      {
+        "asset_id": "orion-path-comparison",
+        "caption": "ORION HAD A DIFFERENT JOB",
+        "voice": "Orion needed a crewed test in deep space. The astronauts and mission control could use the flight to check what worked far from Earth."
+      },
+      {
+        "asset_id": "orion-trajectory",
+        "caption": "THE MAP SHOWS THE FLYBY",
+        "voice": "This route diagram shows Orion swinging around the lunar far side. The blue line on the map represents its broad return path toward Earth."
+      },
+      {
+        "asset_id": "orion-path-comparison",
+        "caption": "A DIFFERENT PATH FROM APOLLO",
+        "voice": "Apollo lunar landing missions went into much closer lunar orbits. A flyby can use a different path because the spacecraft doesn't need to descend."
+      },
+      {
+        "asset_id": "orion-trajectory",
+        "caption": "COMING HOME WAS PART OF THE TEST",
+        "voice": "The plan still demanded a safe return through Earth's atmosphere and a splashdown. Those parts were just as important to the test as the flyby."
+      },
+      {
+        "asset_id": "orion-path-comparison",
+        "caption": "A FLIGHT TO TEST THE SYSTEM",
+        "voice": "The route makes sense when you think of it as testing a spacecraft with people inside. The purpose of this mission was the journey."
+      }
+    ]
   }
 ]

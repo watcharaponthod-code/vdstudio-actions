@@ -571,6 +571,9 @@
   },
   {
     "id": "milky-way-radio-burst",
+    "hashtags": "#Shorts #Magnetar #MilkyWay",
+    "summary": "A magnetar in our own galaxy produced both a radio flash and an X-ray flare.",
+    "tags": ["fast radio burst", "magnetar", "Milky Way", "FRB 200428", "radio astronomy"],
     "category": "cosmic-mysteries",
     "question": "Where did the radio flash that lasted one millisecond come from?",
     "sources": [
@@ -635,6 +638,9 @@
   },
   {
     "id": "voyager-golden-record-alien-message",
+    "hashtags": "#Shorts #Voyager #GoldenRecord",
+    "summary": "NASA sent imagery, music, and greetings in 55 languages, with playback instructions on the Golden Record cover.",
+    "tags": ["Voyager Golden Record", "Voyager spacecraft", "alien message", "NASA Voyager", "pulsar map"],
     "category": "search-for-life",
     "question": "How would an alien figure out what is on the Voyager Golden Record?",
     "sources": [
@@ -691,6 +697,9 @@
   },
   {
     "id": "black-hole-shreds-star-tides",
+    "hashtags": "#Shorts #BlackHole #Astronomy",
+    "summary": "A tidal disruption event can occur when gravity pulls much harder on one side of a star than the other.",
+    "tags": ["black hole", "tidal disruption event", "star torn apart", "accretion disk", "astronomy"],
     "category": "deep-universe",
     "question": "How can a black hole tear a star into a glowing stream?",
     "sources": [
@@ -757,6 +766,9 @@
   },
   {
     "id": "lunar-eclipse-red-moon",
+    "hashtags": "#Shorts #LunarEclipse #BloodMoon",
+    "summary": "During a total lunar eclipse, sunlight filtered through Earth's atmosphere can give the Moon a red tint.",
+    "tags": ["lunar eclipse", "blood moon", "red moon", "Earth shadow", "total lunar eclipse"],
     "category": "solar-system",
     "question": "Why does the Moon turn red inside Earth's shadow?",
     "sources": ["https://svs.gsfc.nasa.gov/11828/", "https://svs.gsfc.nasa.gov/5604/", "https://svs.gsfc.nasa.gov/4341/"],
@@ -779,6 +791,9 @@
   },
   {
     "id": "why-moon-shows-same-face",
+    "hashtags": "#Shorts #Moon #TidalLocking",
+    "summary": "Tidal locking makes the Moon turn once in the time it takes to orbit Earth.",
+    "tags": ["tidal locking", "Moon rotation", "Moon far side", "synchronous rotation", "lunar orbit"],
     "category": "solar-system",
     "question": "If the Moon spins, why do we keep seeing the same face?",
     "sources": ["https://svs.gsfc.nasa.gov/4709/", "https://svs.gsfc.nasa.gov/14992/"],
@@ -790,6 +805,9 @@
   },
   {
     "id": "artemis-ii-flyby-path",
+    "hashtags": "#Shorts #ArtemisII #Orion",
+    "summary": "Artemis II tested Orion on a crewed lunar flyby and return to Earth.",
+    "tags": ["Artemis II", "Artemis 2", "Orion spacecraft", "lunar flyby", "NASA Moon mission"],
     "category": "missions-and-instruments",
     "question": "Why did Artemis II loop around the Moon instead of landing?",
     "sources": ["https://svs.gsfc.nasa.gov/20412/", "https://svs.gsfc.nasa.gov/5633/"],
@@ -801,6 +819,9 @@
   },
   {
     "id": "webb-folding-mirror",
+    "hashtags": "#Shorts #JWST #SpaceTelescope",
+    "summary": "NASA launched the James Webb Space Telescope with six mirror segments folded on two wings.",
+    "tags": ["James Webb Space Telescope", "JWST mirror", "folding mirror", "NASA telescope", "rocket fairing"],
     "category": "missions-and-instruments",
     "question": "How did Webb fit a mirror wider than its rocket?",
     "sources": ["https://science.nasa.gov/mission/webb/webbs-mirrors/", "https://svs.gsfc.nasa.gov/20339/"],
@@ -812,6 +833,9 @@
   },
   {
     "id": "earth-aurora-green-light",
+    "hashtags": "#Shorts #NorthernLights #Aurora",
+    "summary": "Excited oxygen in Earth's upper atmosphere is responsible for much of the familiar green glow in auroras.",
+    "tags": ["northern lights", "aurora borealis", "green aurora", "oxygen emission", "southern lights"],
     "category": "solar-system",
     "question": "Why are the northern and southern lights so often green?",
     "sources": ["https://science.nasa.gov/sun/auroras/", "https://svs.gsfc.nasa.gov/30179/", "https://svs.gsfc.nasa.gov/1175/"],
