@@ -12,7 +12,7 @@ on:
         type: string
 
   schedule:
-    - cron: '7,37 * * * *'
+    - cron: '17,47 * * * *'
 
 permissions:
   contents: read
