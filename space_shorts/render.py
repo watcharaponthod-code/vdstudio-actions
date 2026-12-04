@@ -36,6 +36,25 @@ YOUTUBE_ERROR_REASONS = {
 }
 
 
+class MatonDailyQuotaExceeded(RuntimeError):
+    pass
+
+
+def maton_daily_allowance(headers):
+    rate_limit = ','.join(value for name, value in headers.items() if name.lower() == 'ratelimit')
+    daily = next((entry for entry in rate_limit.split(',') if entry.strip().startswith('"maton-daily"')), '')
+    remaining = re.search(r';\s*r=(\d+)\b', daily)
+    reset = re.search(r';\s*t=(\d+)\b', daily)
+    return int(remaining[1]) if remaining else None, int(reset[1]) if reset else None
+
+
+def maton_wait_message(remaining, reset):
+    detail = f'{remaining} remaining'
+    if reset is not None:
+        detail += f'; reset in {reset} seconds'
+    return f'Waiting for Maton daily allowance before rendering ({detail})'
+
+
 def youtube_error_reasons(error):
     # Maton can forward YouTube JSON directly or wrap it as a nested error.
     # Log only recognized reason codes, never upstream messages or headers.
@@ -68,7 +87,13 @@ def request(url, *, data=None, headers=None, limit=4_000_000, timeout=45, respon
     except HTTPError as error:
         hostname = urlsplit(url).hostname
         with error:
-            reasons = youtube_error_reasons(error) if url.startswith(VIDEO_API) else []
+            is_maton = url.startswith(VIDEO_API)
+            if is_maton and error.code == 429:
+                proxy = error.headers.get('Proxy-Status', '')
+                remaining, reset = maton_daily_allowance(error.headers)
+                if 'error=http_request_error' in proxy and remaining is not None:
+                    raise MatonDailyQuotaExceeded(maton_wait_message(remaining, reset)) from None
+            reasons = youtube_error_reasons(error) if is_maton else []
         detail = f" ({', '.join(reasons)})" if reasons else ''
         raise RuntimeError(f'{hostname} returned HTTP {error.code}{detail}') from None
 
@@ -443,20 +468,19 @@ def main():
         today = now.date()
         if publish or mode in ('dry-run', 'queue-preview', 'queue-check'):
             headers = {}
-            playlist = verified_uploads_playlist(headers)
-            quota = next((value for name, value in headers.items() if name.lower() == 'ratelimit'), '')
-            remaining = re.search(r'"maton-daily"[^,]*;r=(\d+)', quota)
-            if (publish or mode == 'queue-check') and remaining and int(remaining[1]) < MATON_UPLOAD_RESERVE:
+            try:
+                playlist = verified_uploads_playlist(headers)
+                remaining, reset = maton_daily_allowance(headers)
+                if (publish or mode == 'queue-check') and remaining is not None and remaining < MATON_UPLOAD_RESERVE:
+                    raise MatonDailyQuotaExceeded(maton_wait_message(remaining, reset))
+                print('Maton authorization resolves to VDstudio', flush=True)
+                used, today_count, recent_uploads = published_shorts(playlist, now)
+            except MatonDailyQuotaExceeded as error:
                 if mode == 'queue-check':
                     with Path(os.environ['GITHUB_OUTPUT']).open('a', encoding='utf-8') as stream:
                         stream.write('ready=false\n')
-                reset = re.search(r'"maton-daily"[^,]*;t=(\d+)', quota)
-                reset_info = f'; reset in {reset[1]} seconds' if reset else ''
-                print(f'Waiting for Maton daily allowance before rendering '
-                      f'({remaining[1]} remaining{reset_info})', flush=True)
+                print(error, flush=True)
                 return
-            print('Maton authorization resolves to VDstudio', flush=True)
-            used, today_count, recent_uploads = published_shorts(playlist, now)
         upload_guard = recent_uploads >= CHANNEL_UPLOADS_PER_24H
         if upload_guard and (publish or mode == 'queue-check'):
             print(f'Waiting for the 24-hour upload window ({recent_uploads} channel uploads)', flush=True)
