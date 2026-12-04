@@ -732,5 +732,153 @@
         "voice": "The point was to prove Orion could take a crew around the Moon and bring them back. For this flight, a safe return was the payoff."
       }
     ]
+  },
+  {
+    "topic_id": "kilauea-200-meter-lava-fountain",
+    "available_from": "2026-12-05",
+    "title": "How Kilauea Launched a 200-Meter Lava Fountain",
+    "scenes": [
+      {
+        "asset_id": "kilauea-v3",
+        "caption": "LAVA ABOVE THE CRATER",
+        "voice": "What looks like an orange flare is a column of molten rock. The north vent at Kilauea sent it about two hundred meters into the air."
+      },
+      {
+        "asset_id": "kilauea-v1",
+        "caption": "A DIFFERENT CAMERA ANGLE",
+        "voice": "These cameras watched the same eruption from different sides. The footage is sped up, so the fountain appears to pulse much faster here."
+      },
+      {
+        "asset_id": "kilauea-k2",
+        "caption": "WHAT PUSHES THE LAVA",
+        "voice": "The force comes from gas inside the magma. As the magma rises and pressure falls, its gas expands and can drive lava out of the vent."
+      },
+      {
+        "asset_id": "kilauea-kp",
+        "caption": "THE CRATER FLOOR CHANGES",
+        "voice": "The spray did not all stay in the air. It fell back to the crater, where hot material accumulated and lava flowed across the floor."
+      },
+      {
+        "asset_id": "kilauea-kw",
+        "caption": "THE PALE PLUME",
+        "voice": "Notice the pale material drifting above the fountain. Along with volcanic gas, fine particles can travel in the plume as the wind carries it away."
+      },
+      {
+        "asset_id": "kilauea-b1",
+        "caption": "A SIX-HOUR EVENT",
+        "voice": "This fountain lasted nearly six hours. A few seconds of timelapse compress that whole episode and make the changing shape of the eruption easier to see."
+      }
+    ]
+  },
+  {
+    "topic_id": "saturn-rings-edge-on",
+    "available_from": "2026-12-05",
+    "title": "Why Saturn's Rings Can Seem to Disappear",
+    "scenes": [
+      {
+        "asset_id": "cassini-crossing",
+        "caption": "THE RINGS DID NOT VANISH",
+        "voice": "How can rings wider than a planet almost disappear? Saturn gives us a clue every time our line of sight swings close to the ring plane."
+      },
+      {
+        "asset_id": "hubble-moons",
+        "caption": "WIDE BUT VERY THIN",
+        "voice": "Imagine looking down on a sheet of paper. You can see its full surface, but rotate it toward its edge and that surface nearly disappears."
+      },
+      {
+        "asset_id": "cassini-crossing",
+        "caption": "THE VIEW FROM EARTH",
+        "voice": "Earth and Saturn move around the Sun. Over time, the tilt of the rings as seen from Earth changes, so we see more or less of them."
+      },
+      {
+        "asset_id": "hubble-moons",
+        "caption": "A LINE BESIDE SATURN",
+        "voice": "Near a crossing, an observer using a small telescope may see only a thin line. That's a change in the angle, not a change in the rings."
+      },
+      {
+        "asset_id": "cassini-crossing",
+        "caption": "CASSINI CROSSES THE PLANE",
+        "voice": "This sequence uses Cassini images and interpolated frames. As the spacecraft crossed the plane, the same thin edge changed what the rings looked like."
+      },
+      {
+        "asset_id": "hubble-moons",
+        "caption": "WATCH THE ANGLE CHANGE",
+        "voice": "Keep watching and a wider face comes back into view. Saturn didn't lose its rings. For a moment, the rings were pointing their narrow side toward us."
+      }
+    ]
+  },
+  {
+    "topic_id": "solar-eclipse-moving-shadow",
+    "available_from": "2026-12-05",
+    "title": "Why a Total Solar Eclipse Follows a Narrow Track",
+    "scenes": [
+      {
+        "asset_id": "sun-moon-geometry",
+        "caption": "A SHADOW WITH A TRACK",
+        "voice": "Stand in the right place and the Sun vanishes behind the Moon. Move far enough away and you can watch the same eclipse without seeing totality."
+      },
+      {
+        "asset_id": "eclipse-path-globe",
+        "caption": "SUN, MOON AND EARTH",
+        "voice": "The Moon passes between Earth and the Sun. From Earth's surface, the effect depends on where your location sits inside the shadow cast by the Moon."
+      },
+      {
+        "asset_id": "sun-moon-geometry",
+        "caption": "THE CENTER IS NARROW",
+        "voice": "In the darkest central part of the shadow, the Moon covers the entire disk of the Sun. That smaller area is what defines the path of totality."
+      },
+      {
+        "asset_id": "eclipse-path-globe",
+        "caption": "THE OUTSIDE STILL SEES SUN",
+        "voice": "Outside that track, some places are still inside the outer shadow. There, the Moon hides part of the Sun and a bright portion remains visible."
+      },
+      {
+        "asset_id": "sun-moon-geometry",
+        "caption": "A SHADOW ON A MOVING WORLD",
+        "voice": "This NASA visualization maps the August twenty twenty-six eclipse. As the Moon moves and Earth turns, the narrow center of the shadow travels across the globe."
+      },
+      {
+        "asset_id": "eclipse-path-globe",
+        "caption": "ONE ECLIPSE, TWO VIEWS",
+        "voice": "So two observers can report very different skies at around the same time. The difference comes down to which part of one moving shadow reached them."
+      }
+    ]
+  },
+  {
+    "topic_id": "black-hole-bends-starlight",
+    "available_from": "2026-12-05",
+    "title": "How a Black Hole Can Make One Star Look Like Two",
+    "scenes": [
+      {
+        "asset_id": "black-hole-orbit",
+        "caption": "ONE STAR CAN LOOK LIKE TWO",
+        "voice": "Why does the same background star show up in more than one place? In this simulation, a black hole bends the paths its light can take."
+      },
+      {
+        "asset_id": "black-hole-approach",
+        "caption": "LIGHT COMES BY DIFFERENT PATHS",
+        "voice": "Light that would otherwise miss the observer can curve around the black hole. Rays that take different routes can create several apparent images of one source."
+      },
+      {
+        "asset_id": "black-hole-orbit",
+        "caption": "THE STARS STAY PUT",
+        "voice": "As the viewpoint moves, the distorted pattern shifts. The stars in the background haven't jumped around. It's the path their light took that changed."
+      },
+      {
+        "asset_id": "black-hole-approach",
+        "caption": "A DARK CENTER",
+        "voice": "There is also a dark region where light doesn't arrive along the paths reaching the observer. The image of the background stretches around that region."
+      },
+      {
+        "asset_id": "black-hole-orbit",
+        "caption": "NO BRIGHT DISK NEEDED",
+        "voice": "This simulation is of an isolated black hole. A bright disk is not required for the distortion, because bending the background light only requires gravity."
+      },
+      {
+        "asset_id": "black-hole-approach",
+        "caption": "READING THE BACKGROUND",
+        "voice": "The star field becomes a way to see the effect of something dark. The clue comes from light that passes around it and makes it to us."
+      }
+    ]
   }
 ]

@@ -51,6 +51,13 @@ jobs:
               (.created_at | fromdateiso8601) >= $cutoff and
               (.status != "completed" or .conclusion == "success"))')
           echo "handled=$cloudflare_run" >> "$GITHUB_OUTPUT"
+      - name: Read any temporary upload pause
+        if: steps.fallback.outputs.handled != 'true' && (github.event_name == 'schedule' || inputs.mode == 'queue-publish')
+        uses: actions/cache/restore@v4
+        with:
+          path: space-shorts-upload-pause
+          key: vdstudio-upload-pause-${{ github.run_id }}
+          restore-keys: vdstudio-upload-pause-
       - name: Check whether a reviewed story is due
         id: queue
         if: vars.SPACE_GITHUB_AUTO == 'true' && steps.fallback.outputs.handled != 'true' && (github.event_name == 'schedule' || inputs.mode == 'queue-publish')
@@ -110,6 +117,7 @@ jobs:
           echo "SPACE_NARRATOR_PY=$RUNNER_TEMP/space-voice/bin/python" >> "$GITHUB_ENV"
           echo "SPACE_VOICE_DIR=$voice_dir" >> "$GITHUB_ENV"
       - name: Assemble VDstudio Short
+        id: assemble
         if: steps.fallback.outputs.handled != 'true' && steps.queue.outputs.ready != 'false'
         env:
           SPACE_MODE: ${{ github.event_name == 'schedule' && 'queue-publish' || inputs.mode }}
@@ -121,6 +129,12 @@ jobs:
           MATON_API_KEY: ${{ secrets.MATON_API_KEY }}
           MATON_VD_CONNECTION: ${{ secrets.MATON_VD_CONNECTION }}
         run: '"${SPACE_NARRATOR_PY:-python3}" -u space_shorts/render.py'
+      - name: Save temporary upload pause
+        if: always() && steps.assemble.outputs.upload_pause == 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: space-shorts-upload-pause
+          key: vdstudio-upload-pause-${{ github.run_id }}
       - name: Keep the full English preview for review
         if: inputs.mode == 'reviewed-preview' || inputs.mode == 'queue-preview'
         uses: actions/upload-artifact@v4

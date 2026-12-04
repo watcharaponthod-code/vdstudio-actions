@@ -18,9 +18,9 @@ CHANNEL = 'UCovwtNBSLDVNAhOVuRduTew'
 MUSIC = 'Music: Dreamy Soundscape for Meditation, Relaxing Ambient Soundscape, Weightless Soundscape for Sleep by AmbiNet (Pixabay Content License).'
 THAI_ZONE = dt.timezone(dt.timedelta(hours=7))
 DAILY_LIMIT = 15
-# YouTube rejected eight uploads in a row after ten successful channel uploads.
-# Keep this guard until an observed YouTube reason confirms the actual limit.
-CHANNEL_UPLOADS_PER_24H = 10
+CHANNEL_UPLOADS_PER_24H = 15
+UPLOAD_PAUSE = Path('space-shorts-upload-pause/until.txt')
+UPLOAD_MAX_BYTES = 14 * 1024 * 1024
 MATON_UPLOAD_RESERVE = 110
 TOPIC_MARKER = 'VDstudio Short: '
 SCENE_COUNT = 6
@@ -34,6 +34,14 @@ YOUTUBE_ERROR_REASONS = {
     'rateLimitExceeded', 'uploadLimitExceeded', 'uploadTooLarge',
     'userRateLimitExceeded', 'videoAlreadyInAnotherSeriesPlaylist',
 }
+
+
+class UploadRejected(RuntimeError):
+    def __init__(self, status, reasons):
+        self.status = status
+        self.reasons = reasons
+        detail = f" ({', '.join(reasons)})" if reasons else ''
+        super().__init__(f'YouTube upload returned HTTP {status}{detail}')
 
 
 class MatonDailyQuotaExceeded(RuntimeError):
@@ -94,6 +102,8 @@ def request(url, *, data=None, headers=None, limit=4_000_000, timeout=45, respon
                 if 'error=http_request_error' in proxy and remaining is not None:
                     raise MatonDailyQuotaExceeded(maton_wait_message(remaining, reset)) from None
             reasons = youtube_error_reasons(error) if is_maton else []
+        if is_maton and urlsplit(url).path.endswith('/upload/youtube/v3/videos'):
+            raise UploadRejected(error.code, reasons) from None
         detail = f" ({', '.join(reasons)})" if reasons else ''
         raise RuntimeError(f'{hostname} returned HTTP {error.code}{detail}') from None
 
@@ -370,6 +380,34 @@ def verified_uploads_playlist(response_headers=None):
     return result['items'][0]['contentDetails']['relatedPlaylists']['uploads']
 
 
+def fit_upload(final):
+    if final.stat().st_size <= UPLOAD_MAX_BYTES:
+        return final
+    compact = final.with_name('upload.mp4')
+    ffmpeg('-i', final, '-map', '0:v:0', '-map', '0:a:0', '-c:v', 'libx264',
+           '-preset', 'veryfast', '-crf', 22, '-maxrate', '1600k', '-bufsize', '1600k',
+           '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k',
+           '-movflags', '+faststart', compact, cwd=final.parent)
+    verify_video(compact)
+    if compact.stat().st_size > UPLOAD_MAX_BYTES:
+        raise RuntimeError('The upload render exceeds its transport size budget')
+    return compact
+
+
+def pause_active(now):
+    try:
+        return dt.datetime.fromisoformat(UPLOAD_PAUSE.read_text(encoding='utf-8')) > now
+    except (OSError, ValueError, TypeError):
+        return False
+
+
+def mark_upload_pause(now):
+    UPLOAD_PAUSE.parent.mkdir(exist_ok=True)
+    UPLOAD_PAUSE.write_text((now + dt.timedelta(hours=2)).isoformat(), encoding='utf-8')
+    with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as stream:
+        stream.write('upload_pause=true\n')
+
+
 def upload(final, topic, title, assets):
     credits = dict.fromkeys(f"{asset['credit']} — {asset['source']}" for asset in assets.values())
     hashtags = topic.get('hashtags', '#Shorts #Space #Astronomy')
@@ -459,6 +497,13 @@ def main():
                     'queue-preview', 'queue-publish', 'queue-check', 'dry-run', 'publish'):
         raise SystemExit('Unsupported workflow mode')
     publish = mode in ('publish', 'reviewed-publish', 'queue-publish')
+    now = dt.datetime.now(THAI_ZONE)
+    if (publish or mode == 'queue-check') and pause_active(now):
+        print('Upload is paused after a recent YouTube rejection', flush=True)
+        if mode == 'queue-check':
+            with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as stream:
+                stream.write('ready=false\n')
+        return
     directory = Path('space-shorts-output').resolve()
     directory.mkdir(exist_ok=True)
     with Media(directory) as media:
@@ -475,6 +520,7 @@ def main():
                     raise MatonDailyQuotaExceeded(maton_wait_message(remaining, reset))
                 print('Maton authorization resolves to VDstudio', flush=True)
                 used, today_count, recent_uploads = published_shorts(playlist, now)
+                print(f'VDstudio Shorts today: {today_count}/{DAILY_LIMIT}; all channel uploads in 24h: {recent_uploads}', flush=True)
             except MatonDailyQuotaExceeded as error:
                 if mode == 'queue-check':
                     with Path(os.environ['GITHUB_OUTPUT']).open('a', encoding='utf-8') as stream:
@@ -533,7 +579,13 @@ def main():
             print(f'Downloaded reviewed footage {key} through MCP', flush=True)
         final = assemble(directory, plan, assets, music_for(directory), mode)
         if publish:
-            upload(final, topic, plan['title'], assets)
+            try:
+                upload(fit_upload(final), topic, plan['title'], assets)
+            except UploadRejected as error:
+                if ('uploadLimitExceeded' in error.reasons
+                        or (error.status == 400 and not error.reasons and recent_uploads >= 10)):
+                    mark_upload_pause(now)
+                raise
 
 
 if __name__ == '__main__':
