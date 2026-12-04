@@ -1028,5 +1028,79 @@
         "voice": "A spacecraft can investigate this hidden ocean without drilling through the surface. It can fly through the plume and collect clues the moon has already sent up."
       }
     ]
+  },
+  {
+    "topic_id": "pluto-flowing-nitrogen-ice",
+    "available_from": "2026-12-05",
+    "title": "Pluto's Frozen Heart Is Slowly Moving",
+    "scenes": [
+      {
+        "asset_id": "pluto-plain-flyover",
+        "caption": "PLUTO'S FROZEN HEART MOVES",
+        "voice": "Pluto looks frozen solid. But in the bright heart that New Horizons photographed, there's a plain made of ice that can move over long periods of time."
+      },
+      {
+        "asset_id": "pluto-nitrogen-cells",
+        "caption": "THE PUZZLE IN THE PLAIN",
+        "voice": "Look closer and the plain breaks into large shapes with dark boundaries. Those patterns helped scientists work out what might be happening underneath the surface."
+      },
+      {
+        "asset_id": "pluto-plain-flyover",
+        "caption": "A DIFFERENT KIND OF ICE",
+        "voice": "The surface here contains frozen nitrogen. It behaves differently from the hard water ice that forms some of the mountains around the edges of the plain."
+      },
+      {
+        "asset_id": "pluto-nitrogen-cells",
+        "caption": "WARMER ICE CAN RISE",
+        "voice": "In computer models, slightly warmer nitrogen ice rises while colder material sinks near the edges. This slow circulation gives those large shapes a possible explanation."
+      },
+      {
+        "asset_id": "pluto-plain-flyover",
+        "caption": "MOUNTAINS BESIDE THE ICE",
+        "voice": "The flyover is a reconstruction made from spacecraft images. It shows how the smoother plain sits next to terrain that looks much rougher and more mountainous."
+      },
+      {
+        "asset_id": "pluto-nitrogen-cells",
+        "caption": "THE PATTERN GIVES IT AWAY",
+        "voice": "A single picture can't show motion this slow. The pattern in that picture is how researchers were able to look for signs of a changing surface."
+      }
+    ]
+  },
+  {
+    "topic_id": "titan-methane-rain-cycle",
+    "available_from": "2026-12-05",
+    "title": "The Moon Where It Rains Methane",
+    "scenes": [
+      {
+        "asset_id": "titan-lake-descent",
+        "caption": "RAIN MADE OF METHANE",
+        "voice": "If you stood beside a lake on Titan, you could see clouds, a shoreline, and maybe rain. The surprise is what those drops are made of."
+      },
+      {
+        "asset_id": "titan-climate-lake",
+        "caption": "A COLD MOON OF SATURN",
+        "voice": "Titan is cold enough for methane and ethane to exist as liquids at the surface. The lakes contain hydrocarbons, while water ice helps make up the solid landscape."
+      },
+      {
+        "asset_id": "titan-lake-descent",
+        "caption": "METHANE CAN EVAPORATE",
+        "voice": "Some methane in the lakes can evaporate into the atmosphere. On Earth you can watch water do that, and the underlying idea is similar on Titan."
+      },
+      {
+        "asset_id": "titan-climate-lake",
+        "caption": "CLOUDS ABOVE THE SHORE",
+        "voice": "When air cools under the right conditions, methane can condense into droplets in clouds. Some of that methane can fall back toward the surface as rain."
+      },
+      {
+        "asset_id": "titan-lake-descent",
+        "caption": "RAIN REJOINS THE LANDSCAPE",
+        "voice": "Over time, liquid can collect in low areas and help shape channels in the landscape. Spacecraft observations give researchers clues about where that cycle is active."
+      },
+      {
+        "asset_id": "titan-climate-lake",
+        "caption": "FAMILIAR SHAPES, DIFFERENT CHEMISTRY",
+        "voice": "The landscapes here are illustrations. The real observations tell us something stranger. A moon can have weather that looks familiar while using a completely different liquid."
+      }
+    ]
   }
 ]

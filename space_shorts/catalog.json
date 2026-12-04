@@ -998,5 +998,71 @@
         "source_label": "NASA VISUALIZATION"
       }
     ]
+  },
+  {
+    "id": "pluto-flowing-nitrogen-ice",
+    "category": "solar-system",
+    "question": "What makes the surface of Pluto's heart slowly renew itself?",
+    "facts": [
+      "Sputnik Planitia is a broad plain of nitrogen ice. Models indicate that convection can make solid nitrogen ice flow and renew parts of the surface.",
+      "New Horizons flew past Pluto in 2015. The source clips visualize flyby observations."
+    ],
+    "sources": [
+      "https://svs.gsfc.nasa.gov/12080/",
+      "https://svs.gsfc.nasa.gov/30806/"
+    ],
+    "assets": [
+      {
+        "id": "pluto-plain-flyover",
+        "framing": "fit",
+        "description": "Flyover reconstructed from New Horizons images",
+        "source": "https://svs.gsfc.nasa.gov/12080/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a010000/a012000/a012080/SputnikPlanum-1920viz-MASTER_high.mp4",
+        "credit": "NASA / Johns Hopkins APL / Southwest Research Institute",
+        "source_label": "NASA VISUALIZATION"
+      },
+      {
+        "id": "pluto-nitrogen-cells",
+        "framing": "fit",
+        "description": "Visualization of polygon patterns in nitrogen ice from the spacecraft data",
+        "source": "https://svs.gsfc.nasa.gov/30806/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a030000/a030800/a030806/pluto_ice_30806_720p.mp4",
+        "credit": "NASA / Johns Hopkins APL / Southwest Research Institute",
+        "source_label": "NASA VISUALIZATION"
+      }
+    ]
+  },
+  {
+    "id": "titan-methane-rain-cycle",
+    "category": "solar-system",
+    "question": "How can a moon have lakes and rain made from hydrocarbons?",
+    "facts": [
+      "On Saturn's moon Titan, methane and ethane can occur in liquid form at the surface. Liquid hydrocarbons collect in lakes and seas.",
+      "Methane can evaporate, condense in the atmosphere and rain back toward the ground. The visuals are artist concepts."
+    ],
+    "sources": [
+      "https://svs.gsfc.nasa.gov/20411/",
+      "https://svs.gsfc.nasa.gov/20403/"
+    ],
+    "assets": [
+      {
+        "id": "titan-lake-descent",
+        "framing": "fit",
+        "description": "NASA artist concept of descending from clouds to Titan's hydrocarbon lake",
+        "source": "https://svs.gsfc.nasa.gov/20411/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a020000/a020400/a020411/TitanProtoCell_Lake_Descent.mp4",
+        "credit": "NASA Goddard Conceptual Image Lab",
+        "source_label": "NASA VISUALIZATION"
+      },
+      {
+        "id": "titan-climate-lake",
+        "framing": "fit",
+        "description": "NASA artist concept of a Titan lake and methane rain clouds",
+        "source": "https://svs.gsfc.nasa.gov/20403/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a020000/a020400/a020403/Titan_Climate_1080_h264.mp4",
+        "credit": "NASA Goddard Conceptual Image Lab",
+        "source_label": "NASA VISUALIZATION"
+      }
+    ]
   }
 ]
