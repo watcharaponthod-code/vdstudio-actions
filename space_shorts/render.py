@@ -24,6 +24,35 @@ SCENE_COUNT = 6
 REVIEWED_MODES = {'reviewed-preview', 'queue-preview', 'queue-publish'}
 
 
+YOUTUBE_ERROR_REASONS = {
+    'backendError', 'badRequest', 'dailyLimitExceeded', 'forbidden',
+    'insufficientPermissions', 'invalidCategoryId', 'invalidDescription',
+    'invalidTags', 'invalidTitle', 'invalidVideoMetadata', 'quotaExceeded',
+    'rateLimitExceeded', 'uploadLimitExceeded', 'uploadTooLarge',
+    'userRateLimitExceeded', 'videoAlreadyInAnotherSeriesPlaylist',
+}
+
+
+def youtube_error_reasons(error):
+    # Maton can forward YouTube JSON directly or wrap it as a nested error.
+    # Log only recognized reason codes, never upstream messages or headers.
+    try:
+        pending = [json.loads(error.read(8192))]
+    except (ValueError, OSError, RecursionError):
+        return []
+    reasons = set()
+    while pending:
+        value = pending.pop()
+        if isinstance(value, dict):
+            reason = value.get('reason')
+            if isinstance(reason, str) and reason in YOUTUBE_ERROR_REASONS:
+                reasons.add(reason)
+            pending.extend(value.values())
+        elif isinstance(value, list):
+            pending.extend(value)
+    return sorted(reasons)
+
+
 def request(url, *, data=None, headers=None, limit=4_000_000, timeout=45, response_headers=None):
     try:
         with urlopen(Request(url, data=data, headers=headers or {}), timeout=timeout) as response:
@@ -34,7 +63,11 @@ def request(url, *, data=None, headers=None, limit=4_000_000, timeout=45, respon
                 raise RuntimeError('Response exceeds size limit')
             return body
     except HTTPError as error:
-        raise RuntimeError(f'{urlsplit(url).hostname} returned HTTP {error.code}') from None
+        hostname = urlsplit(url).hostname
+        with error:
+            reasons = youtube_error_reasons(error) if url.startswith(VIDEO_API) else []
+        detail = f" ({', '.join(reasons)})" if reasons else ''
+        raise RuntimeError(f'{hostname} returned HTTP {error.code}{detail}') from None
 
 
 class Media:
@@ -405,10 +438,14 @@ def main():
             playlist = verified_uploads_playlist(headers)
             quota = next((value for name, value in headers.items() if name.lower() == 'ratelimit'), '')
             remaining = re.search(r'"maton-daily"[^,]*;r=(\d+)', quota)
-            if mode == 'queue-check' and remaining and int(remaining[1]) < MATON_UPLOAD_RESERVE:
-                with Path(os.environ['GITHUB_OUTPUT']).open('a', encoding='utf-8') as stream:
-                    stream.write('ready=false\n')
-                print('Waiting for Maton daily allowance before rendering', flush=True)
+            if (publish or mode == 'queue-check') and remaining and int(remaining[1]) < MATON_UPLOAD_RESERVE:
+                if mode == 'queue-check':
+                    with Path(os.environ['GITHUB_OUTPUT']).open('a', encoding='utf-8') as stream:
+                        stream.write('ready=false\n')
+                reset = re.search(r'"maton-daily"[^,]*;t=(\d+)', quota)
+                reset_info = f'; reset in {reset[1]} seconds' if reset else ''
+                print(f'Waiting for Maton daily allowance before rendering '
+                      f'({remaining[1]} remaining{reset_info})', flush=True)
                 return
             print('Maton authorization resolves to VDstudio', flush=True)
             used, today_count = published_shorts(playlist, today)
