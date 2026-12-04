@@ -746,11 +746,11 @@
     "id": "saturn-rings-edge-on",
     "category": "solar-system",
     "question": "Why do Saturn's rings seem to vanish?",
-    "sources": ["https://science.nasa.gov/missions/hubble/hubble-views-saturn-ring-plane-crossing/", "https://science.nasa.gov/resource/the-great-crossing/"],
+    "sources": ["https://science.nasa.gov/asset/hubble/hubble-views-saturn-ring-plane-crossing/", "https://science.nasa.gov/resource/the-great-crossing/", "https://science.nasa.gov/asset/hubble/saturn-quadruple-transit-science-visualization/"],
     "facts": ["Saturn's rings are very wide and very thin. Their apparent angle from Earth changes as Saturn and Earth orbit the Sun.", "Near a ring-plane crossing, our view is nearly edge-on. The rings can look like a thin line or seem to disappear in a small telescope. The rings themselves are still present.", "A similar visual effect occurs as Cassini crosses the ring plane. The Great Crossing is a sequence made from Cassini images with interpolated frames. The Hubble clip is a visualization of moons crossing in front of Saturn."],
     "assets": [
       {"id":"cassini-crossing","description":"Cassini sequence of Saturn's rings tilting to edge-on and opening on the unlit side, with interpolated frames.","source":"https://science.nasa.gov/resource/the-great-crossing/","download":"https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/PIA08356.mp4","credit":"NASA/JPL/Space Science Institute"},
-      {"id":"hubble-moons","framing":"fit","description":"Hubble science visualization of Saturn with nearly edge-on rings and moons crossing in front.","source":"https://science.nasa.gov/asset/hubble/science-visualization-of-moons-crossing-the-face-of-saturn/","download":"https://assets.science.nasa.gov/content/dam/science/missions/hubble/solar-system/saturn/STScI-01EVSNZ5SYTNMHJNNABTMREH2J.mp4","credit":"NASA, ESA, Gregory Bacon (STScI)"}
+      {"id":"hubble-moons","framing":"fit","description":"Hubble science visualization of Saturn with nearly edge-on rings and moons crossing in front.","source":"https://science.nasa.gov/asset/hubble/saturn-quadruple-transit-science-visualization/","download":"https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2009/03/STScI-01EVSM2HE0SKKXPS22W9YMDVS4.mp4","credit":"NASA, ESA, Gregory Bacon (STScI)"}
     ]
   },
   {
