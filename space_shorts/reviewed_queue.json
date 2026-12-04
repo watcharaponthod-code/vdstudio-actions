@@ -880,5 +880,153 @@
         "voice": "The star field becomes a way to see the effect of something dark. The clue comes from light that passes around it and makes it to us."
       }
     ]
+  },
+  {
+    "topic_id": "bennu-sampling-surface",
+    "available_from": "2026-12-05",
+    "title": "NASA Touched an Asteroid and the Ground Gave Way",
+    "scenes": [
+      {
+        "asset_id": "bennu-changed-ground",
+        "caption": "THE GROUND GAVE WAY",
+        "voice": "When NASA touched this asteroid, the ground moved. What looked like a rocky landing site turned out to behave more like a loose pile of rubble."
+      },
+      {
+        "asset_id": "bennu-orbit-view",
+        "caption": "AN ASTEROID NAMED BENNU",
+        "voice": "This is Bennu, the asteroid visited by the spacecraft OSIRIS Rex. The mission needed to bring back a sample of the material that built it."
+      },
+      {
+        "asset_id": "bennu-changed-ground",
+        "caption": "TOUCH AND GO",
+        "voice": "Instead of staying on the surface, the spacecraft briefly lowered a sampling head. It used a burst of nitrogen to blow material into its collector."
+      },
+      {
+        "asset_id": "bennu-orbit-view",
+        "caption": "A SECOND LOOK FROM SPACE",
+        "voice": "Months later, the spacecraft flew past the site again. Photos from that revisit let the team compare what was there before and after the sampling."
+      },
+      {
+        "asset_id": "bennu-changed-ground",
+        "caption": "THE ROCKS HAD MOVED",
+        "voice": "The changed terrain gave scientists another clue about how loosely the surface held together. The sampling and the departure both disturbed material around the site."
+      },
+      {
+        "asset_id": "bennu-orbit-view",
+        "caption": "A SAMPLE REACHED EARTH",
+        "voice": "The capsule brought its sample to Earth in twenty twenty-three. That brief touch changed a patch of Bennu and gave scientists something they could study in a lab."
+      }
+    ]
+  },
+  {
+    "topic_id": "lunar-south-pole-shadow",
+    "available_from": "2026-12-05",
+    "title": "Where the Sun Never Rises on the Moon",
+    "scenes": [
+      {
+        "asset_id": "moon-polar-shadows",
+        "caption": "THE SUN NEVER REACHES HERE",
+        "voice": "On the Moon, you could stand in a sunlit spot and look into a crater whose floor never sees a sunrise. The rim makes the difference."
+      },
+      {
+        "asset_id": "moon-pole-terrain",
+        "caption": "LOOK TOWARD THE HORIZON",
+        "voice": "Near the lunar south pole, the Sun stays low in the sky. Imagine light coming sideways across a landscape full of hills and deep craters."
+      },
+      {
+        "asset_id": "moon-polar-shadows",
+        "caption": "THE RIM BLOCKS THE LIGHT",
+        "voice": "Some crater walls are high enough to block that light from reaching their floors. The shadows move around, but certain dark patches stay dark."
+      },
+      {
+        "asset_id": "moon-pole-terrain",
+        "caption": "SUNSHINE JUST ABOVE",
+        "voice": "A nearby ridge can still catch sunlight because it sticks up above the surrounding terrain. Bright ground and permanent shadow can exist surprisingly close together."
+      },
+      {
+        "asset_id": "moon-polar-shadows",
+        "caption": "COLD ENOUGH TO TRAP ICE",
+        "voice": "That darkness matters because a crater floor can stay cold enough to preserve water ice. Sunlit ground nearby experiences very different conditions."
+      },
+      {
+        "asset_id": "moon-pole-terrain",
+        "caption": "THE SHAPE OF THE GROUND",
+        "voice": "So when scientists map possible places to explore, they look at where shadows fall and where they stay. On this part of the Moon, elevation changes everything."
+      }
+    ]
+  },
+  {
+    "topic_id": "black-marble-city-lights",
+    "available_from": "2026-12-05",
+    "title": "What a Satellite Actually Sees When Earth Goes Dark",
+    "scenes": [
+      {
+        "asset_id": "black-marble-globe",
+        "caption": "EARTH AFTER THE SUN GOES DOWN",
+        "voice": "A satellite looking at Earth after dark can see patterns the daytime view hides. City lights and the routes between them start to show up."
+      },
+      {
+        "asset_id": "black-marble-year-swipe",
+        "caption": "A SENSOR FOR FAINT LIGHT",
+        "voice": "The satellite uses a sensor sensitive enough to pick up faint nighttime light. From orbit, clusters of streets and buildings can blend into bright patches."
+      },
+      {
+        "asset_id": "black-marble-globe",
+        "caption": "PUTTING OBSERVATIONS TOGETHER",
+        "voice": "Clouds and moonlight can change an individual view. Combining and processing observations helps scientists build a map of nighttime lights across much of the planet."
+      },
+      {
+        "asset_id": "black-marble-year-swipe",
+        "caption": "WATCH THE MAP CHANGE",
+        "voice": "This comparison switches between maps from twenty twelve and twenty sixteen. In some places, patches get brighter. In others, lights fade or disappear."
+      },
+      {
+        "asset_id": "black-marble-globe",
+        "caption": "BRIGHTNESS NEEDS CONTEXT",
+        "voice": "A bright patch could reflect roads, industry, or other lighting. The map shows detected light, and scientists use other information to work out what changed."
+      },
+      {
+        "asset_id": "black-marble-year-swipe",
+        "caption": "A DIFFERENT VIEW OF HOME",
+        "voice": "Seen this way, the dark side of Earth carries its own record of human activity. The details that stand out depend on what lights we leave on."
+      }
+    ]
+  },
+  {
+    "topic_id": "enceladus-ocean-plume",
+    "available_from": "2026-12-05",
+    "title": "The Saturn Moon That Sprays Its Ocean Into Space",
+    "scenes": [
+      {
+        "asset_id": "enceladus-cassini-jets",
+        "caption": "AN OCEAN LEAKING INTO SPACE",
+        "voice": "This tiny moon of Saturn has water locked beneath its ice. Some of that water makes it all the way into space through cracks at the south pole."
+      },
+      {
+        "asset_id": "enceladus-geyser-model",
+        "caption": "CASSINI SAW THE JETS",
+        "voice": "With sunlight behind Enceladus, Cassini could pick out bright jets rising above the surface. Those pictures showed material coming straight out of the icy moon."
+      },
+      {
+        "asset_id": "enceladus-cassini-jets",
+        "caption": "CRACKS IN THE ICE",
+        "voice": "The cracks are nicknamed tiger stripes. Ice particles and water vapor rise from the region and spread into a much wider plume above the moon."
+      },
+      {
+        "asset_id": "enceladus-geyser-model",
+        "caption": "SALT FROM BELOW",
+        "voice": "The spacecraft found clues in the expelled material, including salts. Along with other measurements, that pointed to a large reservoir of liquid water beneath the crust."
+      },
+      {
+        "asset_id": "enceladus-cassini-jets",
+        "caption": "ICE FEEDS A RING",
+        "voice": "Some of the icy grains fall back onto Enceladus. Others escape the moon and help supply Saturn's diffuse outer ring, known as the E ring."
+      },
+      {
+        "asset_id": "enceladus-geyser-model",
+        "caption": "THE OCEAN COMES TO YOU",
+        "voice": "A spacecraft can investigate this hidden ocean without drilling through the surface. It can fly through the plume and collect clues the moon has already sent up."
+      }
+    ]
   }
 ]

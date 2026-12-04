@@ -866,5 +866,137 @@
       {"id":"black-hole-orbit","description":"NASA simulation of a viewpoint orbiting a bare black hole among distorted background stars.","source":"https://svs.gsfc.nasa.gov/14620/","download":"https://svs.gsfc.nasa.gov/vis/a010000/a014600/a014620/1-Orbiting_a_bare_black_hole-HD.mp4","credit":"NASA Scientific Visualization Studio"},
       {"id":"black-hole-approach","description":"NASA simulation of a camera approaching a bare black hole.","source":"https://svs.gsfc.nasa.gov/14620/","download":"https://svs.gsfc.nasa.gov/vis/a010000/a014600/a014620/2-Approaching_a_bare_black_hole-HD.mp4","credit":"NASA Scientific Visualization Studio"}
     ]
+  },
+  {
+    "id": "bennu-sampling-surface",
+    "category": "missions-and-instruments",
+    "question": "What happened when a spacecraft touched asteroid Bennu?",
+    "facts": [
+      "NASA's OSIRIS-REx briefly touched Bennu in 2020 to gather material and later revisited the area for imaging.",
+      "Before-and-after images showed a disturbed surface and displaced material. The mission returned samples to Earth in 2023."
+    ],
+    "sources": [
+      "https://svs.gsfc.nasa.gov/13837/",
+      "https://svs.gsfc.nasa.gov/13154/"
+    ],
+    "assets": [
+      {
+        "id": "bennu-changed-ground",
+        "framing": "fit",
+        "description": "NASA visualization and before-and-after observations of the sample site",
+        "source": "https://svs.gsfc.nasa.gov/13837/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a010000/a013800/a013837/13837_OSIRISREx_Flyover_twitter_720.mp4",
+        "credit": "NASA Scientific Visualization Studio",
+        "source_label": "NASA VISUALIZATION"
+      },
+      {
+        "id": "bennu-orbit-view",
+        "framing": "fit",
+        "description": "NASA OSIRIS-REx visualization of asteroid Bennu from orbit",
+        "source": "https://svs.gsfc.nasa.gov/13154/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a010000/a013100/a013154/OrbitAView_Final_v2.mp4",
+        "credit": "NASA Scientific Visualization Studio",
+        "source_label": "NASA VISUALIZATION"
+      }
+    ]
+  },
+  {
+    "id": "lunar-south-pole-shadow",
+    "category": "solar-system",
+    "question": "Why do some craters at the lunar south pole stay dark?",
+    "facts": [
+      "At the lunar south pole the Sun appears low above the horizon.",
+      "Deep crater floors can remain in shadow while nearby high terrain receives sunlight. Cold permanently shadowed areas can preserve ice."
+    ],
+    "sources": [
+      "https://svs.gsfc.nasa.gov/4770/",
+      "https://svs.gsfc.nasa.gov/3594/"
+    ],
+    "assets": [
+      {
+        "id": "moon-polar-shadows",
+        "framing": "fit",
+        "description": "NASA visualization of changing illumination at the lunar south pole",
+        "source": "https://svs.gsfc.nasa.gov/4770/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004770/apollo_to_south_pole_360p30.mp4",
+        "credit": "NASA Scientific Visualization Studio",
+        "source_label": "NASA VISUALIZATION"
+      },
+      {
+        "id": "moon-pole-terrain",
+        "framing": "fit",
+        "description": "NASA visualization of lunar south pole topography",
+        "source": "https://svs.gsfc.nasa.gov/3594/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a000000/a003500/a003594/spflyvis_720p30.mp4",
+        "credit": "NASA Scientific Visualization Studio",
+        "source_label": "NASA VISUALIZATION"
+      }
+    ]
+  },
+  {
+    "id": "black-marble-city-lights",
+    "category": "earth-observation",
+    "question": "How do satellites map nighttime lights on Earth?",
+    "facts": [
+      "Black Marble maps use night observations including from the joint NASA and NOAA Suomi NPP satellite. The rotating globe is rendered from a composite.",
+      "Mapped night lights help reveal changes, but brightness is not a direct measurement of population."
+    ],
+    "sources": [
+      "https://svs.gsfc.nasa.gov/30878/",
+      "https://svs.gsfc.nasa.gov/30886/"
+    ],
+    "assets": [
+      {
+        "id": "black-marble-globe",
+        "framing": "fit",
+        "description": "Rotating globe rendered from NASA Black Marble satellite data",
+        "source": "https://svs.gsfc.nasa.gov/30878/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a030000/a030800/a030878/BlackMarble_2016_rotate_720p.mp4",
+        "credit": "NASA Scientific Visualization Studio",
+        "source_label": "NASA VISUALIZATION"
+      },
+      {
+        "id": "black-marble-year-swipe",
+        "framing": "fit",
+        "description": "NASA comparison of mapped nighttime lights in 2012 and 2016",
+        "source": "https://svs.gsfc.nasa.gov/30886/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a030000/a030800/a030886/black_marble_swipe_720p.mp4",
+        "credit": "NASA Scientific Visualization Studio",
+        "source_label": "NASA OBSERVATIONS"
+      }
+    ]
+  },
+  {
+    "id": "enceladus-ocean-plume",
+    "category": "solar-system",
+    "question": "How did Cassini see clues to an ocean under ice?",
+    "facts": [
+      "Cassini observed jets of material emerging from cracks near the south pole of Enceladus.",
+      "A salty ocean lies under the ice. Some ice grains escape and contribute to Saturn's E ring."
+    ],
+    "sources": [
+      "https://svs.gsfc.nasa.gov/11688/",
+      "https://svs.gsfc.nasa.gov/20384/"
+    ],
+    "assets": [
+      {
+        "id": "enceladus-cassini-jets",
+        "framing": "fit",
+        "description": "Time-lapse of icy jets from Cassini imagery",
+        "source": "https://svs.gsfc.nasa.gov/11688/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a010000/a011600/a011688/EnceladusJets-540-MASTER_high.mp4",
+        "credit": "NASA Scientific Visualization Studio / JPL-Caltech / Space Science Institute",
+        "source_label": "NASA OBSERVATIONS"
+      },
+      {
+        "id": "enceladus-geyser-model",
+        "framing": "fit",
+        "description": "NASA illustration of an Enceladus geyser flythrough",
+        "source": "https://svs.gsfc.nasa.gov/20384/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a020000/a020300/a020384/EnceladusGeyser_web.mp4",
+        "credit": "NASA Scientific Visualization Studio",
+        "source_label": "NASA VISUALIZATION"
+      }
+    ]
   }
 ]

@@ -467,15 +467,21 @@ def next_topic(topics, used):
                key=lambda topic: last_publication.get(topic['category'], oldest), default=None)
 
 
+def reviewed_stories_due(used, today):
+    plans = json.loads((ROOT / 'reviewed_queue.json').read_text(encoding='utf-8'))
+    return [plan for plan in plans
+            if plan['topic_id'] not in used and dt.date.fromisoformat(plan['available_from']) <= today]
+
+
 def next_reviewed_story(topics, used, today):
     catalog = {topic['id']: topic for topic in topics}
-    plans = json.loads((ROOT / 'reviewed_queue.json').read_text(encoding='utf-8'))
-    for plan in plans:
-        if plan['topic_id'] not in used and dt.date.fromisoformat(plan['available_from']) <= today:
-            topic = catalog[plan['topic_id']]
-            validate_plan(plan, topic, reviewed=True)
-            return topic, plan
-    return None
+    plans = reviewed_stories_due(used, today)
+    if not plans:
+        return None
+    plan = plans[0]
+    topic = catalog[plan['topic_id']]
+    validate_plan(plan, topic, reviewed=True)
+    return topic, plan
 
 
 def main():
@@ -531,8 +537,9 @@ def main():
         if upload_guard and (publish or mode == 'queue-check'):
             print(f'Waiting for the 24-hour upload window ({recent_uploads} channel uploads)', flush=True)
         if mode == 'queue-check':
-            due = (not upload_guard and today_count < DAILY_LIMIT
-                   and next_reviewed_story(topics, used, today) is not None)
+            plans = reviewed_stories_due(used, today)
+            print(f'Reviewed stories ready to publish: {len(plans)}', flush=True)
+            due = not upload_guard and today_count < DAILY_LIMIT and bool(plans)
             with Path(os.environ['GITHUB_OUTPUT']).open('a', encoding='utf-8') as stream:
                 stream.write(f"ready={'true' if due else 'false'}\n")
             if not upload_guard:
