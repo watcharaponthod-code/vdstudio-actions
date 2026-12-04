@@ -18,6 +18,9 @@ CHANNEL = 'UCovwtNBSLDVNAhOVuRduTew'
 MUSIC = 'Music: Dreamy Soundscape for Meditation, Relaxing Ambient Soundscape, Weightless Soundscape for Sleep by AmbiNet (Pixabay Content License).'
 THAI_ZONE = dt.timezone(dt.timedelta(hours=7))
 DAILY_LIMIT = 15
+# YouTube rejected eight uploads in a row after ten successful channel uploads.
+# Keep this guard until an observed YouTube reason confirms the actual limit.
+CHANNEL_UPLOADS_PER_24H = 10
 MATON_UPLOAD_RESERVE = 110
 TOPIC_MARKER = 'VDstudio Short: '
 SCENE_COUNT = 6
@@ -362,8 +365,10 @@ def upload(final, topic, title, assets):
     print('Uploaded https://youtube.com/shorts/' + result['id'], flush=True)
 
 
-def published_shorts(playlist, today):
-    used, today_count = {}, 0
+def published_shorts(playlist, now):
+    used, today_count, recent_uploads = {}, 0, 0
+    today = now.astimezone(THAI_ZONE).date()
+    cutoff = now - dt.timedelta(hours=24)
     token = None
     while True:
         query = {'part': 'snippet,contentDetails', 'playlistId': playlist, 'maxResults': 50}
@@ -371,19 +376,21 @@ def published_shorts(playlist, today):
             query['pageToken'] = token
         page = youtube('youtube/v3/playlistItems', query)
         for record in page['items']:
+            published = record['contentDetails'].get('videoPublishedAt')
+            date = dt.datetime.fromisoformat(published) if published else dt.datetime.min.replace(tzinfo=dt.timezone.utc)
+            if date > cutoff:
+                recent_uploads += 1
             lines = record['snippet'].get('description', '').splitlines()
             if not lines or not lines[-1].startswith(TOPIC_MARKER):
                 continue
-            published = record['contentDetails'].get('videoPublishedAt')
             topic_id = lines[-1].removeprefix(TOPIC_MARKER).strip()
-            date = dt.datetime.fromisoformat(published) if published else dt.datetime.min.replace(tzinfo=dt.timezone.utc)
             if topic_id not in used or date > used[topic_id]:
                 used[topic_id] = date
             if published and date.astimezone(THAI_ZONE).date() == today:
                 today_count += 1
         token = page.get('nextPageToken')
         if not token:
-            return used, today_count
+            return used, today_count, recent_uploads
 
 
 def next_topic(topics, used):
@@ -431,8 +438,9 @@ def main():
     directory.mkdir(exist_ok=True)
     with Media(directory) as media:
         topics = media.tool('search_footage')
-        used, today_count = {}, 0
-        today = dt.datetime.now(THAI_ZONE).date()
+        used, today_count, recent_uploads = {}, 0, 0
+        now = dt.datetime.now(THAI_ZONE)
+        today = now.date()
         if publish or mode in ('dry-run', 'queue-preview', 'queue-check'):
             headers = {}
             playlist = verified_uploads_playlist(headers)
@@ -448,12 +456,19 @@ def main():
                       f'({remaining[1]} remaining{reset_info})', flush=True)
                 return
             print('Maton authorization resolves to VDstudio', flush=True)
-            used, today_count = published_shorts(playlist, today)
+            used, today_count, recent_uploads = published_shorts(playlist, now)
+        upload_guard = recent_uploads >= CHANNEL_UPLOADS_PER_24H
+        if upload_guard and (publish or mode == 'queue-check'):
+            print(f'Waiting for the 24-hour upload window ({recent_uploads} channel uploads)', flush=True)
         if mode == 'queue-check':
-            due = today_count < DAILY_LIMIT and next_reviewed_story(topics, used, today) is not None
+            due = (not upload_guard and today_count < DAILY_LIMIT
+                   and next_reviewed_story(topics, used, today) is not None)
             with Path(os.environ['GITHUB_OUTPUT']).open('a', encoding='utf-8') as stream:
                 stream.write(f"ready={'true' if due else 'false'}\n")
-            print('A story is due' if due else 'No new story is due today', flush=True)
+            if not upload_guard:
+                print('A story is due' if due else 'No new story is due today', flush=True)
+            return
+        if publish and upload_guard:
             return
         if publish and today_count >= DAILY_LIMIT:
             print(f'Daily limit reached: {today_count} VDstudio space Shorts')
