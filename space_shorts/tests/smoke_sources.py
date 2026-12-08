@@ -19,7 +19,9 @@ kinds = {'eso': 'eso:', 'hubble': 'hubble:', 'webb': 'webb:', 'svs': 'svs:'}
 working = {}
 for kind, prefix in kinds.items():
     mine = [item for item in pool if item['key'].startswith(prefix)]
-    for item in mine[:25]:
+    if kind in sources.OBSERVATORIES:   # most records are filtered by the text gates, so look at several pages
+        mine = [item for _ in range(3) for item in sources.observatory_items(kind, rng)]
+    for item in mine:
         try:
             source = refill.candidate(item, known)
             url = source and sources.fitting(source['files'])
