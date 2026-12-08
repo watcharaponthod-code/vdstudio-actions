@@ -2,16 +2,16 @@
 
 ## Automatic queue
 
-`refill.py` (workflow `vdstudio-refill`, 07:30 and 19:30 Bangkok) keeps about one week of stories queued with no manual step:
+`refill.py` (workflow `vdstudio-refill`, 07:30, 11:30, 15:30, 19:30 and 01:30 Bangkok) tops the queue up toward seven days of stories with no manual step:
 
-1. Searches the NASA Images API, weighting categories by the median views each earned at 48 hours (`performance.json`).
-2. Rejects talking heads, text cards, third-party rights, files over 40 MiB and repeated subjects. A vision model looks at sampled frames and again at every chosen segment.
-3. Writes six scenes from the NASA description only, then gates the draft: no numbers absent from the source, a second fact check, and the publisher's own narration timing.
+1. Draws footage from the NASA Images API, NASA's Scientific Visualization Studio and the CC BY 4.0 video archives of ESO, ESA/Hubble and ESA/Webb (`sources.py`), weighting categories by the median views each earned at 48 hours (`performance.json`).
+2. Rejects third-party rights, old news, files over 40 MiB and repeated subjects. Free local checks (`screen.py`: OCR, face detection, darkness) drop frames before a vision model looks at them, and again at every chosen segment. Failed footage is remembered in `rejected.json`.
+3. Writes six scenes from the source description only, then gates the draft: no numbers absent from the source, a second fact check, and the publisher's own narration timing.
 4. Appends to `catalog.json` and `reviewed_queue.json` and commits.
 
 The writer is `writer/` (`vdstudio-writer`, Workers AI on the Workers **Free** plan, which fails rather than bills once the daily allocation is used). It accepts only GitHub Actions OIDC tokens from this repository. Deploy with `npx wrangler deploy` inside `writer/`.
 
-Publishing is three Shorts a day, opening at 07:00, 19:00 and 23:00 Bangkok, at least three hours apart. When publishing or refill fails, or less than a day is queued, `alert.sh` opens a `pipeline-alert` issue that mentions the owner.
+Publishing is ten Shorts a day, opening at 02:00, 05:00, 07:00, 09:00, 11:00, 13:00, 15:30, 18:00, 20:30 and 23:00 Bangkok. A missed or empty slot is skipped, not made up. Ten is the most YouTube has accepted from this channel in a day. When publishing or refill fails, or less than a day (ten stories) is queued, `alert.sh` opens a `pipeline-alert` issue that mentions the owner; it closes at three days.
 
 Tests: `python -m unittest discover -s space_shorts/tests` and `node --test space_shorts/tests/*.mjs`.
 

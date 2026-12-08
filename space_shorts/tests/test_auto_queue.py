@@ -10,7 +10,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import refill  # noqa: E402
 import render  # noqa: E402
 
-SOURCE = {'nasa_id': 'X 1', 'title': 'Black Hole Simulation', 'center': 'GSFC', 'category': 'cosmic-mysteries',
+SOURCE = {'nasa_id': 'X 1', 'title': 'Black Hole Simulation', 'category': 'cosmic-mysteries',
+          'page': 'https://images.nasa.gov/details/X%201', 'credit': 'NASA/GSFC', 'label': 'NASA',
           'description': 'A simulation shows 2 black holes orbiting in gas.', 'download': 'https://images-assets.nasa.gov/v.mp4'}
 SHOTS = [{'start': i * 10.0, 'x': 0.5, 'shows': 'gas', 'striking': 5} for i in range(8)]
 DAY = dt.date(2026, 12, 9)
@@ -69,22 +70,55 @@ class Gates(unittest.TestCase):
         self.assertFalse(refill.STALE_SOURCE.search('The images show a flare that erupted from the Sun.'))
 
     def test_talking_head_footage_is_rejected(self):
-        report = [{'time': i * 9, 'person': i < 4} for i in range(12)]
+        report = [{'time': i * 9, 'person': i < 7} for i in range(12)]
         with self.assertRaisesRegex(ValueError, 'people'):
             refill.usable_shots(report)
 
 
 class Schedule(unittest.TestCase):
-    def at(self, hour):
-        return dt.datetime(2026, 12, 9, hour, 5, tzinfo=render.THAI_ZONE)
+    def at(self, hour, minute=7, day=9):
+        return dt.datetime(2026, 12, day, hour, minute, tzinfo=render.THAI_ZONE)
 
-    def test_one_story_per_opened_slot_with_a_gap(self):
-        self.assertFalse(render.slot_open({}, 0, self.at(6)))
-        self.assertTrue(render.slot_open({}, 0, self.at(7)))
-        self.assertFalse(render.slot_open({}, 1, self.at(12)))
-        self.assertTrue(render.slot_open({}, 1, self.at(19)))
-        self.assertFalse(render.slot_open({'a': self.at(22)}, 2, self.at(23)))
-        self.assertFalse(render.slot_open({}, 3, self.at(23)))
+    def test_ten_slots_a_day_at_least_two_hours_apart(self):
+        minutes = [h * 60 + m for h, m in render.PUBLISH_SLOTS]
+        self.assertEqual(len(minutes), render.DAILY_LIMIT)
+        self.assertGreaterEqual(min(b - a for a, b in zip(minutes, minutes[1:] + [minutes[0] + 1440])), 120)
+
+    def test_a_full_day_publishes_once_per_slot(self):
+        used, count = {}, 0
+        for tick in range(48):
+            now = self.at(tick // 2, 7 + 30 * (tick % 2))
+            if render.slot_open(used, count, now):
+                used[str(tick)], count = now, count + 1
+        self.assertEqual(count, 10)
+
+    def test_missed_slots_are_skipped_not_made_up(self):
+        old = {'a': self.at(23, day=7)}
+        self.assertTrue(render.slot_open(old, 0, self.at(11)))
+        self.assertFalse(render.slot_open({'b': self.at(11)}, 1, self.at(11, 37)))
+        self.assertFalse(render.slot_open(old, 0, self.at(4, 37)))
+        self.assertTrue(render.slot_open(old, 0, self.at(0, 37)))
+        self.assertFalse(render.slot_open({'b': self.at(10, 30)}, 1, self.at(11, 7)))
+        self.assertFalse(render.slot_open(old, 10, self.at(23)))
+
+
+class Screening(unittest.TestCase):
+    def test_only_readable_writing_counts(self):
+        box = lambda height: [[0, 0], [90, 0], [90, height], [0, height]]
+        self.assertTrue(refill.screen.readable([(box(40), 'MARS ROVER', 0.9)], 640))
+        self.assertFalse(refill.screen.readable([(box(9), '12:00:31', 0.9)], 640))
+        self.assertFalse(refill.screen.readable([(box(40), 'ol', 0.9), (box(40), 'WXYZ', 0.3)], 640))
+        self.assertFalse(refill.screen.readable(None, 640))
+
+    def test_library_text_gates_and_credit(self):
+        item = {'key': 'eso:x', 'title': 'Artist animation of a supernova', 'description': '<p>' + 'A star explodes. ' * 50,
+                'raw': 'ESO/M. Kornmesser', 'page': 'https://www.eso.org/public/videos/x/', 'label': 'ESO',
+                'credit': 'ESO/M. Kornmesser (CC BY 4.0, cropped and edited)', 'files': ['https://cdn.eso.org/videos/a.mp4']}
+        known = {'sources': set(), 'titles': []}
+        self.assertEqual(refill.candidate(item, known)['nasa_id'], 'eso:x')
+        self.assertIsNone(refill.candidate(item, {'sources': {'eso:x'}, 'titles': []}))
+        self.assertIsNone(refill.candidate({**item, 'title': 'ESOcast 12: a supernova'}, known))
+        self.assertIsNone(refill.candidate({**item, 'description': 'Too short.'}, known))
 
 
 class Files(unittest.TestCase):

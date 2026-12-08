@@ -18,12 +18,17 @@ VIDEO_API = 'https://gateway.maton.ai/youtube/'
 CHANNEL = 'UCovwtNBSLDVNAhOVuRduTew'
 MUSIC = 'Music: Dreamy Soundscape for Meditation, Relaxing Ambient Soundscape, Weightless Soundscape for Sleep by AmbiNet (Pixabay Content License).'
 THAI_ZONE = dt.timezone(dt.timedelta(hours=7))
-DAILY_LIMIT = 3
-# Bangkok hours when each of the day's Shorts opens (19:00, 07:00 and 11:00 in New York).
-PUBLISH_HOURS = (7, 19, 23)
-MIN_GAP = dt.timedelta(hours=3)
+DAILY_LIMIT = 10
+# Bangkok times when each of the day's Shorts opens, two to three hours apart. 05:00 to 13:00 is the
+# American afternoon to night (17:00 to 01:00 in New York).
+PUBLISH_SLOTS = ((2, 0), (5, 0), (7, 0), (9, 0), (11, 0), (13, 0), (15, 30), (18, 0), (20, 30), (23, 0))
+SLOT_WINDOW = dt.timedelta(minutes=105)   # a slot missed for longer is skipped, never made up in a burst
+MIN_GAP = dt.timedelta(minutes=90)
 STORY_ATTEMPTS = 3
-CHANNEL_UPLOADS_PER_24H = 15
+# YouTube refused the eleventh upload within a day. The window is a little under 24 hours so that
+# yesterday's upload at the same slot does not push today's one later every day.
+CHANNEL_UPLOADS_PER_24H = 10
+UPLOAD_WINDOW = dt.timedelta(hours=23, minutes=30)
 UPLOAD_PAUSE = Path('space-shorts-upload-pause/until.txt')
 UPLOAD_MAX_BYTES = 14 * 1024 * 1024
 MATON_UPLOAD_RESERVE = 110
@@ -448,7 +453,7 @@ def publish_rendered(final, topic, plan, assets, now, recent_uploads):
 def published_shorts(playlist, now):
     used, today_count, recent_uploads = {}, 0, 0
     today = now.astimezone(THAI_ZONE).date()
-    cutoff = now - dt.timedelta(hours=24)
+    cutoff = now - UPLOAD_WINDOW
     token = None
     while True:
         query = {'part': 'snippet,contentDetails', 'playlistId': playlist, 'maxResults': 50}
@@ -491,11 +496,15 @@ def reviewed_stories_due(used, today):
 
 
 def slot_open(used, today_count, now):
-    """One queued Short per opened slot, never two close together."""
-    if today_count >= sum(now.hour >= hour for hour in PUBLISH_HOURS):
+    """One queued Short per slot; nothing is made up later and never two close together."""
+    local = now.astimezone(THAI_ZONE)
+    opened = max(moment for days in (0, 1) for hour, minute in PUBLISH_SLOTS
+                 if (moment := local.replace(hour=hour, minute=minute, second=0, microsecond=0)
+                     - dt.timedelta(days=days)) <= local)
+    if today_count >= DAILY_LIMIT or local - opened > SLOT_WINDOW:
         return False
     latest = max(used.values(), default=None)
-    return latest is None or now - latest >= MIN_GAP
+    return latest is None or (latest < opened and local - latest >= MIN_GAP)
 
 
 def produce(media, directory, topic, plan, mode):
@@ -527,6 +536,10 @@ def publish_due_story(media, directory, topics, used, today, now, recent_uploads
             publish_rendered(final, topic, plan, assets, now, recent_uploads)
             return True
         except UploadRejected as error:
+            if 'uploadLimitExceeded' in error.reasons:
+                # publish_rendered has set the pause; this slot is skipped without failing the run.
+                print('::warning::YouTube daily upload limit reached; skipping this slot', flush=True)
+                return True
             # Only a rejection of this story's own text is safe to retry with another story.
             if not error.reasons or not all(reason.startswith('invalid') for reason in error.reasons):
                 raise
@@ -590,7 +603,7 @@ def main():
                     raise MatonDailyQuotaExceeded(maton_wait_message(remaining, reset))
                 print('Maton authorization resolves to VDstudio', flush=True)
                 used, today_count, recent_uploads = published_shorts(playlist, now)
-                print(f'VDstudio Shorts today: {today_count}/{DAILY_LIMIT}; all channel uploads in 24h: {recent_uploads}', flush=True)
+                print(f'VDstudio Shorts today: {today_count}/{DAILY_LIMIT}; all channel uploads in the last day: {recent_uploads}', flush=True)
             except MatonDailyQuotaExceeded as error:
                 if mode == 'queue-check':
                     with Path(os.environ['GITHUB_OUTPUT']).open('a', encoding='utf-8') as stream:
@@ -599,7 +612,7 @@ def main():
                 return
         upload_guard = recent_uploads >= CHANNEL_UPLOADS_PER_24H
         if upload_guard and (publish or mode == 'queue-check'):
-            print(f'Waiting for the 24-hour upload window ({recent_uploads} channel uploads)', flush=True)
+            print(f'Waiting for the daily upload window ({recent_uploads} channel uploads)', flush=True)
         if mode == 'queue-check':
             plans = reviewed_stories_due(used, today)
             print(f'Reviewed stories ready to publish: {len(plans)}', flush=True)
