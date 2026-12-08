@@ -5,7 +5,7 @@
 `refill.py` (workflow `vdstudio-refill`, 07:30, 11:30, 15:30, 19:30 and 01:30 Bangkok) tops the queue up toward seven days of stories with no manual step:
 
 1. Draws footage from the NASA Images API, NASA's Scientific Visualization Studio and the CC BY 4.0 video archives of ESO, ESA/Hubble and ESA/Webb (`sources.py`), weighting categories by the median views each earned at 48 hours (`performance.json`).
-2. Rejects third-party rights, old news, files over 40 MiB and repeated subjects. Free local checks (`screen.py`: OCR, face detection, darkness) drop frames before a vision model looks at them, and again at every chosen segment. Failed footage is remembered in `rejected.json`.
+2. Rejects third-party rights, old news, files over 40 MiB and repeated subjects. Free local checks (`screen.py`: OCR, face detection, darkness) run over the whole stretch of every shot on the runner; the vision model then describes at most eight surviving frames. Each run records its free-allocation use per step in `ai_usage.json`. Failed footage is remembered in `rejected.json`.
 3. Writes six scenes from the source description only, then gates the draft: no numbers absent from the source, a second fact check, and the publisher's own narration timing.
 4. Appends to `catalog.json` and `reviewed_queue.json` and commits.
 
