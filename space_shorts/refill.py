@@ -1,4 +1,4 @@
-"""Keep the VDstudio Shorts queue stocked without a person: find NASA footage, write, gate, queue."""
+"""Keep the VDstudio Shorts queue stocked without a person: find public footage, write, gate, queue."""
 import argparse
 import base64
 import datetime as dt
@@ -18,11 +18,14 @@ from urllib.request import Request, urlopen
 
 import media_mcp
 import render
+import screen
+import sources
 
 ROOT = Path(__file__).resolve().parent
 CATALOG = ROOT / 'catalog.json'
 QUEUE = ROOT / 'reviewed_queue.json'
 PERFORMANCE = ROOT / 'performance.json'
+REJECTED = ROOT / 'rejected.json'   # footage that failed, so no later run spends quota on it again
 SEARCH = 'https://images-api.nasa.gov/search'
 WRITER_URL = os.environ.get('SPACE_WRITER_URL') or 'https://vdstudio-writer.budystory.workers.dev'
 AGENT = 'vdstudio-refill/1.0'
@@ -31,9 +34,11 @@ SHOWN = "crop='min(iw,ih*9/16)':ih,scale=360:-2"
 
 DAILY = render.DAILY_LIMIT
 LOW_STOCK = DAILY * 3      # the queue is healthy from three days
-FULL_STOCK = DAILY * 7     # topped up toward one week
-PER_RUN = 9                # keeps one run inside a part of the free daily AI allocation
-TRIES_PER_RUN = 24
+FULL_STOCK = DAILY * 7     # spare stories made on good days keep the queue from running empty
+PER_RUN = 12
+TRIES_PER_RUN = 80         # most failures are found by the free local checks
+AI_TRIES_PER_RUN = 30
+MAX_FRAMES = 12            # sent to the vision model per video
 RESULT_AGE = 48            # hours before a Short's views are recorded
 
 # Prior weight per category, favouring the strange and visual stories that led the first batch.
@@ -57,10 +62,10 @@ SKIP_TITLE = re.compile(
     r'we asked|interview|expert|briefing|conference|live\b|podcast|q&a|question|behind the|meet |episode|'
     r'this week|report|trailer|teaser|promo|message|remarks|ceremony|how can|explains|narrat|b-roll|'
     r'trivia|quiz|recap|highlights|student|kids|español|\bday in\b|anniversary|tribute|webinar|'
-    r'skywatching|what\'s up|mission video|mission overview|observe the moon|launcher|\btips\b|update', re.I)
+    r'cast\b|space sparks|esoblog|skywatching|what\'s up|mission video|mission overview|observe the moon|launcher|\btips\b|update', re.I)
 # Footage that is mostly pure picture is far more likely to survive the frame check.
 VISUAL_TITLE = re.compile(r'simulat|visualiz|time.?lapse|animation|flare|eruption|flyover|flyby|close.?up|'
-                          r'storm|aurora|transit|collision|impact|black hole|supernova', re.I)
+                          r'storm|aurora|transit|collision|impact|black hole|supernova|\bzoom|\bpan\b|fly.?through', re.I)
 # Textbook wording that the first clips showed nobody stops for.
 BLAND_TITLE = re.compile(r'^(what (is|are|was|were|does|do|can)\b|why\b|how (do|does|did|is|are|can|nasa|scientists)\b|'
                          r'can you see|do you know|did you know|have you|is there)', re.I)
@@ -82,6 +87,13 @@ class WriterQuota(RuntimeError):
     pass
 
 
+class Unusable(ValueError):
+    """This footage cannot make a story; remember it."""
+
+
+calls = {'ai': 0}
+
+
 def get_json(url, timeout=30):
     with urlopen(Request(url, headers={'User-Agent': AGENT}), timeout=timeout) as response:
         return json.load(response)
@@ -97,6 +109,7 @@ def writer_token():
 
 def ask(content):
     body = json.dumps({'messages': [{'role': 'user', 'content': content}]}).encode()
+    calls['ai'] += 1
     for attempt in range(3):
         request = Request(WRITER_URL + '/ai', data=body, headers={
             'Authorization': 'Bearer ' + writer_token(), 'Content-Type': 'application/json', 'User-Agent': AGENT})
@@ -237,21 +250,53 @@ def pick_file(manifest_url):
     return None
 
 
+def nasa_item(record):
+    data = record['data'][0]
+    center = data.get('center', '')
+    return {'key': data['nasa_id'], 'title': data.get('title', ''), 'description': data.get('description', ''),
+            'raw': data.get('description', ''), 'manifest': record['href'], 'label': 'NASA',
+            'page': 'https://images.nasa.gov/details/' + quote(data['nasa_id'], safe=''),
+            'credit': 'NASA' + (f'/{center}' if center else '')}
+
+
 def candidate(item, known):
-    data = item['data'][0]
-    title, raw = data.get('title', ''), data.get('description', '')
-    description = clean_description(raw)
-    if (data['nasa_id'] in known['sources'] or len(description) < 600 or SKIP_TITLE.search(title) or SKIP_WORK.search(title)
-            or not (VISUAL_TITLE.search(title) or SUBJECT.search(title))
-            or SKIP_RIGHTS.search(raw) or STALE_SOURCE.search(description)
-            or similar(title, known['titles'])):
+    """The text gates, the same for every library. Returns a source to try, or None."""
+    title = item['title']
+    if item['key'] in known['sources'] or SKIP_TITLE.search(title) or SKIP_WORK.search(title) or similar(title, known['titles']):
         return None
-    return {'nasa_id': data['nasa_id'], 'title': title, 'description': description,
-            'center': data.get('center', ''), 'manifest': item['href']}
+    if 'svs' in item:
+        item = sources.svs_detail(item)
+    description = clean_description(item['description'])
+    if (len(description) < 600 or SKIP_RIGHTS.search(item['raw']) or STALE_SOURCE.search(description)
+            or not (VISUAL_TITLE.search(title) or SUBJECT.search(title + ' ' + description[:200]))):
+        return None
+    # 'nasa_id' is the footage key for every library; the name is kept for stories already queued.
+    return {'nasa_id': item['key'], 'title': title, 'description': description, 'page': item['page'],
+            'credit': item['credit'], 'label': item['label'], 'manifest': item.get('manifest'),
+            'files': item.get('files')}
+
+
+def library(category, rng):
+    """Candidates for one category from NASA's image library, its visualization studio and the observatories."""
+    pool = []
+    queries = rng.sample(CATEGORIES[category][1], len(CATEGORIES[category][1]))
+    fetches = [(q, lambda q=q: [nasa_item(r) for r in search(q, rng)[:12]]) for q in queries]
+    fetches += [('SVS ' + q, lambda q=q: sources.svs_items(q, rng)[:8]) for q in queries[:3]]
+    if category in ('deep-universe', 'cosmic-mysteries'):
+        fetches += [(n, lambda n=n: sources.observatory_items(n, rng)[:40]) for n in sources.OBSERVATORIES]
+    for name, fetch in fetches:
+        try:
+            pool.extend(fetch())
+        except (OSError, ValueError, KeyError, TypeError) as error:
+            print(f'Search failed for {name}: {type(error).__name__}', flush=True)
+    rng.shuffle(pool)
+    # Candidates are taken from the end, so the most visual titles go last.
+    pool.sort(key=lambda item: bool(VISUAL_TITLE.search(item['title'])))
+    return pool
 
 
 def sample_frames(path, directory, duration):
-    count = max(8, min(16, int(duration // 5)))
+    count = max(12, min(40, int(duration // 4)))   # local checks are free; more samples, more clean cuts
     first, last = duration * 0.03, duration * 0.90 - 8
     times = [first + (last - first) * i / (count - 1) for i in range(count)]
     frames = []
@@ -268,6 +313,28 @@ def lit(image):
     pixels = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(image), '-vf', 'scale=36:64,format=gray', '-f', 'rawvideo',
                              '-'], check=True, capture_output=True, timeout=60).stdout
     return bool(pixels) and sum(value > 45 for value in pixels) / len(pixels) >= 0.04
+
+
+def prefilter(frames):
+    """Drop dark frames, writing and faces for free, so only plausible footage costs AI quota."""
+    kept, people = [], 0
+    for moment, image in frames:
+        found = screen.look(image)
+        people += found['person']
+        if lit(image) and not found['text'] and not found['person']:
+            kept.append((moment, image))
+    # Scenes with people are cut; only footage that is mostly people is dropped whole.
+    if people > len(frames) // 2:
+        raise Unusable('people on camera (local check)')
+    starts = []
+    for moment, _ in kept:
+        if all(abs(moment - other) >= 5 for other in starts):
+            starts.append(moment)
+    if len(starts) < 6:
+        raise Unusable(f'only {len(starts)} frames without writing, faces or darkness (local check)')
+    if len(kept) > MAX_FRAMES:
+        kept = [kept[round(i * (len(kept) - 1) / (MAX_FRAMES - 1))] for i in range(MAX_FRAMES)]
+    return kept
 
 
 def inspect(frames):
@@ -310,13 +377,14 @@ def check_segments(footage, directory, plan):
                             '-frames:v', '1', '-vf', SHOWN, '-q:v', '6', str(image)], check=True, timeout=60)
             if image.exists():
                 frames.append((scene['in_point'], image))
-    black = {start for start, image in frames if not lit(image)}
-    return black | {frame['time'] for frame in inspect(frames) if frame.get('person') or frame.get('text')}
+    bad = {start for start, image in frames if not lit(image) or any(screen.look(image).values())}
+    rest = [(start, image) for start, image in frames if start not in bad]
+    return bad | {frame['time'] for frame in inspect(rest) if frame.get('person') or frame.get('text')}
 
 
 def usable_shots(report):
-    if sum(bool(f.get('person')) for f in report) > max(1, len(report) // 8):
-        raise ValueError('people on camera')
+    if sum(bool(f.get('person')) for f in report) > len(report) // 2:
+        raise Unusable('people on camera')
     shots = []
     for frame in report:
         if not clean(frame):
@@ -326,7 +394,7 @@ def usable_shots(report):
             shots.append({'start': round(start, 1), 'shows': str(frame.get('shows', ''))[:160],
                           'striking': float(frame.get('striking') or 5)})
     if len(shots) < 6:
-        raise ValueError(f'only {len(shots)} clean shots in {len(report)} frames')
+        raise Unusable(f'only {len(shots)} clean shots in {len(report)} frames')
     return shots
 
 
@@ -410,19 +478,18 @@ def build(source, shots, draft, today):
     invented = numbers(spoken) - numbers(source['title'] + ' ' + source['description'])
     if invented:
         raise ValueError(f'numbers not in the source: {", ".join(sorted(invented))}')
-    page = 'https://images.nasa.gov/details/' + quote(source['nasa_id'], safe='')
-    credit = 'NASA' + (f"/{source['center']}" if source['center'] else '')
+    page, credit, label = source['page'], source['credit'], source['label']
     illustration = bool(re.search(r'simulat|animat|visualiz|artist|illustrat|concept', source['title'] + source['description'], re.I))
     hashtags = [re.sub(r'\W', '', str(h)) for h in draft.get('hashtags', [])][:2]
     topic = {
         'id': topic_id, 'category': source['category'], 'question': title,
         'hashtags': ' '.join(['#Shorts', '#Space'] + ['#' + h for h in hashtags if h and h.lower() not in ('shorts', 'space')]),
         'summary': ascii_text(draft.get('summary') or title)[:300],
-        'tags': [tag for tag in (ascii_text(str(t))[:30] for t in draft.get('tags', [])) if tag][:6] or ['space', 'NASA'],
+        'tags': [tag for tag in (ascii_text(str(t))[:30] for t in draft.get('tags', [])) if tag][:6] or ['space', 'astronomy'],
         'facts': [source['description']], 'sources': [page], 'nasa_id': source['nasa_id'],
         'assets': [{'id': topic_id + '-v', 'source': page, 'download': source['download'], 'credit': credit,
                     'description': source['title'],
-                    'source_label': 'NASA VISUALIZATION' if illustration else 'NASA'}],
+                    'source_label': label + ' VISUALIZATION' if illustration else label}],
     }
     plan = {'topic_id': topic_id, 'available_from': today.isoformat(), 'title': title, 'scenes': scenes}
     render.validate_plan(plan, topic, reviewed=True)
@@ -461,7 +528,7 @@ def sharpen_hook(source, shots, draft):
         'or a claim the SOURCE does not support. Return JSON {"scores":[n]} in order.\n\n'
         f"SOURCE: {source['description'][:1200]}\n\n{listing}")['scores']
     score, best = max(zip((float(n) for n in answer), range(len(usable))))
-    if score < 7:
+    if score < 6:
         raise ValueError(f'the best hook scored only {score:.0f}/10')
     title, opening = usable[best]
     rest = re.split(r'(?<=[.!?]) ', first['voice'], maxsplit=1)
@@ -522,12 +589,14 @@ def make_story(source, narrator, today):
     with tempfile.TemporaryDirectory() as folder:
         directory = Path(folder)
         # The same origin, type and size rules that the publisher applies.
-        footage = media_mcp.download({'id': 'source', 'download': source['download'], 'credit': 'NASA',
+        footage = media_mcp.download({'id': 'source', 'download': source['download'], 'credit': source['credit'],
                                       'source': source['download']}, directory)['path']
         duration = float(render.probe(footage)['format']['duration'])
         if not 36 <= duration <= 600:
-            raise ValueError(f'footage lasts {duration:.0f}s')
-        shots = usable_shots(inspect(sample_frames(footage, directory, duration)))
+            raise Unusable(f'footage lasts {duration:.0f}s')
+        frames = prefilter(sample_frames(footage, directory, duration))
+        source['used_ai'] = True
+        shots = usable_shots(inspect(frames))
         feedback = None
         for _attempt in range(3):
             try:
@@ -538,13 +607,15 @@ def make_story(source, narrator, today):
                 if dirty:
                     shots = [shot for shot in shots if shot['start'] not in dirty]
                     if len(shots) < 6:
-                        raise RuntimeError('too few clean segments')
+                        raise Unusable('too few clean segments')
                     raise ValueError('some chosen shots contain writing or people; choose from the new list')
                 return topic, plan
+            except Unusable:
+                raise
             except (ValueError, KeyError, TypeError, AttributeError) as error:
                 feedback = str(error)[:400]
                 print(f'  draft rejected: {feedback}', flush=True)
-        raise ValueError('no draft passed the gates')
+        raise Unusable('no draft passed the gates')
 
 
 def fitted_script(source, shots, draft, narrator, today):
@@ -586,50 +657,50 @@ def main():
     if wanted > 0:
         weights = category_weights(results)
         print('Category weights: ' + ', '.join(f'{k} {v:.2f}' for k, v in weights.items()), flush=True)
-        known = {'sources': {t.get('nasa_id') for t in catalog},
+        rejected = load(REJECTED, {})
+        known = {'sources': {t.get('nasa_id') for t in catalog} | set(rejected),
                  'titles': [p['title'] for p in queue] + [t['assets'][0]['description'] for t in catalog if t.get('nasa_id')]}
         narrator = render.reviewed_narrator()
         rng = random.Random()
         pools = {}
         deadline = time.monotonic() + args.minutes * 60
-        tried = 0
+        tried = ai_tried = 0
         for category in mix(weights, rng):
-            if added >= wanted or tried >= TRIES_PER_RUN or time.monotonic() > deadline:
+            if added >= wanted or tried >= TRIES_PER_RUN or ai_tried >= AI_TRIES_PER_RUN or time.monotonic() > deadline:
                 break
             if category not in pools:
-                pools[category] = []
-                for query in rng.sample(CATEGORIES[category][1], len(CATEGORIES[category][1])):
-                    try:
-                        pools[category].extend(search(query, rng)[:12])
-                    except (OSError, ValueError, KeyError) as error:
-                        print(f'Search failed for {query}: {type(error).__name__}', flush=True)
-                rng.shuffle(pools[category])
-                # Candidates are taken from the end, so the most visual titles go last.
-                pools[category].sort(key=lambda item: bool(VISUAL_TITLE.search(item['data'][0].get('title', ''))))
+                pools[category] = library(category, rng)
             if not pools[category]:
                 if all(not pools.get(name, True) for name in CATEGORIES):
                     break
                 continue
-            source = candidate(pools[category].pop(), known)
-            if not source:
-                continue
+            source = None
             try:
-                source['download'] = pick_file(source['manifest'])
+                source = candidate(pools[category].pop(), known)
+                if not source:
+                    continue
+                source['download'] = (sources.fitting(source['files']) if source['files']
+                                      else pick_file(source['manifest']))
                 if not source['download']:
                     continue
                 source['category'] = category
-                print(f"Trying [{category}] {source['title']}", flush=True)
+                print(f"Trying [{category}] {source['nasa_id']}: {source['title']}", flush=True)
                 known['sources'].add(source['nasa_id'])
                 tried += 1
                 topic, plan = make_story(source, narrator, today)
                 if similar(plan['title'], known['titles']):
-                    raise ValueError('title repeats an earlier story')
+                    raise Unusable('title repeats an earlier story')
             except WriterQuota as error:
                 print(error, flush=True)
                 break
             except (OSError, ValueError, KeyError, TypeError, AttributeError, RuntimeError, subprocess.SubprocessError) as error:
                 print(f'  skipped: {str(error)[:200]}', flush=True)
+                if isinstance(error, Unusable):
+                    rejected[source['nasa_id']] = str(error)[:120]
+                    REJECTED.write_text(json.dumps(rejected, indent=1) + '\n', encoding='utf-8', newline='\n')
                 continue
+            finally:
+                ai_tried += bool(source and source.pop('used_ai', False))
             # Saved one at a time: a later failure never loses finished stories.
             append_entries(CATALOG, [topic])
             append_entries(QUEUE, [plan])
@@ -637,6 +708,7 @@ def main():
             added += 1
             print(f"  QUEUED {plan['topic_id']}: {plan['title']}", flush=True)
     stock += added
+    print(f"Story writer requests this run: {calls['ai']}", flush=True)
     print(f'Queue now holds {stock} unpublished stories ({stock / DAILY:.1f} days); added {added}', flush=True)
     output(stock=stock, added=added, low=str(stock < DAILY).lower(), healthy=str(stock >= LOW_STOCK).lower())
 

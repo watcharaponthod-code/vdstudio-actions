@@ -10,6 +10,9 @@ HOSTS = {'assets.science.nasa.gov', 'svs.gsfc.nasa.gov', 'images-assets.nasa.gov
 PUBLIC_VIDEO_PATHS = {
     'usgs-ocapsv2-public-input-media.s3.us-west-2.amazonaws.com': '/assets/palladium/production/s3fs-public/media/video/',
     'oceanexplorer.noaa.gov': '/wp-content/uploads/',
+    'cdn.eso.org': '/videos/',
+    'cdn.esahubble.org': '/archives/videos/',
+    'cdn.esawebb.org': '/archives/videos/',
 }
 TOOLS = [
     {'name': 'search_footage', 'description': 'List reviewed documentary topics and their permitted visual assets',

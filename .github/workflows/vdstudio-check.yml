@@ -37,7 +37,7 @@ jobs:
             tar -xJf "$tools/ffmpeg.tar.xz" -C "$tools" --strip-components=2 --wildcards '*/bin/ffmpeg' '*/bin/ffprobe'
             echo "$tools" >> "$GITHUB_PATH"
           fi
-          python3 -m pip install -q kokoro-onnx==0.6.0 soundfile==0.13.1
+          python3 -m pip install -q kokoro-onnx==0.6.0 soundfile==0.13.1 rapidocr-onnxruntime==1.4.4 opencv-python==4.11.0.86
           voice_dir="$RUNNER_TEMP/voice"
           mkdir -p "$voice_dir"
           base='https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1'
@@ -49,6 +49,8 @@ jobs:
         run: |
           python3 -m unittest discover -s space_shorts/tests
           node --test space_shorts/tests/*.mjs
+      - name: The free frame checks work and every footage library answers
+        run: python3 -u space_shorts/tests/smoke_sources.py
       - name: The story writer accepts this repository's identity
         run: |
           token=$(curl -fsS -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=vdstudio-writer" | jq -r .value)
