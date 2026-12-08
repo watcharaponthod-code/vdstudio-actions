@@ -409,7 +409,7 @@ def clean_segments(footage, directory, frames):
         if any(abs(start - max(0.0, other - 2)) < 5 for other, _ in chosen):
             continue
         if all(not still(footage, start + offset, probe) or (lit(probe) and not any(screen.look(probe).values()))
-               for offset in (1, 3, 5, 7, 9)):
+               for offset in (0.5, 4, 7.5)):
             chosen.append((moment, image))
         if len(chosen) == MAX_FRAMES:
             break
