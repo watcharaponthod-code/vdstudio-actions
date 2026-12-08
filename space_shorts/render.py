@@ -4,6 +4,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import random
 import re
 import subprocess
 import sys
@@ -17,7 +18,11 @@ VIDEO_API = 'https://gateway.maton.ai/youtube/'
 CHANNEL = 'UCovwtNBSLDVNAhOVuRduTew'
 MUSIC = 'Music: Dreamy Soundscape for Meditation, Relaxing Ambient Soundscape, Weightless Soundscape for Sleep by AmbiNet (Pixabay Content License).'
 THAI_ZONE = dt.timezone(dt.timedelta(hours=7))
-DAILY_LIMIT = 15
+DAILY_LIMIT = 3
+# Bangkok hours when each of the day's Shorts opens (19:00, 07:00 and 11:00 in New York).
+PUBLISH_HOURS = (7, 19, 23)
+MIN_GAP = dt.timedelta(hours=3)
+STORY_ATTEMPTS = 3
 CHANNEL_UPLOADS_PER_24H = 15
 UPLOAD_PAUSE = Path('space-shorts-upload-pause/until.txt')
 UPLOAD_MAX_BYTES = 14 * 1024 * 1024
@@ -162,8 +167,10 @@ def validate_plan(plan, topic, *, reviewed=False):
     if not isinstance(plan['title'], str) or not 8 <= len(plan['title']) <= 88:
         raise ValueError('Invalid short title')
     shots = [scene['asset_id'] for scene in plan['scenes']]
+    # A story built from one long master cuts between its own timestamps instead of between files.
+    single_master = reviewed and len(allowed) == 1 and all('in_point' in scene for scene in plan['scenes'])
     if (len(shots) != SCENE_COUNT or len(set(shots)) < min(SCENE_COUNT, len(allowed))
-            or any(a == b for a, b in zip(shots, shots[1:]))):
+            or (not single_master and any(a == b for a, b in zip(shots, shots[1:])))):
         raise ValueError('Use six scenes, as many distinct source clips as possible, and no adjacent repeats')
     voices = []
     for scene in plan['scenes']:
@@ -428,6 +435,16 @@ def upload(final, topic, title, assets):
     print('Uploaded https://youtube.com/shorts/' + result['id'], flush=True)
 
 
+def publish_rendered(final, topic, plan, assets, now, recent_uploads):
+    try:
+        upload(fit_upload(final), topic, plan['title'], assets)
+    except UploadRejected as error:
+        if ('uploadLimitExceeded' in error.reasons
+                or (error.status == 400 and not error.reasons and recent_uploads >= 10)):
+            mark_upload_pause(now)
+        raise
+
+
 def published_shorts(playlist, now):
     used, today_count, recent_uploads = {}, 0, 0
     today = now.astimezone(THAI_ZONE).date()
@@ -471,6 +488,53 @@ def reviewed_stories_due(used, today):
     plans = json.loads((ROOT / 'reviewed_queue.json').read_text(encoding='utf-8'))
     return [plan for plan in plans
             if plan['topic_id'] not in used and dt.date.fromisoformat(plan['available_from']) <= today]
+
+
+def slot_open(used, today_count, now):
+    """One queued Short per opened slot, never two close together."""
+    if today_count >= sum(now.hour >= hour for hour in PUBLISH_HOURS):
+        return False
+    latest = max(used.values(), default=None)
+    return latest is None or now - latest >= MIN_GAP
+
+
+def produce(media, directory, topic, plan, mode):
+    assets = {}
+    for key in dict.fromkeys(scene['asset_id'] for scene in plan['scenes']):
+        assets[key] = media.tool('download_footage', {'asset_id': key})
+        print(f'Downloaded reviewed footage {key} through MCP', flush=True)
+    return assemble(directory, plan, assets, music_for(directory), mode), assets
+
+
+def publish_due_story(media, directory, topics, used, today, now, recent_uploads):
+    """Publish the first due story that works, so one broken story cannot block the queue."""
+    catalog = {topic['id']: topic for topic in topics}
+    plans = reviewed_stories_due(used, today)
+    # Retries are drawn at random so several broken stories at the head cannot stop publishing for good.
+    order = plans[:1] + random.sample(plans[1:], min(len(plans[1:]), STORY_ATTEMPTS - 1))
+    failure = None
+    for plan in order:
+        try:
+            topic = catalog[plan['topic_id']]
+            validate_plan(plan, topic, reviewed=True)
+            print(f"Topic: {topic['id']}", flush=True)
+            final, assets = produce(media, directory, topic, plan, 'queue-publish')
+        except Exception as error:
+            failure = error
+            print(f"::warning::Skipping {plan['topic_id']}: {type(error).__name__}: {str(error)[:200]}", flush=True)
+            continue
+        try:
+            publish_rendered(final, topic, plan, assets, now, recent_uploads)
+            return True
+        except UploadRejected as error:
+            # Only a rejection of this story's own text is safe to retry with another story.
+            if not error.reasons or not all(reason.startswith('invalid') for reason in error.reasons):
+                raise
+            failure = error
+            print(f"::warning::YouTube rejected {plan['topic_id']}: {', '.join(error.reasons)}", flush=True)
+    if failure:
+        raise failure
+    return False
 
 
 def next_reviewed_story(topics, used, today):
@@ -539,28 +603,33 @@ def main():
         if mode == 'queue-check':
             plans = reviewed_stories_due(used, today)
             print(f'Reviewed stories ready to publish: {len(plans)}', flush=True)
-            due = not upload_guard and today_count < DAILY_LIMIT and bool(plans)
+            due = not upload_guard and slot_open(used, today_count, now) and bool(plans)
             with Path(os.environ['GITHUB_OUTPUT']).open('a', encoding='utf-8') as stream:
                 stream.write(f"ready={'true' if due else 'false'}\n")
+                stream.write(f"low={'true' if len(plans) < DAILY_LIMIT else 'false'}\nstock={len(plans)}\n")
             if not upload_guard:
-                print('A story is due' if due else 'No new story is due today', flush=True)
+                print('A story is due' if due else 'No story or publishing slot is due now', flush=True)
             return
         if publish and upload_guard:
             return
         if publish and today_count >= DAILY_LIMIT:
             print(f'Daily limit reached: {today_count} VDstudio space Shorts')
             return
+        if mode == 'queue-publish':
+            if not slot_open(used, today_count, now):
+                print('No publishing slot is open now', flush=True)
+                return
+            if not publish_due_story(media, directory, topics, used, today, now, recent_uploads):
+                print('No approved story is due today', flush=True)
+            return
         if mode in ('preview', 'reviewed-preview', 'reviewed-publish'):
             plan = json.loads((ROOT / 'reviewed_story.json').read_text(encoding='utf-8'))
             topic = next(item for item in topics if item['id'] == plan['topic_id'])
             validate_plan(plan, topic, reviewed=True)
-        elif mode in ('queue-preview', 'queue-publish'):
-            queued = next_reviewed_story(topics, used, dt.date.max if mode == 'queue-preview' else today)
+        elif mode == 'queue-preview':
+            queued = next_reviewed_story(topics, used, dt.date.max)
             if queued is None:
-                if mode == 'queue-preview':
-                    raise RuntimeError('No unpublished reviewed story is queued')
-                print('No approved story is due today', flush=True)
-                return
+                raise RuntimeError('No unpublished reviewed story is queued')
             topic, plan = queued
         else:
             topic = next_topic(topics, used)
@@ -580,19 +649,9 @@ def main():
             assets = {asset['id']: asset for asset in topic['assets'] if asset['id'] in asset_ids}
             upload(final, topic, plan['title'], assets)
             return
-        assets = {}
-        for key in asset_ids:
-            assets[key] = media.tool('download_footage', {'asset_id': key})
-            print(f'Downloaded reviewed footage {key} through MCP', flush=True)
-        final = assemble(directory, plan, assets, music_for(directory), mode)
+        final, assets = produce(media, directory, topic, plan, mode)
         if publish:
-            try:
-                upload(fit_upload(final), topic, plan['title'], assets)
-            except UploadRejected as error:
-                if ('uploadLimitExceeded' in error.reasons
-                        or (error.status == 400 and not error.reasons and recent_uploads >= 10)):
-                    mark_upload_pause(now)
-                raise
+            publish_rendered(final, topic, plan, assets, now, recent_uploads)
 
 
 if __name__ == '__main__':

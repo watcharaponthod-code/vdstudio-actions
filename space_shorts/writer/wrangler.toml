@@ -1,0 +1,8 @@
+name = "vdstudio-writer"
+main = "index.mjs"
+compatibility_date = "2026-11-26"
+workers_dev = true
+preview_urls = false
+
+[ai]
+binding = "AI"
