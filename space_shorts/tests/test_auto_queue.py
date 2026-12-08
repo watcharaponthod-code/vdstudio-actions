@@ -138,6 +138,16 @@ class FollowUps(unittest.TestCase):
             self.assertEqual(ask.call_count, 1)
 
 
+class Usage(unittest.TestCase):
+    def test_neurons_are_priced_per_step(self):
+        with mock.patch.dict(refill.calls, clear=True):
+            refill.spend('vision', {'prompt_tokens': 1_000_000, 'completion_tokens': 0})
+            refill.spend('script', {'prompt_tokens': 0, 'completion_tokens': 1000})
+            refill.spend('script', None)
+            self.assertAlmostEqual(refill.neurons(), 9091 + 27.273)
+            self.assertEqual(refill.calls['script'][0], 2)
+
+
 class Files(unittest.TestCase):
     def test_append_keeps_existing_lines(self):
         with tempfile.TemporaryDirectory() as folder:

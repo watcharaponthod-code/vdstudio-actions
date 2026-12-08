@@ -27,6 +27,7 @@ QUEUE = ROOT / 'reviewed_queue.json'
 PERFORMANCE = ROOT / 'performance.json'
 REJECTED = ROOT / 'rejected.json'   # footage that failed, so no later run spends quota on it again
 FOLLOWUPS = ROOT / 'followups.json'  # the writer model's reading of the view counts, refreshed daily
+USAGE = ROOT / 'ai_usage.json'      # measured free-allocation use of each refill run
 SEARCH = 'https://images-api.nasa.gov/search'
 WRITER_URL = os.environ.get('SPACE_WRITER_URL') or 'https://vdstudio-writer.budystory.workers.dev'
 AGENT = 'vdstudio-refill/1.0'
@@ -39,7 +40,8 @@ FULL_STOCK = DAILY * 7     # spare stories made on good days keep the queue from
 PER_RUN = 12
 TRIES_PER_RUN = 80         # most failures are found by the free local checks
 AI_TRIES_PER_RUN = 30
-MAX_FRAMES = 12            # sent to the vision model per video
+MAX_FRAMES = 8             # sent to the vision model per video, after the local checks
+NEURONS = (9091, 27273)    # per million input and output tokens of the writer model
 FOLLOW_SLOTS = (0, 3, 6)   # three stories in every ten follow up a Short that drew views
 RESULT_AGE = 48            # hours before a Short's views are recorded
 
@@ -93,7 +95,7 @@ class Unusable(ValueError):
     """This footage cannot make a story; remember it."""
 
 
-calls = {'ai': 0}
+calls = {}   # step: [requests, neurons]
 
 
 def get_json(url, timeout=30):
@@ -109,15 +111,27 @@ def writer_token():
         return json.load(response)['value']
 
 
-def ask(content):
+def spend(step, usage):
+    tally = calls.setdefault(step, [0, 0.0])
+    tally[0] += 1
+    tally[1] += sum(rate * (usage or {}).get(key, 0) / 1e6
+                    for rate, key in zip(NEURONS, ('prompt_tokens', 'completion_tokens')))
+
+
+def neurons():
+    return sum(total for _, total in calls.values())
+
+
+def ask(content, step):
     body = json.dumps({'messages': [{'role': 'user', 'content': content}]}).encode()
-    calls['ai'] += 1
     for attempt in range(3):
         request = Request(WRITER_URL + '/ai', data=body, headers={
             'Authorization': 'Bearer ' + writer_token(), 'Content-Type': 'application/json', 'User-Agent': AGENT})
         try:
             with urlopen(request, timeout=150) as response:
-                text = json.load(response)['text']
+                answer = json.load(response)
+            spend(step, answer.get('usage'))
+            text = answer['text']
             return json.loads(text[text.index('{'):text.rindex('}') + 1])
         except HTTPError as error:
             if error.code == 429:
@@ -222,7 +236,8 @@ def follow_ups(results, today):
         + '\nSay in two sentences what the most watched share. Then give 8 follow-ups: a NEW story close to one of '
         'the most watched (a different object, event or angle, never the same story again). For each give "query" '
         '(2 to 4 words to search NASA video footage), "category" (one of ' + ', '.join(CATEGORIES) + ') and "from" '
-        '(the exact title it follows). Return JSON {"insight":"","followups":[{"query":"","category":"","from":""}]}')
+        '(the exact title it follows). Return JSON {"insight":"","followups":[{"query":"","category":"","from":""}]}',
+        'followups')
     titles = {r['title'] for r in winners}
     ideas = [{'query': ascii_text(str(i.get('query', '')))[:60], 'category': i.get('category'), 'from': i.get('from')}
              for i in answer['followups']]
@@ -376,9 +391,31 @@ def prefilter(frames):
             starts.append(moment)
     if len(starts) < 6:
         raise Unusable(f'only {len(starts)} frames without writing, faces or darkness (local check)')
-    if len(kept) > MAX_FRAMES:
-        kept = [kept[round(i * (len(kept) - 1) / (MAX_FRAMES - 1))] for i in range(MAX_FRAMES)]
     return kept
+
+
+def still(footage, moment, image):
+    image.unlink(missing_ok=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{moment:.2f}', '-i', str(footage), '-frames:v', '1',
+                    '-vf', SHOWN, '-q:v', '6', str(image)], check=True, timeout=60)
+    return image.exists()   # nothing is written past the last frame
+
+
+def clean_segments(footage, directory, frames):
+    """Look through the whole stretch each shot would play, for free, before any of it is offered to the writer."""
+    chosen, probe = [], directory / 'segment.jpg'
+    for moment, image in frames[::2] + frames[1::2]:   # spread over the video first
+        start = max(0.0, moment - 2)
+        if any(abs(start - max(0.0, other - 2)) < 5 for other, _ in chosen):
+            continue
+        if all(not still(footage, start + offset, probe) or (lit(probe) and not any(screen.look(probe).values()))
+               for offset in (0.5, 4, 7.5)):
+            chosen.append((moment, image))
+        if len(chosen) == MAX_FRAMES:
+            break
+    if len(chosen) < 6:
+        raise Unusable(f'only {len(chosen)} clean segments (local check)')
+    return sorted(chosen)
 
 
 def inspect(frames):
@@ -396,7 +433,7 @@ def inspect(frames):
             content.append({'type': 'image_url', 'image_url': {
                 'url': 'data:image/jpeg;base64,' + base64.b64encode(image.read_bytes()).decode()}})
         for _attempt in range(2):
-            answer = ask(content)['frames']
+            answer = ask(content, 'vision')['frames']
             if len(answer) == len(group):
                 break
         else:
@@ -408,22 +445,6 @@ def inspect(frames):
 
 def clean(frame):
     return not (frame.get('person') or frame.get('text') or frame.get('dull'))
-
-
-def check_segments(footage, directory, plan):
-    """Look again inside every chosen segment: text and people often appear between the first samples."""
-    frames = []
-    for index, scene in enumerate(plan['scenes']):
-        for offset in (4, 7.5):
-            image = directory / f'check{index}-{int(offset)}.jpg'
-            image.unlink(missing_ok=True)
-            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f"{scene['in_point'] + offset:.2f}", '-i', str(footage),
-                            '-frames:v', '1', '-vf', SHOWN, '-q:v', '6', str(image)], check=True, timeout=60)
-            if image.exists():
-                frames.append((scene['in_point'], image))
-    bad = {start for start, image in frames if not lit(image) or any(screen.look(image).values())}
-    rest = [(start, image) for start, image in frames if start not in bad]
-    return bad | {frame['time'] for frame in inspect(rest) if frame.get('person') or frame.get('text')}
 
 
 def usable_shots(report):
@@ -468,7 +489,7 @@ def write_script(source, shots, feedback):
         'without #).\n'
         'Return JSON {"title":"","scenes":[{"shot":0,"caption":"","voice":""}],"summary":"","tags":[],"hashtags":[]}\n'
         + (f'Your previous attempt was rejected: {feedback}. Fix that.\n' if feedback else '')
-        + f"\nSOURCE TITLE: {source['title']}\nSOURCE: {source['description']}\n\nSHOTS:\n{listing}")
+        + f"\nSOURCE TITLE: {source['title']}\nSOURCE: {source['description']}\n\nSHOTS:\n{listing}", 'script')
 
 
 def ascii_text(text):
@@ -553,7 +574,7 @@ def sharpen_hook(source, shots, draft):
         'start an opening with This animation, This video, Scientists or NASA.\n'
         'Good: title "Is this black hole eating a star alive?", opening "Something is ripping this star apart."\n'
         'Return JSON {"hooks":[{"title":"","opening":""}]}\n\n'
-        f"SOURCE: {source['title']}. {source['description']}")['hooks']
+        f"SOURCE: {source['title']}. {source['description']}", 'hook')['hooks']
     allowed = numbers(source['title'] + ' ' + source['description'])
     usable = []
     for idea in ideas:
@@ -570,7 +591,7 @@ def sharpen_hook(source, shots, draft):
         'concrete moving picture, danger, or an unsolved mystery, truthful to the SOURCE. Low: a school lesson, a '
         'definition, a vague phrase, a title that does not say what the thing is, a silly or nonsensical metaphor, '
         'or a claim the SOURCE does not support. Return JSON {"scores":[n]} in order.\n\n'
-        f"SOURCE: {source['description'][:1200]}\n\n{listing}")['scores']
+        f"SOURCE: {source['description'][:1200]}\n\n{listing}", 'hook')['scores']
     score, best = max(zip((float(n) for n in answer), range(len(usable))))
     if score < 6:
         raise ValueError(f'the best hook scored only {score:.0f}/10')
@@ -586,7 +607,7 @@ def unsupported_claims(source, plan):
         'You are a strict science fact checker. Compare the SCRIPT with the SOURCE. List every factual claim in the '
         'script that the source does not support or that contradicts it. Descriptions of what is visibly on screen, '
         'questions, teasers and transitions are not claims. Return JSON {"unsupported":["claim"]} with an empty list '
-        f"if all claims are supported.\n\nSOURCE: {source['title']}. {source['description']}\n\nSCRIPT:\n{script}")['unsupported']]
+        f"if all claims are supported.\n\nSOURCE: {source['title']}. {source['description']}\n\nSCRIPT:\n{script}", 'factcheck')['unsupported']]
 
 
 def repair(source, draft, problem, length='23 to 26'):
@@ -598,7 +619,7 @@ def repair(source, draft, problem, length='23 to 26'):
         'each, and keep the first sentence of the first entry unchanged. ASCII only. '
         'Return JSON {"voices":["","","","","",""]}\n\n'
         f"PROBLEM: {problem[:900]}\n\nSOURCE: {source['title']}. {source['description']}\n\n"
-        f"NARRATION: {json.dumps(voices)}")['voices']
+        f"NARRATION: {json.dumps(voices)}", 'repair')['voices']
     if len(fixed) != 6:
         raise ValueError('the repair lost a scene')
     for scene, voice in zip(draft['scenes'], fixed):
@@ -638,7 +659,7 @@ def make_story(source, narrator, today):
         duration = float(render.probe(footage)['format']['duration'])
         if not 36 <= duration <= 600:
             raise Unusable(f'footage lasts {duration:.0f}s')
-        frames = prefilter(sample_frames(footage, directory, duration))
+        frames = clean_segments(footage, directory, prefilter(sample_frames(footage, directory, duration)))
         source['used_ai'] = True
         shots = usable_shots(inspect(frames))
         feedback = None
@@ -646,14 +667,7 @@ def make_story(source, narrator, today):
             try:
                 draft = write_script(source, shots, feedback)
                 sharpen_hook(source, shots, draft)
-                topic, plan = fitted_script(source, shots, draft, narrator, today)
-                dirty = check_segments(footage, directory, plan)
-                if dirty:
-                    shots = [shot for shot in shots if shot['start'] not in dirty]
-                    if len(shots) < 6:
-                        raise Unusable('too few clean segments')
-                    raise ValueError('some chosen shots contain writing or people; choose from the new list')
-                return topic, plan
+                return fitted_script(source, shots, draft, narrator, today)
             except Unusable:
                 raise
             except (ValueError, KeyError, TypeError, AttributeError) as error:
@@ -674,6 +688,20 @@ def fitted_script(source, shots, draft, narrator, today):
             print(f'  {error}', flush=True)
             each = round(int(re.search(r'about (\d+) words', str(error))[1]) / 6)
             repair(source, draft, str(error), f'{each - 1} to {each + 1}')
+
+
+def report_usage(now, added):
+    if not calls:
+        return
+    total = neurons()
+    for step, (count, used) in sorted(calls.items()):
+        print(f'AI {step}: {count} requests, {used:.0f} neurons', flush=True)
+    per_story = f'{total / added:.0f}' if added else 'none added'
+    print(f'AI total: {total:.0f} of 10000 free daily neurons; per queued story: {per_story}', flush=True)
+    history = load(USAGE, [])[-59:]
+    history.append({'at': now.isoformat(timespec='minutes'), 'added': added, 'neurons': round(total),
+                    'steps': {step: [count, round(used)] for step, (count, used) in calls.items()}})
+    USAGE.write_text(json.dumps(history, indent=1) + '\n', encoding='utf-8', newline='\n')
 
 
 def output(**values):
@@ -768,9 +796,9 @@ def main():
             append_entries(QUEUE, [plan])
             known['titles'] += [plan['title'], source['title']]
             added += 1
-            print(f"  QUEUED {plan['topic_id']}: {plan['title']}", flush=True)
+            print(f"  QUEUED {plan['topic_id']}: {plan['title']} (run total {neurons():.0f} neurons)", flush=True)
     stock += added
-    print(f"Story writer requests this run: {calls['ai']}", flush=True)
+    report_usage(now, added)
     print(f'Queue now holds {stock} unpublished stories ({stock / DAILY:.1f} days); added {added}', flush=True)
     output(stock=stock, added=added, low=str(stock < DAILY).lower(), healthy=str(stock >= LOW_STOCK).lower())
 

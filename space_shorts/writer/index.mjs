@@ -50,7 +50,7 @@ export default {
       });
       const text = result.choices?.[0]?.message?.content ?? result.response;
       if (typeof text !== 'string') throw new TypeError('Missing model output');
-      return Response.json({ text });
+      return Response.json({ text, usage: result.usage });
     } catch (error) {
       const message = String(error);
       if (/4006|neurons|daily free allocation|quota/i.test(message)) {

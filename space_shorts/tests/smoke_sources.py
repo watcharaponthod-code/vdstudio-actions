@@ -40,7 +40,7 @@ for kind, prefix in kinds.items():
                 if not 36 <= duration <= 600:
                     continue
                 try:
-                    kept = len(refill.prefilter(refill.sample_frames(path, directory, duration)))
+                    kept = len(refill.clean_segments(path, directory, refill.prefilter(refill.sample_frames(path, directory, duration))))
                 except refill.Unusable as error:
                     kept = str(error)
             working[kind] = source['nasa_id']
