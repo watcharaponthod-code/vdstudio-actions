@@ -1102,5 +1102,103 @@
         "voice": "The landscapes here are illustrations. The real observations tell us something stranger. A moon can have weather that looks familiar while using a completely different liquid."
       }
     ]
+  },
+  {
+    "topic_id": "auto-simulations-create-new-insights-into-pul-1208",
+    "available_from": "2026-12-08",
+    "title": "Does this light hide a dead star?",
+    "scenes": [
+      {
+        "asset_id": "auto-simulations-create-new-insights-into-pul-1208-v",
+        "in_point": 136.8,
+        "focus_x": 0.5,
+        "caption": "A MASSIVE CORE EXPLODES",
+        "voice": "A crushed star powers this glow. A pulsar is the crushed core of a massive star that exploded as a supernova."
+      },
+      {
+        "asset_id": "auto-simulations-create-new-insights-into-pul-1208-v",
+        "in_point": 60.5,
+        "focus_x": 0.5,
+        "caption": "EXTREME MAGNETIC FIELDS",
+        "voice": "The core is so compressed that more mass than the Sun's squeezes into a ball no wider than Manhattan Island."
+      },
+      {
+        "asset_id": "auto-simulations-create-new-insights-into-pul-1208-v",
+        "in_point": 22.3,
+        "focus_x": 0.5,
+        "caption": "CHARGED PARTICLES RACE",
+        "voice": "This process also revs up its rotation and strengthens its magnetic and electric fields. The model traces paths of charged particles."
+      },
+      {
+        "asset_id": "auto-simulations-create-new-insights-into-pul-1208-v",
+        "in_point": 127.3,
+        "focus_x": 0.5,
+        "caption": "ELECTRONS SCATTER WILDLY",
+        "voice": "Most of the electrons tend to race outward from the magnetic poles. Some medium-energy electrons scatter wildly, heading back to the pulsar."
+      },
+      {
+        "asset_id": "auto-simulations-create-new-insights-into-pul-1208-v",
+        "in_point": 31.8,
+        "focus_x": 0.5,
+        "caption": "POSITRONS FORM A SHEET",
+        "voice": "The positrons mostly flow out at lower latitudes, forming a relatively thin structure called the current sheet. High-energy positrons produce gamma rays."
+      },
+      {
+        "asset_id": "auto-simulations-create-new-insights-into-pul-1208-v",
+        "in_point": 3.2,
+        "focus_x": 0.5,
+        "caption": "ULTRA PRECISE TIMING",
+        "voice": "These behaviors may help explain how pulsars emit gamma-ray and radio pulses with ultraprecise timing. The simulation uses a PIC technique."
+      }
+    ]
+  },
+  {
+    "topic_id": "auto-graceful-eruption-1208",
+    "available_from": "2026-12-08",
+    "title": "Could this solar flare actually hurt you?",
+    "scenes": [
+      {
+        "asset_id": "auto-graceful-eruption-1208-v",
+        "in_point": 36.7,
+        "focus_x": 0.6,
+        "caption": "A POWERFUL BURST OF RADIATION",
+        "voice": "Plasma loops erupt from the star. This solar flare was captured by the Solar Dynamics Observatory in the year 2014."
+      },
+      {
+        "asset_id": "auto-graceful-eruption-1208-v",
+        "in_point": 20.5,
+        "focus_x": 0.6,
+        "caption": "A MID-LEVEL SOLAR FLARE",
+        "voice": "On April 2, 2014, the sun emitted a mid-level solar flare. This event peaked at 10:05 a.m. EDT during the observed period."
+      },
+      {
+        "asset_id": "auto-graceful-eruption-1208-v",
+        "in_point": 44.9,
+        "focus_x": 0.6,
+        "caption": "ULTRAVIOLET LIGHT COLORS",
+        "voice": "This video shows the flare in a blend of two wavelengths of extreme ultraviolet light. The colors are red and yellow."
+      },
+      {
+        "asset_id": "auto-graceful-eruption-1208-v",
+        "in_point": 12.3,
+        "focus_x": 0.5,
+        "caption": "304 AND 171 ANGSTROMS",
+        "voice": "The imagery uses 304 angstroms and 171 angstroms. These specific wavelengths are colorized to show the intense activity on the surface."
+      },
+      {
+        "asset_id": "auto-graceful-eruption-1208-v",
+        "in_point": 28.6,
+        "focus_x": 0.6,
+        "caption": "PROTECTION FROM THE ATMOSPHERE",
+        "voice": "Harmful radiation from a flare cannot pass through Earth's atmosphere to physically affect humans on the ground, even when the flare is intense."
+      },
+      {
+        "asset_id": "auto-graceful-eruption-1208-v",
+        "in_point": 4.0,
+        "focus_x": 0.5,
+        "caption": "DISTURBING COMMUNICATION SIGNALS",
+        "voice": "Intense flares can disturb the atmosphere where GPS and communications signals travel. This happens during a powerful burst of radiation."
+      }
+    ]
   }
 ]

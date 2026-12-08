@@ -1,0 +1,74 @@
+name: VDstudio Shorts check
+# Runs on pull requests from this repository: tests, writer sign-in and one rendered preview. Never uploads.
+on:
+  pull_request:
+    paths:
+      - 'space_shorts/**'
+      - '.github/workflows/vdstudio-*.yml'
+
+permissions:
+  contents: read
+  id-token: write
+concurrency:
+  group: vdstudio-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install the narration model and media tools
+        run: |
+          if ! command -v ffmpeg || ! command -v ffprobe; then
+            tools="$RUNNER_TEMP/vdstudio-ffmpeg"
+            mkdir -p "$tools"
+            curl --fail --location --silent --show-error --retry 2 --max-time 120 \
+              'https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-11-30-12-45/ffmpeg-n8.1.3-1018-g945159fc5b-linux64-gpl-8.1.tar.xz' \
+              --output "$tools/ffmpeg.tar.xz"
+            printf '%s  %s\n' 3bd3f0fbc19de29dc1ab395ca8539cd4f202d6a95be6a7ff7a8e2ddb966f92da "$tools/ffmpeg.tar.xz" | sha256sum -c
+            tar -xJf "$tools/ffmpeg.tar.xz" -C "$tools" --strip-components=2 --wildcards '*/bin/ffmpeg' '*/bin/ffprobe'
+            echo "$tools" >> "$GITHUB_PATH"
+          fi
+          python3 -m pip install -q kokoro-onnx==0.6.0 soundfile==0.13.1
+          voice_dir="$RUNNER_TEMP/voice"
+          mkdir -p "$voice_dir"
+          base='https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1'
+          curl -fLSs --max-time 100 --retry 2 "$base/kokoro-v1.0.fp16.onnx" -o "$voice_dir/voice.onnx"
+          curl -fLSs --max-time 40 --retry 2 "$base/voices-v1.0.bin" -o "$voice_dir/voices.bin"
+          printf '%s  %s\n' f3a290d384fbb27966d462905c71a46cef9e5fd00516b40df32a0b4afe77ac96 "$voice_dir/voice.onnx" bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d "$voice_dir/voices.bin" | sha256sum -c
+          echo "SPACE_VOICE_DIR=$voice_dir" >> "$GITHUB_ENV"
+      - name: Tests
+        run: |
+          python3 -m unittest discover -s space_shorts/tests
+          node --test space_shorts/tests/*.mjs
+      - name: The story writer accepts this repository's identity
+        run: |
+          token=$(curl -fsS -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=vdstudio-writer" | jq -r .value)
+          echo "::add-mask::$token"
+          status=$(curl -s -o /dev/null -w '%{http_code}' -X POST -H "Authorization: Bearer $token" \
+            -d '{"messages":[{"role":"user","content":"Reply with OK"}]}' https://vdstudio-writer.budystory.workers.dev/ai)
+          echo "writer answered HTTP $status (200 = working, 429 = free allocation used up for today)"
+          [ "$status" = 200 ] || [ "$status" = 429 ]
+      - name: Render the next queued Short without publishing
+        env:
+          SPACE_MODE: queue-preview
+          MATON_API_KEY: ${{ secrets.MATON_API_KEY }}
+          MATON_VD_CONNECTION: ${{ secrets.MATON_VD_CONNECTION }}
+          WORKER_URL: ${{ secrets.WORKER_URL }}
+          CF_RUN_KEY: ${{ secrets.CF_RUN_KEY }}
+        run: python3 -u space_shorts/render.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vdstudio-reviewed-preview
+          path: space-shorts-output/final.mp4
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 3

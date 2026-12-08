@@ -1,0 +1,80 @@
+name: VDstudio queue refill
+on:
+  schedule:
+    # 07:30 and 19:30 Bangkok. The free Workers AI allocation resets at 07:00.
+    - cron: '30 0 * * *'
+    - cron: '30 12 * * *'
+  workflow_dispatch:
+    inputs:
+      add:
+        description: 'Add this many stories even if the queue is not low (blank = automatic)'
+        type: string
+
+permissions:
+  contents: write   # commit new stories and view results
+  issues: write     # alerts
+  id-token: write   # sign in to the story writer without a stored secret
+concurrency:
+  group: vdstudio-refill
+  cancel-in-progress: false
+
+jobs:
+  refill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install the narration model and media tools
+        run: |
+          if ! command -v ffmpeg || ! command -v ffprobe; then
+            tools="$RUNNER_TEMP/vdstudio-ffmpeg"
+            mkdir -p "$tools"
+            curl --fail --location --silent --show-error --retry 2 --max-time 120 \
+              'https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-11-30-12-45/ffmpeg-n8.1.3-1018-g945159fc5b-linux64-gpl-8.1.tar.xz' \
+              --output "$tools/ffmpeg.tar.xz"
+            printf '%s  %s\n' 3bd3f0fbc19de29dc1ab395ca8539cd4f202d6a95be6a7ff7a8e2ddb966f92da "$tools/ffmpeg.tar.xz" | sha256sum -c
+            tar -xJf "$tools/ffmpeg.tar.xz" -C "$tools" --strip-components=2 --wildcards '*/bin/ffmpeg' '*/bin/ffprobe'
+            echo "$tools" >> "$GITHUB_PATH"
+          fi
+          python3 -m pip install -q kokoro-onnx==0.6.0 soundfile==0.13.1
+          voice_dir="$RUNNER_TEMP/voice"
+          mkdir -p "$voice_dir"
+          base='https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1'
+          curl -fLSs --max-time 100 --retry 2 "$base/kokoro-v1.0.fp16.onnx" -o "$voice_dir/voice.onnx"
+          curl -fLSs --max-time 40 --retry 2 "$base/voices-v1.0.bin" -o "$voice_dir/voices.bin"
+          printf '%s  %s\n' f3a290d384fbb27966d462905c71a46cef9e5fd00516b40df32a0b4afe77ac96 "$voice_dir/voice.onnx" bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d "$voice_dir/voices.bin" | sha256sum -c
+          echo "SPACE_VOICE_DIR=$voice_dir" >> "$GITHUB_ENV"
+      - name: Refill the queue
+        id: refill
+        timeout-minutes: 50
+        env:
+          MATON_API_KEY: ${{ secrets.MATON_API_KEY }}
+          MATON_VD_CONNECTION: ${{ secrets.MATON_VD_CONNECTION }}
+          ADD: ${{ inputs.add }}
+        run: python3 -u space_shorts/refill.py ${ADD:+--add "$ADD"}
+      - name: Save new stories and results
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add space_shorts/catalog.json space_shorts/reviewed_queue.json
+          [ -f space_shorts/performance.json ] && git add space_shorts/performance.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m 'Refill the VDstudio Shorts queue'
+          git pull -q --rebase
+          git push -q
+      - name: Alert when the refill failed or less than one day is queued
+        if: failure() || cancelled() || steps.refill.outputs.low == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STOCK: ${{ steps.refill.outputs.stock }}
+        run: |
+          bash space_shorts/alert.sh open "The queue refill failed or less than one day of stories is left (unpublished stories now: ${STOCK:-unknown})."
+      - name: Clear the alert once three days are queued
+        if: success() && steps.refill.outputs.healthy == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash space_shorts/alert.sh close

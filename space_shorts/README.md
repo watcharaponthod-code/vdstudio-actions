@@ -1,5 +1,22 @@
 # VDstudio space Shorts
 
+## Automatic queue
+
+`refill.py` (workflow `vdstudio-refill`, 07:30 and 19:30 Bangkok) keeps about one week of stories queued with no manual step:
+
+1. Searches the NASA Images API, weighting categories by the median views each earned at 48 hours (`performance.json`).
+2. Rejects talking heads, text cards, third-party rights, files over 40 MiB and repeated subjects. A vision model looks at sampled frames and again at every chosen segment.
+3. Writes six scenes from the NASA description only, then gates the draft: no numbers absent from the source, a second fact check, and the publisher's own narration timing.
+4. Appends to `catalog.json` and `reviewed_queue.json` and commits.
+
+The writer is `writer/` (`vdstudio-writer`, Workers AI on the Workers **Free** plan, which fails rather than bills once the daily allocation is used). It accepts only GitHub Actions OIDC tokens from this repository. Deploy with `npx wrangler deploy` inside `writer/`.
+
+Publishing is three Shorts a day, opening at 07:00, 19:00 and 23:00 Bangkok, at least three hours apart. When publishing or refill fails, or less than a day is queued, `alert.sh` opens a `pipeline-alert` issue that mentions the owner.
+
+Tests: `python -m unittest discover -s space_shorts/tests` and `node --test space_shorts/tests/*.mjs`.
+
+## Publisher details
+
 GitHub Actions runs the editor and a stdio MCP server that provides reviewed source footage from its original publisher. Cloudflare Workers AI writes a six-scene English script and selects the shots. Aura-1 English narrates each scene. FFmpeg renders a 54–59 second vertical edit with captions and mixes the existing longform `bg.mp3` under narration. It uses different source clips when available and plays different portions when a source appears again. Set `"framing": "fit"` on diagrams or wide compositions that need to stay intact on the vertical canvas. Set `"illustration": true` to add a visualization label to a NASA asset. Maton confirms the VDstudio channel ID before an upload. Source footage audio is discarded.
 
 `preview` tests editing and the existing longform score. Edit `reviewed_story.json` to supply an opening hook, five subsequent narration beats, and the available source ID for each shot. Catalog entries may set an `in_point` in seconds, horizontal `focus_x` from 0 to 1, and an on-screen `source_label`. `reviewed-preview` records the English script with Kokoro and stores the complete MP4 for two days. To publish that exact render, set `SPACE_REVIEWED_SHA256` to its verified SHA-256 and dispatch `reviewed-publish` with the preview run ID. The workflow checks the source commit, the file hash, and the channel's upload history. Clear the variable after publication.
@@ -16,6 +33,6 @@ The existing score is collected from the same access-controlled Cloudflare Worke
 
 The reviewed source catalog includes cosmic mysteries, the search for extraterrestrial life, deep-universe phenomena, missions and instruments, and the Solar System. The scheduler checks past topic IDs and chooses from the category with the oldest publication, preferring categories that have never been used. Add new reviewed topics before the queue is used up.
 
-The first ten-topic batch is available December 3. Add further dated batches to keep filling all ten daily slots. The preflight defers rendering while the Maton allowance is low. The queue-audit workflow mode checks Kokoro timing for every queued story.
+The preflight defers rendering while the Maton allowance is low. The queue-audit workflow mode checks Kokoro timing for every queued story.
 
 Deploy the scheduler from `scheduler/`. Store a fine-grained GitHub token for only this repository with Actions write access as the Cloudflare secret `GITHUB_DISPATCH_TOKEN`. The Worker has no public endpoint.

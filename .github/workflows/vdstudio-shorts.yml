@@ -32,6 +32,7 @@ jobs:
     permissions:
       contents: read
       actions: read
+      issues: write
     runs-on: ubuntu-latest
     timeout-minutes: 14
     steps:
@@ -118,6 +119,7 @@ jobs:
           echo "SPACE_VOICE_DIR=$voice_dir" >> "$GITHUB_ENV"
       - name: Assemble VDstudio Short
         id: assemble
+        timeout-minutes: 11
         if: steps.fallback.outputs.handled != 'true' && steps.queue.outputs.ready != 'false'
         env:
           SPACE_MODE: ${{ github.event_name == 'schedule' && 'queue-publish' || inputs.mode }}
@@ -135,6 +137,13 @@ jobs:
         with:
           path: space-shorts-upload-pause
           key: vdstudio-upload-pause-${{ github.run_id }}
+      - name: Alert when publishing failed or less than one day is queued
+        if: ((failure() || cancelled()) && (github.event_name == 'schedule' || inputs.mode == 'queue-publish')) || steps.queue.outputs.low == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STOCK: ${{ steps.queue.outputs.stock }}
+          FAILED: ${{ job.status }}
+        run: bash space_shorts/alert.sh open "Shorts publishing ${FAILED}; unpublished stories due now ${STOCK:-unknown}."
       - name: Keep the full English preview for review
         if: inputs.mode == 'reviewed-preview' || inputs.mode == 'queue-preview'
         uses: actions/upload-artifact@v4

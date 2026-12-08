@@ -1064,5 +1064,65 @@
         "source_label": "NASA VISUALIZATION"
       }
     ]
+  },
+  {
+    "id": "auto-simulations-create-new-insights-into-pul-1208",
+    "category": "cosmic-mysteries",
+    "question": "Does this light hide a dead star?",
+    "hashtags": "#Shorts #Space #s #p",
+    "summary": "Simulations of a pulsar in a box are providing a more detailed understanding of the complex, high-energy environment around spinning neutron stars.",
+    "tags": [
+      "pulsar",
+      "neutron star",
+      "space simulation",
+      "gamma rays"
+    ],
+    "facts": [
+      "Scientists studying what amounts to a computer-simulated \u201cpulsar in a box\u201d are gaining a more detailed understanding of the complex, high-energy environment around spinning neutron stars, also called pulsars. The model traces the paths of charged particles in magnetic and electric fields near the neutron star, revealing behaviors that may help explain how pulsars emit gamma-ray and radio pulses with ultraprecise timing. A pulsar is the crushed core of a massive star that exploded as a supernova. The core is so compressed that more mass than the Sun's squeezes into a ball no wider than Manhattan Island in New York City. This process also revvs up its rotation and strengthens its magnetic and electric fields. Various physical processes ensure that most of the particles around a pulsar are either electrons or their antimatter counterparts, positrons. To trace the behavior and energies of these particles, the researchers used a comparatively new type of pulsar model called a \u201cparticle in cell\u201d (PIC) simulation. The PIC technique lets scientists explore the pulsar from first principles, starting with a spinning, magnetized meutron star. The computer code injects electrons and positrons at the pulsar's surface and tracks how they interact with the electric and magnetic fields. It's computationally intensive because the particle motions affect the fields and the fields affect the particles, and everything is moving near the speed of light. The simulation shows that most of the electrons tend to race outward from the magnetic poles. Some medium-energy electrons scatter wildly, even heading back to the pulsar. The positrons, on the other hand, mostly flow out at lower latitudes, forming a relatively thin structure called the current sheet. In fact, the highest-energy positrons here -- less than 0.1 percent of the total -- are capable of producing gamma rays similar to those detected by NASA's Fermi Gamma-ray Space Telescope, which has discovered 216 gamma-ray pulsars. The simulation ran on the Discover supercomputer at NASA\u2019s Center for Climate Simulation at NASA's Goddard Space Flight Center in Greeneblt, Maryland, and the Pleiades supercomputer at NASA\u2019s Ames Research Center in Silicon Valley, California. The model actually tracks \u201cmacroparticles,\u201d each of which represents many trillions of electrons or positrons."
+    ],
+    "sources": [
+      "https://images.nasa.gov/details/GSFC_20181010_FERMI_m13058_Pulsar4K"
+    ],
+    "nasa_id": "GSFC_20181010_FERMI_m13058_Pulsar4K",
+    "assets": [
+      {
+        "id": "auto-simulations-create-new-insights-into-pul-1208-v",
+        "source": "https://images.nasa.gov/details/GSFC_20181010_FERMI_m13058_Pulsar4K",
+        "download": "https://images-assets.nasa.gov/video/GSFC_20181010_FERMI_m13058_Pulsar4K/GSFC_20181010_FERMI_m13058_Pulsar4K~mobile.mp4",
+        "credit": "NASA/GSFC",
+        "description": "Simulations Create New Insights Into Pulsars",
+        "source_label": "NASA VISUALIZATION"
+      }
+    ]
+  },
+  {
+    "id": "auto-graceful-eruption-1208",
+    "category": "sun",
+    "question": "Could this solar flare actually hurt you?",
+    "hashtags": "#Shorts #Space #s #o",
+    "summary": "Solar flares are powerful bursts of radiation.",
+    "tags": [
+      "solar flare",
+      "space science",
+      "sun activity",
+      "radiation"
+    ],
+    "facts": [
+      "On April 2, 2014, the sun emitted a mid-level solar flare, peaking at 10:05 a.m. EDT, and NASA's Solar Dynamics Observatory captured imagery of the event. Solar flares are powerful bursts of radiation. Harmful radiation from a flare cannot pass through Earth's atmosphere to physically affect humans on the ground, however \u2014 when intense enough \u2014 they can disturb the atmosphere in the layer where GPS and communications signals travel. This video from NASA's Solar Dynamics Observatory shows the flare in a blend of two wavelengths of extreme ultraviolet light: 304 angstroms and 171 angstroms, colorized in red and yellow, respectively."
+    ],
+    "sources": [
+      "https://images.nasa.gov/details/GSFC_20140404_SDO_m11517_Flare"
+    ],
+    "nasa_id": "GSFC_20140404_SDO_m11517_Flare",
+    "assets": [
+      {
+        "id": "auto-graceful-eruption-1208-v",
+        "source": "https://images.nasa.gov/details/GSFC_20140404_SDO_m11517_Flare",
+        "download": "https://images-assets.nasa.gov/video/GSFC_20140404_SDO_m11517_Flare/GSFC_20140404_SDO_m11517_Flare~medium.mp4",
+        "credit": "NASA/GSFC",
+        "description": "Graceful Eruption",
+        "source_label": "NASA"
+      }
+    ]
   }
 ]
