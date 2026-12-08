@@ -9,6 +9,8 @@
 3. Writes six scenes from the source description only, then gates the draft: no numbers absent from the source, a second fact check, and the publisher's own narration timing.
 4. Appends to `catalog.json` and `reviewed_queue.json` and commits.
 
+Once a day the writer model reads the view counts and proposes follow-ups to the most watched Shorts (`followups.json`). Three stories in every ten come from those ideas: a new story and new footage, never a re-upload, through the same gates.
+
 The writer is `writer/` (`vdstudio-writer`, Workers AI on the Workers **Free** plan, which fails rather than bills once the daily allocation is used). It accepts only GitHub Actions OIDC tokens from this repository. Deploy with `npx wrangler deploy` inside `writer/`.
 
 Publishing is ten Shorts a day, opening at 02:00, 05:00, 07:00, 09:00, 11:00, 13:00, 15:30, 18:00, 20:30 and 23:00 Bangkok. A missed or empty slot is skipped, not made up. Ten is the most YouTube has accepted from this channel in a day. When publishing or refill fails, or less than a day (ten stories) is queued, `alert.sh` opens a `pipeline-alert` issue that mentions the owner; it closes at three days.

@@ -26,6 +26,7 @@ CATALOG = ROOT / 'catalog.json'
 QUEUE = ROOT / 'reviewed_queue.json'
 PERFORMANCE = ROOT / 'performance.json'
 REJECTED = ROOT / 'rejected.json'   # footage that failed, so no later run spends quota on it again
+FOLLOWUPS = ROOT / 'followups.json'  # the writer model's reading of the view counts, refreshed daily
 SEARCH = 'https://images-api.nasa.gov/search'
 WRITER_URL = os.environ.get('SPACE_WRITER_URL') or 'https://vdstudio-writer.budystory.workers.dev'
 AGENT = 'vdstudio-refill/1.0'
@@ -39,6 +40,7 @@ PER_RUN = 12
 TRIES_PER_RUN = 80         # most failures are found by the free local checks
 AI_TRIES_PER_RUN = 30
 MAX_FRAMES = 12            # sent to the vision model per video
+FOLLOW_SLOTS = (0, 3, 6)   # three stories in every ten follow up a Short that drew views
 RESULT_AGE = 48            # hours before a Short's views are recorded
 
 # Prior weight per category, favouring the strange and visual stories that led the first batch.
@@ -202,6 +204,48 @@ def category_weights(results):
         trust = len(values) / (len(values) + 5)
         weights[name] = prior * max(0.6, min(1.6, 1 + trust * (ratio - 1)))
     return weights
+
+
+def follow_ups(results, today):
+    """Ask the writer model what the most watched Shorts share and which new stories could follow them."""
+    saved = load(FOLLOWUPS, {})
+    if saved.get('date') == today.isoformat():
+        return saved['ideas']
+    ranked = sorted(results.values(), key=lambda r: r['views'], reverse=True)
+    if len(ranked) < 10:
+        return []
+    winners = ranked[:8]
+    line = lambda r: f"{r['views']} views: {r['title']}"
+    answer = ask(
+        'These are the view counts of our space YouTube Shorts.\nMOST WATCHED:\n' + '\n'.join(map(line, winners))
+        + '\nLEAST WATCHED:\n' + '\n'.join(map(line, ranked[-6:]))
+        + '\nSay in two sentences what the most watched share. Then give 8 follow-ups: a NEW story close to one of '
+        'the most watched (a different object, event or angle, never the same story again). For each give "query" '
+        '(2 to 4 words to search NASA video footage), "category" (one of ' + ', '.join(CATEGORIES) + ') and "from" '
+        '(the exact title it follows). Return JSON {"insight":"","followups":[{"query":"","category":"","from":""}]}')
+    titles = {r['title'] for r in winners}
+    ideas = [{'query': ascii_text(str(i.get('query', '')))[:60], 'category': i.get('category'), 'from': i.get('from')}
+             for i in answer['followups']]
+    ideas = [i for i in ideas if i['query'] and i['category'] in CATEGORIES and i['from'] in titles][:8]
+    FOLLOWUPS.write_text(json.dumps({'date': today.isoformat(), 'insight': str(answer.get('insight', ''))[:600],
+                                     'ideas': ideas}, indent=1) + '\n', encoding='utf-8', newline='\n')
+    print(f"What the most watched share: {answer.get('insight', '')}", flush=True)
+    for idea in ideas:
+        print(f"  follow-up '{idea['query']}' after '{idea['from']}'", flush=True)
+    return ideas
+
+
+def follow_pool(ideas, rng):
+    pool = []
+    for idea in ideas:
+        for fetch in (lambda q: [nasa_item(r) for r in search(q, rng)[:12]], lambda q: sources.svs_items(q, rng)[:6]):
+            try:
+                pool += [{**item, 'category': idea['category'], 'follow_up_of': idea['from']}
+                         for item in fetch(idea['query'])]
+            except (OSError, ValueError, KeyError, TypeError) as error:
+                print(f"Search failed for {idea['query']}: {type(error).__name__}", flush=True)
+    rng.shuffle(pool)
+    return pool
 
 
 def mix(weights, rng):
@@ -665,23 +709,36 @@ def main():
         pools = {}
         deadline = time.monotonic() + args.minutes * 60
         tried = ai_tried = 0
+        used_files = {asset.get('download') for topic in catalog for asset in topic['assets']}
+        follows = []
+        try:
+            follows = follow_pool(follow_ups(results, today), rng)
+        except WriterQuota as error:
+            print(error, flush=True)
+            wanted = 0
+        except (OSError, ValueError, KeyError, TypeError, AttributeError, RuntimeError) as error:
+            print(f'No follow-up ideas this run: {str(error)[:200]}', flush=True)
         for category in mix(weights, rng):
             if added >= wanted or tried >= TRIES_PER_RUN or ai_tried >= AI_TRIES_PER_RUN or time.monotonic() > deadline:
                 break
-            if category not in pools:
-                pools[category] = library(category, rng)
-            if not pools[category]:
-                if all(not pools.get(name, True) for name in CATEGORIES):
-                    break
-                continue
+            follow = bool(follows) and (len(queue) + added) % 10 in FOLLOW_SLOTS
+            if not follow:
+                if category not in pools:
+                    pools[category] = library(category, rng)
+                if not pools[category]:
+                    if all(not pools.get(name, True) for name in CATEGORIES):
+                        break
+                    continue
+            item = follows.pop() if follow else pools[category].pop()
+            category = item.get('category', category)
             source = None
             try:
-                source = candidate(pools[category].pop(), known)
+                source = candidate(item, known)
                 if not source:
                     continue
-                source['download'] = (sources.fitting(source['files']) if source['files']
+                source['download'] = (sources.fitting(source['files']) if source['files'] is not None
                                       else pick_file(source['manifest']))
-                if not source['download']:
+                if not source['download'] or source['download'] in used_files:
                     continue
                 source['category'] = category
                 print(f"Trying [{category}] {source['nasa_id']}: {source['title']}", flush=True)
@@ -690,6 +747,11 @@ def main():
                 topic, plan = make_story(source, narrator, today)
                 if similar(plan['title'], known['titles']):
                     raise Unusable('title repeats an earlier story')
+                if item.get('follow_up_of'):
+                    told = [scene['voice'] for old in queue for scene in old['scenes']]
+                    if any(repeats(old, scene['voice']) for old in told for scene in plan['scenes']):
+                        raise ValueError('the follow-up retells an earlier story')
+                    topic['follow_up_of'] = item['follow_up_of']
             except WriterQuota as error:
                 print(error, flush=True)
                 break
