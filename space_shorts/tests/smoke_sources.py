@@ -20,7 +20,12 @@ working = {}
 for kind, prefix in kinds.items():
     mine = [item for item in pool if item['key'].startswith(prefix)]
     if kind in sources.OBSERVATORIES:   # most records are filtered by the text gates, so look at several pages
-        mine = [item for _ in range(3) for item in sources.observatory_items(kind, rng)]
+        mine = []
+        for _ in range(3):
+            try:   # one page that is temporarily unavailable must not fail the check; refill skips it too
+                mine += sources.observatory_items(kind, rng)
+            except (OSError, ValueError, KeyError) as error:
+                print(f'{kind}: a list page failed: {error}', flush=True)
     for item in mine:
         try:
             source = refill.candidate(item, known)

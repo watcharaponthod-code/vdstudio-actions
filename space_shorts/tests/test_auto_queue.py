@@ -4,6 +4,7 @@ from pathlib import Path
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
@@ -119,6 +120,22 @@ class Screening(unittest.TestCase):
         self.assertIsNone(refill.candidate(item, {'sources': {'eso:x'}, 'titles': []}))
         self.assertIsNone(refill.candidate({**item, 'title': 'ESOcast 12: a supernova'}, known))
         self.assertIsNone(refill.candidate({**item, 'description': 'Too short.'}, known))
+
+
+class FollowUps(unittest.TestCase):
+    def test_ideas_are_tied_to_a_winner_and_cached_for_the_day(self):
+        results = {str(i): {'title': f'Story {i}', 'views': 1000 - i, 'category': 'sun', 'age_hours': 50}
+                   for i in range(12)}
+        answer = {'insight': 'x', 'followups': [
+            {'query': 'mars storm', 'category': 'solar-system', 'from': 'Story 0'},
+            {'query': 'a loser', 'category': 'solar-system', 'from': 'Story 11'},
+            {'query': 'bad', 'category': 'cooking', 'from': 'Story 1'}]}
+        with tempfile.TemporaryDirectory() as folder, \
+                mock.patch.object(refill, 'FOLLOWUPS', Path(folder) / 'f.json'), \
+                mock.patch.object(refill, 'ask', return_value=answer) as ask:
+            self.assertEqual([i['query'] for i in refill.follow_ups(results, DAY)], ['mars storm'])
+            self.assertEqual(len(refill.follow_ups(results, DAY)), 1)
+            self.assertEqual(ask.call_count, 1)
 
 
 class Files(unittest.TestCase):
