@@ -1517,5 +1517,35 @@
         "source_label": "NASA VISUALIZATION"
       }
     ]
+  },
+  {
+    "id": "auto-zooming-into-a-star-that-detonated-twice-1210",
+    "category": "deep-universe",
+    "question": "Did this star explode twice?",
+    "hashtags": "#Shorts #Space #s #p",
+    "summary": "This video zooms into the supernova remnant SNR 0509-67.5, the expanding remains of a star that died by detonating twice.",
+    "tags": [
+      "supernova remnant",
+      "Large Magellanic Cloud",
+      "star explosion",
+      "space zoom"
+    ],
+    "facts": [
+      "This video zooms into the supernova remnant SNR 0509-67.5, the expanding remains of a star that died by detonating twice. This object is located 160 000 light-years away in the Large Magellanic Cloud, a small galaxy that orbits the Milky Way. This zoom was made by blending together images taken at different times with different telescopes. The video ends with an image captured with ESO\u2019s Very Large Telescope ( VLT ), which shows the distribution of different chemical elements ejected when the star died. Calcium is shown in blue, and it is arranged in two concentric shells. This indicates that the star exploded with a double detonation. For more details, check:"
+    ],
+    "sources": [
+      "https://www.eso.org/public/videos/eso2511b/"
+    ],
+    "nasa_id": "eso:eso2511b",
+    "assets": [
+      {
+        "id": "auto-zooming-into-a-star-that-detonated-twice-1210-v",
+        "source": "https://www.eso.org/public/videos/eso2511b/",
+        "download": "https://cdn.eso.org/videos/hd_and_apple/eso2511b.m4v",
+        "credit": "ESO/L. Cal\u00e7ada/N. Risinger (skysurvey.org)/VMC Survey/Digitized Sky Survey 2/P. Das et al. Background stars (Hubble): K. Noll et al. Music: Azul Cobalto (CC BY 4.0, cropped and edited)",
+        "description": "Zooming into a star that detonated twice",
+        "source_label": "ESO"
+      }
+    ]
   }
 ]

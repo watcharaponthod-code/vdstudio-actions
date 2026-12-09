@@ -1837,5 +1837,54 @@
         "voice": "Researchers regard the system as a unique laboratory for understanding how millisecond pulsars form and for studying details of how accretion takes place."
       }
     ]
+  },
+  {
+    "topic_id": "auto-zooming-into-a-star-that-detonated-twice-1210",
+    "available_from": "2026-12-10",
+    "title": "Did this star explode twice?",
+    "scenes": [
+      {
+        "asset_id": "auto-zooming-into-a-star-that-detonated-twice-1210-v",
+        "in_point": 39.5,
+        "focus_x": 0.5,
+        "caption": "A STAR DETONATED TWICE",
+        "voice": "A star detonated twice here. This object is the expanding remains of that star, known as the supernova remnant SNR zero five zero nine sixty seven point five."
+      },
+      {
+        "asset_id": "auto-zooming-into-a-star-that-detonated-twice-1210-v",
+        "in_point": 6.3,
+        "focus_x": 0.5,
+        "caption": "A DISTANT GALAXY",
+        "voice": "This object is located one hundred sixty thousand light-years away in the Large Magellanic Cloud, which is a small galaxy that orbits the Milky Way."
+      },
+      {
+        "asset_id": "auto-zooming-into-a-star-that-detonated-twice-1210-v",
+        "in_point": 0.0,
+        "focus_x": 0.5,
+        "caption": "BLENDING IMAGES",
+        "voice": "This animation was made by blending together images taken at different times with different telescopes to create a zoom into the supernova remnant."
+      },
+      {
+        "asset_id": "auto-zooming-into-a-star-that-detonated-twice-1210-v",
+        "in_point": 32.9,
+        "focus_x": 0.5,
+        "caption": "CHEMICAL ELEMENTS",
+        "voice": "The video ends with an image captured with the Very Large Telescope, which shows the distribution of different chemical elements ejected when the star died."
+      },
+      {
+        "asset_id": "auto-zooming-into-a-star-that-detonated-twice-1210-v",
+        "in_point": 26.2,
+        "focus_x": 0.5,
+        "caption": "CALCIUM IN BLUE",
+        "voice": "Calcium is shown in blue, and it is arranged in two concentric shells within the remains of the star that exploded in the distant galaxy."
+      },
+      {
+        "asset_id": "auto-zooming-into-a-star-that-detonated-twice-1210-v",
+        "in_point": 19.6,
+        "focus_x": 0.5,
+        "caption": "A DOUBLE DETONATION",
+        "voice": "This arrangement indicates that the star exploded with a double detonation, which is why a star died by detonating twice."
+      }
+    ]
   }
 ]
