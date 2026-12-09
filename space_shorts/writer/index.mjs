@@ -54,7 +54,7 @@ export default {
     } catch (error) {
       const message = String(error);
       if (/4006|neurons|daily free allocation|quota/i.test(message)) {
-        return new Response('Workers AI free allocation used up', { status: 429 });
+        return new Response('Workers AI free allocation used up: ' + message.slice(0, 200), { status: 429 });
       }
       return new Response('Workers AI request failed: ' + message.slice(0, 200), { status: 502 });
     }

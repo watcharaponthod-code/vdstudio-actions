@@ -80,10 +80,12 @@ class Schedule(unittest.TestCase):
     def at(self, hour, minute=7, day=9):
         return dt.datetime(2026, 12, day, hour, minute, tzinfo=render.THAI_ZONE)
 
-    def test_ten_slots_a_day_at_least_two_hours_apart(self):
+    def test_fifteen_slots_a_day_never_closer_than_the_gap(self):
         minutes = [h * 60 + m for h, m in render.PUBLISH_SLOTS]
         self.assertEqual(len(minutes), render.DAILY_LIMIT)
-        self.assertGreaterEqual(min(b - a for a, b in zip(minutes, minutes[1:] + [minutes[0] + 1440])), 120)
+        self.assertEqual(minutes, sorted(minutes))
+        self.assertGreaterEqual(min(b - a for a, b in zip(minutes, minutes[1:] + [minutes[0] + 1440])) * 60,
+                                render.MIN_GAP.total_seconds() + 300)
 
     def test_a_full_day_publishes_once_per_slot(self):
         used, count = {}, 0
@@ -91,16 +93,37 @@ class Schedule(unittest.TestCase):
             now = self.at(tick // 2, 7 + 30 * (tick % 2))
             if render.slot_open(used, count, now):
                 used[str(tick)], count = now, count + 1
-        self.assertEqual(count, 10)
+        self.assertEqual(count, 15)
 
     def test_missed_slots_are_skipped_not_made_up(self):
         old = {'a': self.at(23, day=7)}
         self.assertTrue(render.slot_open(old, 0, self.at(11)))
         self.assertFalse(render.slot_open({'b': self.at(11)}, 1, self.at(11, 37)))
-        self.assertFalse(render.slot_open(old, 0, self.at(4, 37)))
+        self.assertFalse(render.slot_open(old, 0, self.at(12, 50)))
         self.assertTrue(render.slot_open(old, 0, self.at(0, 37)))
         self.assertFalse(render.slot_open({'b': self.at(10, 30)}, 1, self.at(11, 7)))
-        self.assertFalse(render.slot_open(old, 10, self.at(23)))
+        self.assertFalse(render.slot_open(old, 15, self.at(23)))
+
+
+class UploadLimit(unittest.TestCase):
+    def test_extra_uploads_rest_for_a_day_after_a_refusal(self):
+        now = dt.datetime(2026, 12, 9, 12, 7, tzinfo=render.THAI_ZONE)
+        self.assertFalse(render.upload_blocked(9, False))
+        self.assertTrue(render.upload_blocked(10, False))
+        self.assertFalse(render.upload_blocked(10, True))
+        self.assertTrue(render.upload_blocked(15, True))
+        with tempfile.TemporaryDirectory() as folder, mock.patch.object(render, 'EXTRAS_PAUSE', Path(folder) / 'e.txt'), \
+                mock.patch.dict('os.environ', {'GITHUB_OUTPUT': str(Path(folder) / 'out')}):
+            self.assertTrue(render.extras_open(now))
+            render.mark_pause(render.EXTRAS_PAUSE, now + render.EXTRAS_RETRY)
+            self.assertFalse(render.extras_open(now + dt.timedelta(hours=23)))
+            self.assertTrue(render.extras_open(now + dt.timedelta(hours=24)))
+
+    def test_only_the_channel_limit_is_treated_as_a_limit(self):
+        self.assertTrue(render.limit_hit(render.UploadRejected(403, ['uploadLimitExceeded']), 3))
+        self.assertTrue(render.limit_hit(render.UploadRejected(400, []), 10))
+        self.assertFalse(render.limit_hit(render.UploadRejected(400, []), 4))
+        self.assertFalse(render.limit_hit(render.UploadRejected(400, ['invalidTitle']), 12))
 
 
 class Screening(unittest.TestCase):

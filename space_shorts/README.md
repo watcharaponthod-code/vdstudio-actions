@@ -13,7 +13,7 @@ Once a day the writer model reads the view counts and proposes follow-ups to the
 
 The writer is `writer/` (`vdstudio-writer`, Workers AI on the Workers **Free** plan, which fails rather than bills once the daily allocation is used). It accepts only GitHub Actions OIDC tokens from this repository. Deploy with `npx wrangler deploy` inside `writer/`.
 
-Publishing is ten Shorts a day, opening at 02:00, 05:00, 07:00, 09:00, 11:00, 13:00, 15:30, 18:00, 20:30 and 23:00 Bangkok. A missed or empty slot is skipped, not made up. Ten is the most YouTube has accepted from this channel in a day. When publishing or refill fails, or less than a day (ten stories) is queued, `alert.sh` opens a `pipeline-alert` issue that mentions the owner; it closes at three days.
+Publishing has fifteen slots a day (Bangkok): 00:30, 02:00, 03:30, 05:00, 06:00, 07:00, 08:00, 09:00, 10:00, 11:00, 13:00, 15:30, 18:00, 20:30 and 23:00. A missed or empty slot is skipped, not made up. Until the channel has YouTube's advanced features, YouTube refuses the eleventh upload in 24 hours; the story then stays queued and uploads beyond ten rest for a day (`extras.txt` in the pause cache), then are tried again by themselves. When publishing or refill fails, or less than a day (ten stories) is queued, `alert.sh` opens a `pipeline-alert` issue that mentions the owner; it closes at three days.
 
 Tests: `python -m unittest discover -s space_shorts/tests` and `node --test space_shorts/tests/*.mjs`.
 
