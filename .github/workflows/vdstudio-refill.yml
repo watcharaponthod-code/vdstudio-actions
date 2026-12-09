@@ -5,7 +5,7 @@ on:
     # a run that finds it used up stops quietly.
     - cron: '30 0,4,8,12,18 * * *'
   # GitHub's own schedule has not fired for this repository, so the refill also follows the publisher's
-  # half-hourly runs (at most once every three hours) and any change to its own code.
+  # half-hourly runs (at most once an hour, so a refused free allocation is retried as soon as it returns) and any change to its own code.
   workflow_run:
     workflows: ['VDstudio space Shorts']
     types: [completed]
@@ -41,7 +41,7 @@ jobs:
           if [ "$GITHUB_EVENT_NAME" != workflow_run ]; then echo run=true >> "$GITHUB_OUTPUT"; exit 0; fi
           # Every refill run commits its usage record, so that commit's date is when the refill last ran.
           last=$(gh api "repos/$GITHUB_REPOSITORY/commits?path=space_shorts/ai_usage.json&per_page=1"             --jq '.[0].commit.committer.date // empty')
-          if [ -z "$last" ] || [ $(( $(date +%s) - $(date -d "$last" +%s) )) -ge 10800 ]; then
+          if [ -z "$last" ] || [ $(( $(date +%s) - $(date -d "$last" +%s) )) -ge 3300 ]; then
             echo run=true >> "$GITHUB_OUTPUT"
           else
             echo "Last refill at $last; not due yet"
