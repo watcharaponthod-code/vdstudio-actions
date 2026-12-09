@@ -18,18 +18,22 @@ VIDEO_API = 'https://gateway.maton.ai/youtube/'
 CHANNEL = 'UCovwtNBSLDVNAhOVuRduTew'
 MUSIC = 'Music: Dreamy Soundscape for Meditation, Relaxing Ambient Soundscape, Weightless Soundscape for Sleep by AmbiNet (Pixabay Content License).'
 THAI_ZONE = dt.timezone(dt.timedelta(hours=7))
-DAILY_LIMIT = 10
+DAILY_LIMIT = 15           # slots a day; five are extras that need YouTube's higher upload limit
+BASE_UPLOADS_PER_24H = 10  # what YouTube has always accepted from this channel
 # Bangkok times when each of the day's Shorts opens, two to three hours apart. 05:00 to 13:00 is the
 # American afternoon to night (17:00 to 01:00 in New York).
-PUBLISH_SLOTS = ((2, 0), (5, 0), (7, 0), (9, 0), (11, 0), (13, 0), (15, 30), (18, 0), (20, 30), (23, 0))
+PUBLISH_SLOTS = ((0, 30), (2, 0), (3, 30), (5, 0), (6, 0), (7, 0), (8, 0), (9, 0), (10, 0), (11, 0), (13, 0),
+                 (15, 30), (18, 0), (20, 30), (23, 0))
 SLOT_WINDOW = dt.timedelta(minutes=105)   # a slot missed for longer is skipped, never made up in a burst
-MIN_GAP = dt.timedelta(minutes=90)
+MIN_GAP = dt.timedelta(minutes=55)
 STORY_ATTEMPTS = 3
 # YouTube refused the eleventh upload within a day. The window is a little under 24 hours so that
 # yesterday's upload at the same slot does not push today's one later every day.
-CHANNEL_UPLOADS_PER_24H = 10
+CHANNEL_UPLOADS_PER_24H = 15
 UPLOAD_WINDOW = dt.timedelta(hours=23, minutes=30)
 UPLOAD_PAUSE = Path('space-shorts-upload-pause/until.txt')
+EXTRAS_PAUSE = Path('space-shorts-upload-pause/extras.txt')   # set when YouTube refuses upload number eleven
+EXTRAS_RETRY = dt.timedelta(hours=23, minutes=30)
 UPLOAD_MAX_BYTES = 14 * 1024 * 1024
 MATON_UPLOAD_RESERVE = 110
 TOPIC_MARKER = 'VDstudio Short: '
@@ -413,11 +417,35 @@ def pause_active(now):
         return False
 
 
-def mark_upload_pause(now):
-    UPLOAD_PAUSE.parent.mkdir(exist_ok=True)
-    UPLOAD_PAUSE.write_text((now + dt.timedelta(hours=2)).isoformat(), encoding='utf-8')
+def mark_pause(path, until):
+    path.parent.mkdir(exist_ok=True)
+    path.write_text(until.isoformat(), encoding='utf-8')
     with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as stream:
         stream.write('upload_pause=true\n')
+
+
+def mark_upload_pause(now):
+    mark_pause(UPLOAD_PAUSE, now + dt.timedelta(hours=2))
+
+
+def extras_open(now):
+    """Uploads beyond the tenth are tried unless YouTube refused one in the last day; then once a day again."""
+    try:
+        return dt.datetime.fromisoformat(EXTRAS_PAUSE.read_text(encoding='utf-8')) <= now
+    except (OSError, ValueError, TypeError):
+        return True
+
+
+def upload_blocked(recent_uploads, extras):
+    if recent_uploads >= CHANNEL_UPLOADS_PER_24H:
+        return True
+    return recent_uploads >= BASE_UPLOADS_PER_24H and not extras
+
+
+def limit_hit(error, recent_uploads):
+    """True when YouTube refused an upload because of the channel's daily upload limit, not because of the story."""
+    return 'uploadLimitExceeded' in error.reasons or (
+        error.status == 400 and not error.reasons and recent_uploads >= BASE_UPLOADS_PER_24H)
 
 
 def upload(final, topic, title, assets):
@@ -444,9 +472,11 @@ def publish_rendered(final, topic, plan, assets, now, recent_uploads):
     try:
         upload(fit_upload(final), topic, plan['title'], assets)
     except UploadRejected as error:
-        if ('uploadLimitExceeded' in error.reasons
-                or (error.status == 400 and not error.reasons and recent_uploads >= 10)):
-            mark_upload_pause(now)
+        if limit_hit(error, recent_uploads):
+            if recent_uploads >= BASE_UPLOADS_PER_24H:
+                mark_pause(EXTRAS_PAUSE, now + EXTRAS_RETRY)   # the story stays queued; the extra slots rest a day
+            else:
+                mark_upload_pause(now)
         raise
 
 
@@ -536,9 +566,9 @@ def publish_due_story(media, directory, topics, used, today, now, recent_uploads
             publish_rendered(final, topic, plan, assets, now, recent_uploads)
             return True
         except UploadRejected as error:
-            if 'uploadLimitExceeded' in error.reasons:
-                # publish_rendered has set the pause; this slot is skipped without failing the run.
-                print('::warning::YouTube daily upload limit reached; skipping this slot', flush=True)
+            if limit_hit(error, recent_uploads):
+                # publish_rendered has set the pause and the story is still unpublished; this slot ends quietly.
+                print(f'YouTube daily upload limit reached after {recent_uploads} uploads; the story stays queued', flush=True)
                 return True
             # Only a rejection of this story's own text is safe to retry with another story.
             if not error.reasons or not all(reason.startswith('invalid') for reason in error.reasons):
@@ -610,7 +640,7 @@ def main():
                         stream.write('ready=false\n')
                 print(error, flush=True)
                 return
-        upload_guard = recent_uploads >= CHANNEL_UPLOADS_PER_24H
+        upload_guard = upload_blocked(recent_uploads, extras_open(now))
         if upload_guard and (publish or mode == 'queue-check'):
             print(f'Waiting for the daily upload window ({recent_uploads} channel uploads)', flush=True)
         if mode == 'queue-check':
@@ -619,7 +649,7 @@ def main():
             due = not upload_guard and slot_open(used, today_count, now) and bool(plans)
             with Path(os.environ['GITHUB_OUTPUT']).open('a', encoding='utf-8') as stream:
                 stream.write(f"ready={'true' if due else 'false'}\n")
-                stream.write(f"low={'true' if len(plans) < DAILY_LIMIT else 'false'}\nstock={len(plans)}\n")
+                stream.write(f"low={'true' if len(plans) < BASE_UPLOADS_PER_24H else 'false'}\nstock={len(plans)}\n")
             if not upload_guard:
                 print('A story is due' if due else 'No story or publishing slot is due now', flush=True)
             return

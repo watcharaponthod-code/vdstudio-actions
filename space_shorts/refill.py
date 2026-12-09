@@ -34,7 +34,7 @@ AGENT = 'vdstudio-refill/1.0'
 # The vision model judges the same centre crop the viewer will see, so labels in the cut-off sides do not count.
 SHOWN = "crop='min(iw,ih*9/16)':ih,scale=360:-2"
 
-DAILY = render.DAILY_LIMIT
+DAILY = render.BASE_UPLOADS_PER_24H   # stock targets count in days of ten; the extra slots use any surplus
 LOW_STOCK = DAILY * 3      # the queue is healthy from three days
 FULL_STOCK = DAILY * 7     # spare stories made on good days keep the queue from running empty
 PER_RUN = 12
