@@ -672,7 +672,8 @@ def main():
         elif mode == 'queue-preview':
             queued = next_reviewed_story(topics, used, dt.date.max)
             if queued is None:
-                raise RuntimeError('No unpublished reviewed story is queued')
+                print('No unpublished reviewed story is queued; nothing to preview', flush=True)
+                return
             topic, plan = queued
         else:
             topic = next_topic(topics, used)

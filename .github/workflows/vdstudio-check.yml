@@ -55,9 +55,9 @@ jobs:
         run: |
           token=$(curl -fsS -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=vdstudio-writer" | jq -r .value)
           echo "::add-mask::$token"
-          status=$(curl -s -o /dev/null -w '%{http_code}' -X POST -H "Authorization: Bearer $token" \
+          status=$(curl -s -o writer.txt -w '%{http_code}' -X POST -H "Authorization: Bearer $token" \
             -d '{"messages":[{"role":"user","content":"Reply with OK"}]}' https://vdstudio-writer.budystory.workers.dev/ai)
-          echo "writer answered HTTP $status (200 = working, 429 = free allocation used up for today)"
+          echo "writer answered HTTP $status (200 = working, 429 = free allocation used up for today): $(head -c 300 writer.txt)"
           [ "$status" = 200 ] || [ "$status" = 429 ]
       - name: Render the next queued Short without publishing
         env:
@@ -68,6 +68,7 @@ jobs:
           CF_RUN_KEY: ${{ secrets.CF_RUN_KEY }}
         run: python3 -u space_shorts/render.py
       - uses: actions/upload-artifact@v4
+        if: hashFiles('space-shorts-output/final.mp4') != ''
         with:
           name: vdstudio-reviewed-preview
           path: space-shorts-output/final.mp4
