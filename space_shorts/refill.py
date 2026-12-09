@@ -134,11 +134,13 @@ def ask(content, step):
             text = answer['text']
             return json.loads(text[text.index('{'):text.rindex('}') + 1])
         except HTTPError as error:
+            detail = ' '.join(error.read(400).decode('utf-8', 'ignore').split())   # Cloudflare's own words, no secrets
             if error.code == 429:
-                raise WriterQuota('Workers AI free allocation used up for today') from None
+                raise WriterQuota(f'HTTP 429 from the writer: {detail}') from None
             if error.code in (401, 403, 404):
-                raise RuntimeError(f'Writer returned HTTP {error.code}') from None
-            last = f'HTTP {error.code}'
+                raise RuntimeError(f'Writer returned HTTP {error.code}: {detail}') from None
+            last = f'HTTP {error.code}: {detail}'
+            print(f'  writer error: {last[:300]}', flush=True)
         except (URLError, TimeoutError, ValueError, KeyError) as error:
             last = type(error).__name__
         time.sleep(5 * (attempt + 1))
