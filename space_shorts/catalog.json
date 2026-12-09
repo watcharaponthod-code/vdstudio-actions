@@ -1366,5 +1366,126 @@
         "source_label": "NASA VISUALIZATION"
       }
     ]
+  },
+  {
+    "id": "auto-the-faint-young-star-paradox-solar-storm-1210",
+    "category": "sun",
+    "question": "Could these eruptions create DNA?",
+    "hashtags": "#Shorts #Space #s #p",
+    "summary": "These powerful solar explosions may have provided the crucial energy needed to warm Earth, despite the sun's faintness.",
+    "tags": [
+      "solar storms",
+      "early earth",
+      "origin of life",
+      "space science"
+    ],
+    "facts": [
+      "Our sun's adolescence was stormy\u2014and new evidence shows that these tempests may have been just the key to seeding life as we know it. Some 4 billion years ago, the sun shone with only about three-quarters the brightness we see today, but its surface roiled with giant eruptions spewing enormous amounts of solar material and radiation out into space. These powerful solar explosions may have provided the crucial energy needed to warm Earth, despite the sun's faintness. The eruptions also may have furnished the energy needed to turn simple molecules into the complex molecules such as RNA and DNA that were necessary for life. Understanding what conditions were necessary for life on our planet helps us both trace the origins of life on Earth and guide the search for life on other planets. Until now, however, fully mapping Earth's evolution has been hindered by the simple fact that the young sun wasn't luminous enough to warm Earth. This newly discovered constant influx of solar particles to early Earth may have done more than just warm the atmosphere, it may also have provided the energy needed to make complex chemicals. In a planet scattered evenly with simple molecules, it takes a huge amount of incoming energy to create the complex molecules such as RNA and DNA that eventually seeded life. While enough energy appears to be hugely important for a growing planet, too much would also be an issue -- a constant chain of solar eruptions producing showers of particle radiation can be quite detrimental. Such an onslaught of magnetic clouds can rip off a planet's atmosphere if the magnetosphere is too weak. Understanding these kinds of balances help scientists determine what kinds of stars and what kinds of planets could be hospitable for life."
+    ],
+    "sources": [
+      "https://images.nasa.gov/details/GSFC_20160523_Paradox_m11853_Faint"
+    ],
+    "nasa_id": "GSFC_20160523_Paradox_m11853_Faint",
+    "assets": [
+      {
+        "id": "auto-the-faint-young-star-paradox-solar-storm-1210-v",
+        "source": "https://images.nasa.gov/details/GSFC_20160523_Paradox_m11853_Faint",
+        "download": "https://images-assets.nasa.gov/video/GSFC_20160523_Paradox_m11853_Faint/GSFC_20160523_Paradox_m11853_Faint~medium.mp4",
+        "credit": "NASA/GSFC",
+        "description": "The Faint Young Star Paradox: Solar Storms May Have Been Key to Life on Earth",
+        "source_label": "NASA"
+      }
+    ]
+  },
+  {
+    "id": "auto-tour-of-asteroid-bennu-1210",
+    "category": "solar-system",
+    "question": "Is this asteroid shaped by gravity?",
+    "hashtags": "#Shorts #Space #s #p",
+    "summary": "Bennu is made of loose material weakly clumped together by gravity, and shaped like a spinning top.",
+    "tags": [
+      "asteroid Bennu",
+      "OSIRIS-REx mission",
+      "space exploration",
+      "rocky terrain"
+    ],
+    "facts": [
+      "When NASA\u2019s OSIRIS-REx spacecraft arrived at asteroid Bennu in December 2018, its close-up images confirmed what mission planners had predicted nearly two decades before: Bennu is made of loose material weakly clumped together by gravity, and shaped like a spinning top. This major validation, however, was accompanied by a major surprise. Scientists had expected Bennu\u2019s surface to consist of fine-grained material like a sandy beach, but were instead greeted by a rugged world littered with boulders \u2013 the size of cars, the size of houses, the size of football fields. Now, thanks to laser altimetry data and high-resolution imagery from OSIRIS-REx, we can take a tour of Bennu\u2019s remarkable terrain. Full resolution video available at:"
+    ],
+    "sources": [
+      "https://images.nasa.gov/details/GSFC_20201008_M13729_BennuTour"
+    ],
+    "nasa_id": "GSFC_20201008_M13729_BennuTour",
+    "assets": [
+      {
+        "id": "auto-tour-of-asteroid-bennu-1210-v",
+        "source": "https://images.nasa.gov/details/GSFC_20201008_M13729_BennuTour",
+        "download": "https://images-assets.nasa.gov/video/GSFC_20201008_M13729_BennuTour/GSFC_20201008_M13729_BennuTour~mobile.mp4",
+        "credit": "NASA/GSFC",
+        "description": "Tour of Asteroid Bennu",
+        "source_label": "NASA"
+      }
+    ]
+  },
+  {
+    "id": "auto-an-x1-3-flare-from-active-region-13825-a-1210",
+    "category": "sun",
+    "question": "Did a solar filament just break?",
+    "hashtags": "#Shorts #Space #s #o",
+    "summary": "Active Region AR 13825 launches an X1.3 flare on the lower left limb on September 12, 2024.",
+    "tags": [
+      "solar flares",
+      "sun activity",
+      "space weather",
+      "ultraviolet"
+    ],
+    "facts": [
+      "Solar Dynamics Observatory (SDO) operates in a geosynchronous orbit around Earth to obtain a continuous view of the Sun. The particular instrument in this visualization records imagery in the ultraviolet portion of the spectrum at wavelengths normally absorbed by Earth's atmosphere - so we need to observe them from space.Active Region AR 13825 launches an X1.3 flare on the lower left limb on September 12, 2024. Later, an M6.8 (14:43 TAI) erupts on the right limb. For more details, see the Space Weather Database for X1.3 and M6.8. An additional small filament eruption occurs near the center of the disk about 17:24 TAI."
+    ],
+    "sources": [
+      "https://svs.gsfc.nasa.gov/5386/"
+    ],
+    "nasa_id": "svs:5386",
+    "assets": [
+      {
+        "id": "auto-an-x1-3-flare-from-active-region-13825-a-1210-v",
+        "source": "https://svs.gsfc.nasa.gov/5386/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a000000/a005300/a005386/20240912_AR13825X13_AIA.0171A_PSF_stamped_1024p30.mp4",
+        "credit": "NASA's Scientific Visualization Studio",
+        "description": "An X1.3 flare from Active Region 13825 - and later an M6.8 - September 12, 2024",
+        "source_label": "NASA VISUALIZATION"
+      }
+    ],
+    "follow_up_of": "Where the Sun Never Rises on the Moon"
+  },
+  {
+    "id": "auto-why-bennu-1210",
+    "category": "solar-system",
+    "question": "Could this asteroid hit Earth?",
+    "hashtags": "#Shorts #Space #s #p",
+    "summary": "This animated feature takes a fun look at how asteroid Bennu was chosen as the target for the OSIRIS-REx mission.",
+    "tags": [
+      "asteroid Bennu",
+      "space mission",
+      "near-Earth object",
+      "OSIRIS-REx"
+    ],
+    "facts": [
+      "This animated feature takes a fun look at how asteroid Bennu was chosen as the target for the OSIRIS-REx mission. Starting in 2008, from a field of over 500,000 known asteroids, scientists went through a process to narrow the choices down to 5 final candidates. The selection criteria was based on an asteroid\u2019s proximity to Earth, its orbit and size, and its chemical composition. Bennu is a B-type asteroid with an approximately 500-meter diameter. It completes an orbit around the Sun every 436.604 days (1.2 years) and every 6 years it comes very close to Earth, within 0.002 AU. Bennu\u2019s size, primitive composition, and potentially hazardous orbit make it one of the most fascinating and accessible near-Earth objects, and the ideal target for the OSIRIS-REx mission."
+    ],
+    "sources": [
+      "https://images.nasa.gov/details/GSFC_20181203_WhyBennu_m13112_OSIRIS-REx"
+    ],
+    "nasa_id": "GSFC_20181203_WhyBennu_m13112_OSIRIS-REx",
+    "assets": [
+      {
+        "id": "auto-why-bennu-1210-v",
+        "source": "https://images.nasa.gov/details/GSFC_20181203_WhyBennu_m13112_OSIRIS-REx",
+        "download": "https://images-assets.nasa.gov/video/GSFC_20181203_WhyBennu_m13112_OSIRIS-REx/GSFC_20181203_WhyBennu_m13112_OSIRIS-REx~mobile.mp4",
+        "credit": "NASA/GSFC",
+        "description": "Why Bennu?",
+        "source_label": "NASA VISUALIZATION"
+      }
+    ]
   }
 ]

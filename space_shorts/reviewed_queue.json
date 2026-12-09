@@ -1592,5 +1592,201 @@
         "voice": "Safe areas are fewer and smaller than anticipated. The spacecraft must navigate with unprecedented accuracy to reach this spinning top of rock."
       }
     ]
+  },
+  {
+    "topic_id": "auto-the-faint-young-star-paradox-solar-storm-1210",
+    "available_from": "2026-12-10",
+    "title": "Could these eruptions create DNA?",
+    "scenes": [
+      {
+        "asset_id": "auto-the-faint-young-star-paradox-solar-storm-1210-v",
+        "in_point": 34.0,
+        "focus_x": 0.5,
+        "caption": "A STORMY YOUNG SUN",
+        "voice": "Solar particles forged complex molecules. The sun's adolescence was stormy and its surface roiled with tempests."
+      },
+      {
+        "asset_id": "auto-the-faint-young-star-paradox-solar-storm-1210-v",
+        "in_point": 14.0,
+        "focus_x": 0.5,
+        "caption": "A FAINT BRIGHTNESS",
+        "voice": "Four billion years ago, the sun shone with only about three-quarters the brightness we see today. These powerful solar explosions may have warmed Earth."
+      },
+      {
+        "asset_id": "auto-the-faint-young-star-paradox-solar-storm-1210-v",
+        "in_point": 40.6,
+        "focus_x": 0.5,
+        "caption": "ENERGY FOR CHEMISTRY",
+        "voice": "This animation shows a swirling energy cloud. These eruptions may have furnished the energy needed to turn simple molecules into complex molecules like RNA."
+      },
+      {
+        "asset_id": "auto-the-faint-young-star-paradox-solar-storm-1210-v",
+        "in_point": 20.7,
+        "focus_x": 0.5,
+        "caption": "BUILDING COMPLEX DNA",
+        "voice": "It takes a huge amount of incoming energy to create complex molecules such as DNA. This energy may have eventually seeded life on Earth."
+      },
+      {
+        "asset_id": "auto-the-faint-young-star-paradox-solar-storm-1210-v",
+        "in_point": 53.9,
+        "focus_x": 0.5,
+        "caption": "A DANGEROUS ONSLAUGHT",
+        "voice": "A constant chain of solar eruptions can be quite detrimental. Such an onslaught of magnetic clouds can rip off a planet's atmosphere if weak."
+      },
+      {
+        "asset_id": "auto-the-faint-young-star-paradox-solar-storm-1210-v",
+        "in_point": 27.3,
+        "focus_x": 0.5,
+        "caption": "SEARCHING FOR LIFE",
+        "voice": "Understanding these balances helps determine which stars and planets could be hospitable for life. It all began when giant eruptions spew solar material."
+      }
+    ]
+  },
+  {
+    "topic_id": "auto-tour-of-asteroid-bennu-1210",
+    "available_from": "2026-12-10",
+    "title": "Is this asteroid shaped by gravity?",
+    "scenes": [
+      {
+        "asset_id": "auto-tour-of-asteroid-bennu-1210-v",
+        "in_point": 95.7,
+        "focus_x": 0.5,
+        "caption": "A RUGGED WORLD",
+        "voice": "Gravity clumps this material together. This asteroid is shaped like a spinning top and is made of loose material clumped by gravity."
+      },
+      {
+        "asset_id": "auto-tour-of-asteroid-bennu-1210-v",
+        "in_point": 133.9,
+        "focus_x": 0.5,
+        "caption": "A MAJOR SURPRISE",
+        "voice": "Mission planners predicted this nearly two decades before the spacecraft arrived in December 2018. However, the surface provided a major surprise for the mission."
+      },
+      {
+        "asset_id": "auto-tour-of-asteroid-bennu-1210-v",
+        "in_point": 159.3,
+        "focus_x": 0.5,
+        "caption": "NOT A SANDY BEACH",
+        "voice": "Scientists expected fine-grained material like a sandy beach. Instead, they were greeted by a landscape littered with boulders of many different sizes."
+      },
+      {
+        "asset_id": "auto-tour-of-asteroid-bennu-1210-v",
+        "in_point": 172.0,
+        "focus_x": 0.5,
+        "caption": "MASSIVE BOULDERS",
+        "voice": "Some of these rocks are the size of cars. Other boulders are the size of houses or even the size of football fields."
+      },
+      {
+        "asset_id": "auto-tour-of-asteroid-bennu-1210-v",
+        "in_point": 216.4,
+        "focus_x": 0.5,
+        "caption": "REMARKABLE TERRAIN",
+        "voice": "This animation shows remarkable terrain. We can take a tour of this place using laser altimetry data and high-resolution imagery from the spacecraft."
+      },
+      {
+        "asset_id": "auto-tour-of-asteroid-bennu-1210-v",
+        "in_point": 146.6,
+        "focus_x": 0.5,
+        "caption": "LOOSE MATERIAL",
+        "voice": "The close-up images confirmed that the surface is a rugged world. This world is made of loose material weakly clumped together by gravity."
+      }
+    ]
+  },
+  {
+    "topic_id": "auto-an-x1-3-flare-from-active-region-13825-a-1210",
+    "available_from": "2026-12-10",
+    "title": "Did a solar filament just break?",
+    "scenes": [
+      {
+        "asset_id": "auto-an-x1-3-flare-from-active-region-13825-a-1210-v",
+        "in_point": 1.2,
+        "focus_x": 0.5,
+        "caption": "SOLAR FLARE ERUPTION",
+        "voice": "A filament erupts near center. Active Region 13825 launched an X1.3 flare on September 12, 2024, from the Sun."
+      },
+      {
+        "asset_id": "auto-an-x1-3-flare-from-active-region-13825-a-1210-v",
+        "in_point": 8.0,
+        "focus_x": 0.5,
+        "caption": "ULTRAVIOLET LIGHT VIEW",
+        "voice": "This visualization records imagery in the ultraviolet portion of the spectrum. These wavelengths are normally absorbed by the atmosphere of the Earth."
+      },
+      {
+        "asset_id": "auto-an-x1-3-flare-from-active-region-13825-a-1210-v",
+        "in_point": 14.8,
+        "focus_x": 0.5,
+        "caption": "OBSERVING FROM SPACE",
+        "voice": "We need to observe them from space. The Solar Dynamics Observatory operates in a geosynchronous orbit around Earth for a continuous view."
+      },
+      {
+        "asset_id": "auto-an-x1-3-flare-from-active-region-13825-a-1210-v",
+        "in_point": 21.6,
+        "focus_x": 0.5,
+        "caption": "ANOTHER FLARE APPEARS",
+        "voice": "Later, an M6.8 erupted on the right limb. This event occurred at 14:43 TAI on September 12, 2024, during this solar activity."
+      },
+      {
+        "asset_id": "auto-an-x1-3-flare-from-active-region-13825-a-1210-v",
+        "in_point": 28.4,
+        "focus_x": 0.5,
+        "caption": "FILAMENT ERUPTION",
+        "voice": "An additional small filament eruption occurs near the center of the disk. This happened about 17:24 TAI in this animation of the Sun."
+      },
+      {
+        "asset_id": "auto-an-x1-3-flare-from-active-region-13825-a-1210-v",
+        "in_point": 35.2,
+        "focus_x": 0.5,
+        "caption": "CONTINUOUS SOLAR VIEW",
+        "voice": "The observatory provides a continuous view. Watch as a massive flare erupts on the lower left limb of the bright, active Sun."
+      }
+    ]
+  },
+  {
+    "topic_id": "auto-why-bennu-1210",
+    "available_from": "2026-12-10",
+    "title": "Could this asteroid hit Earth?",
+    "scenes": [
+      {
+        "asset_id": "auto-why-bennu-1210-v",
+        "in_point": 47.3,
+        "focus_x": 0.5,
+        "caption": "A BLUE CELESTIAL BODY",
+        "voice": "A hazardous orbit brings Bennu closer. This animation shows how one asteroid was chosen from over five hundred thousand asteroids."
+      },
+      {
+        "asset_id": "auto-why-bennu-1210-v",
+        "in_point": 9.7,
+        "focus_x": 0.5,
+        "caption": "NARROWING THE CHOICES",
+        "voice": "Starting in 2008, scientists went through a process to narrow the choices down to five final candidates based on proximity to Earth and orbit."
+      },
+      {
+        "asset_id": "auto-why-bennu-1210-v",
+        "in_point": 54.1,
+        "focus_x": 0.5,
+        "caption": "CHEMICAL COMPOSITION",
+        "voice": "Selection criteria also included size and chemical composition. Bennu is a B-type asteroid with an approximately five hundred meter diameter for the mission."
+      },
+      {
+        "asset_id": "auto-why-bennu-1210-v",
+        "in_point": 112.2,
+        "focus_x": 0.5,
+        "caption": "ORBITING THE SUN",
+        "voice": "It completes an orbit around the Sun every four hundred thirty-six point six zero four days. This makes it a fascinating near-Earth object."
+      },
+      {
+        "asset_id": "auto-why-bennu-1210-v",
+        "in_point": 105.4,
+        "focus_x": 0.5,
+        "caption": "CLOSE TO EARTH",
+        "voice": "Every six years it comes very close to Earth, within zero point zero zero two AU. Its potentially hazardous orbit makes it ideal."
+      },
+      {
+        "asset_id": "auto-why-bennu-1210-v",
+        "in_point": 132.7,
+        "focus_x": 0.5,
+        "caption": "THE IDEAL TARGET",
+        "voice": "Bennu is the ideal target for the OSIRIS-REx mission. This is why a large blue celestial body is visible against a dark background."
+      }
+    ]
   }
 ]
