@@ -1788,5 +1788,54 @@
         "voice": "Bennu is the ideal target for the OSIRIS-REx mission. This is why a large blue celestial body is visible against a dark background."
       }
     ]
+  },
+  {
+    "topic_id": "auto-psr-j1023-a-transformer-pulsar-animation-1210",
+    "available_from": "2026-12-10",
+    "title": "Has this pulsar changed its behavior?",
+    "scenes": [
+      {
+        "asset_id": "auto-psr-j1023-a-transformer-pulsar-animation-1210-v",
+        "in_point": 20.9,
+        "focus_x": 0.5,
+        "caption": "A STAR IS BEING DESTROYED",
+        "voice": "The radio beacon suddenly vanished. The system contains a rapidly spinning neutron star and a star containing about one-fifth the mass of the sun."
+      },
+      {
+        "asset_id": "auto-psr-j1023-a-transformer-pulsar-animation-1210-v",
+        "in_point": 0.4,
+        "focus_x": 0.5,
+        "caption": "A RAPIDLY SPINNING NEUTRON STAR",
+        "voice": "The stars complete an orbit in only 4.8 hours, which places them so close together that a high-energy wind is evaporating its companion."
+      },
+      {
+        "asset_id": "auto-psr-j1023-a-transformer-pulsar-animation-1210-v",
+        "in_point": 48.2,
+        "focus_x": 0.5,
+        "caption": "A DRAMATIC CHANGE IN BEHAVIOR",
+        "voice": "In June 2013, the pulsar underwent a dramatic change in behavior. Its radio beacon vanished while the system brightened significantly in gamma rays."
+      },
+      {
+        "asset_id": "auto-psr-j1023-a-transformer-pulsar-animation-1210-v",
+        "in_point": 34.6,
+        "focus_x": 0.5,
+        "caption": "A UNIQUE COSMIC LABORATORY",
+        "voice": "What's happening are the last sputtering throes of the pulsar spin-up process, where a flow of matter from the companion has increased rotation."
+      },
+      {
+        "asset_id": "auto-psr-j1023-a-transformer-pulsar-animation-1210-v",
+        "in_point": 41.4,
+        "focus_x": 0.5,
+        "caption": "THE SPIN UP PROCESS",
+        "voice": "J1023 now spins at about 35,000 rpm, but the gas stream from the companion is no longer continuous. This is a unique laboratory."
+      },
+      {
+        "asset_id": "auto-psr-j1023-a-transformer-pulsar-animation-1210-v",
+        "in_point": 7.2,
+        "focus_x": 0.5,
+        "caption": "A DISCONTINUOUS GAS STREAM",
+        "voice": "Researchers regard the system as a unique laboratory for understanding how millisecond pulsars form and for studying details of how accretion takes place."
+      }
+    ]
   }
 ]

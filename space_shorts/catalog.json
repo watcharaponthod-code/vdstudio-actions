@@ -1487,5 +1487,35 @@
         "source_label": "NASA VISUALIZATION"
       }
     ]
+  },
+  {
+    "id": "auto-psr-j1023-a-transformer-pulsar-animation-1210",
+    "category": "deep-universe",
+    "question": "Has this pulsar changed its behavior?",
+    "hashtags": "#Shorts #Space #s #p",
+    "summary": "Pulsar J1023 is a member of an exceptional binary system containing a rapidly spinning neutron star.",
+    "tags": [
+      "pulsar",
+      "neutron star",
+      "binary system",
+      "space"
+    ],
+    "facts": [
+      "Pulsar J1023 is a member of an exceptional binary system containing a rapidly spinning neutron star. In June 2013, the pulsar underwent a dramatic change in behavior never before observed. Its radio beacon vanished, while at the same time the system brightened significantly in gamma rays, the highest-energy form of light.The stellar system, known as AY Sextantis and located about 4,400 light-years away in the constellation Sextans, pairs a 1.7-millisecond pulsar named PSR J1023+0038 \u2014 J1023 for short \u2014 with a star containing about one-fifth the mass of the sun. The stars complete an orbit in only 4.8 hours, which places them so close together that a high-energy \"wind\" of charged particles from the pulsar is gradually evaporating its companion. What's happening, astronomers say, are the last sputtering throes of the pulsar spin-up process, where a flow of matter from the companion has, over millions of years, dramatically increased the pulsar's rotation. J1023 now spins at about 35,000 rpm, but the gas stream from the companion is no longer continuous. Researchers regard the system as a unique laboratory for understanding how millisecond pulsars form and for studying details of how accretion takes place on neutron stars. ||"
+    ],
+    "sources": [
+      "https://svs.gsfc.nasa.gov/11567/"
+    ],
+    "nasa_id": "svs:11567",
+    "assets": [
+      {
+        "id": "auto-psr-j1023-a-transformer-pulsar-animation-1210-v",
+        "source": "https://svs.gsfc.nasa.gov/11567/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a010000/a011500/a011567/11567_Transformer_Pulsar_Shot_1_MPEG4_1920x1080_29.97.mp4",
+        "credit": "NASA's Scientific Visualization Studio",
+        "description": "PSR J1023, A 'Transformer' Pulsar\u2014Animations",
+        "source_label": "NASA VISUALIZATION"
+      }
+    ]
   }
 ]
