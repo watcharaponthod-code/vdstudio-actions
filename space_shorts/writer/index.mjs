@@ -53,7 +53,9 @@ export default {
       return Response.json({ text, usage: result.usage });
     } catch (error) {
       const message = String(error);
-      if (/4006|neurons|daily free allocation|quota/i.test(message)) {
+      // Only Cloudflare's own daily-allocation error (code 4006) is a quota; anything else, such as a
+      // retired model (5028), must not look like one.
+      if (/4006|daily free allocation/i.test(message)) {
         return new Response('Workers AI free allocation used up: ' + message.slice(0, 200), { status: 429 });
       }
       return new Response('Workers AI request failed: ' + message.slice(0, 200), { status: 502 });
