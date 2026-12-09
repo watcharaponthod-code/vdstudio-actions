@@ -1200,5 +1200,299 @@
         "voice": "Intense flares can disturb the atmosphere where GPS and communications signals travel. This happens during a powerful burst of radiation."
       }
     ]
+  },
+  {
+    "topic_id": "auto-sdo-year-4-1209",
+    "available_from": "2026-12-09",
+    "title": "Is a prominence eruption leaping from the sun?",
+    "scenes": [
+      {
+        "asset_id": "auto-sdo-year-4-1209-v",
+        "in_point": 71.7,
+        "focus_x": 0.5,
+        "caption": "SOLAR MATERIAL LEAPS OFF",
+        "voice": "Massive solar material leaps away. This animation shows prominence eruptions where material bursts away from the surface of our closest star."
+      },
+      {
+        "asset_id": "auto-sdo-year-4-1209-v",
+        "in_point": 62.1,
+        "focus_x": 0.5,
+        "caption": "CORONAL LOOPS DANCE",
+        "voice": "Coronal loops are streams of solar material traveling up and down looping magnetic field lines. This graceful dance occurs through the sun's atmosphere, the corona."
+      },
+      {
+        "asset_id": "auto-sdo-year-4-1209-v",
+        "in_point": 105.1,
+        "focus_x": 0.5,
+        "caption": "GIANT EXPLOSIONS OF LIGHT",
+        "voice": "Solar flares are giant explosions of light and x-rays. These specific structures are highlighted by capturing images of the sun in ten different wavelengths."
+      },
+      {
+        "asset_id": "auto-sdo-year-4-1209-v",
+        "in_point": 114.7,
+        "focus_x": 0.5,
+        "caption": "A COMPLEX SUNSPOT GROUP",
+        "voice": "A magnetically strong and complex sunspot group appeared in mid-January 2014. It was one of the largest sunspot groups seen in nine years."
+      },
+      {
+        "asset_id": "auto-sdo-year-4-1209-v",
+        "in_point": 124.3,
+        "focus_x": 0.5,
+        "caption": "DISRUPTING SPACE TECHNOLOGY",
+        "voice": "Flares and coronal mass ejections can sometimes disrupt technology in space. Scientists study these images to understand the complex electromagnetic system causing movement."
+      },
+      {
+        "asset_id": "auto-sdo-year-4-1209-v",
+        "in_point": 33.4,
+        "focus_x": 0.5,
+        "caption": "THE SUN IS ALWAYS CHANGING",
+        "voice": "Studying our star helps us learn about other stars in the galaxy. The sun is always changing and massive solar explosions are erupting."
+      }
+    ]
+  },
+  {
+    "topic_id": "auto-the-best-observed-x-class-flare-1209",
+    "available_from": "2026-12-09",
+    "title": "Does this flare trigger blackouts?",
+    "scenes": [
+      {
+        "asset_id": "auto-the-best-observed-x-class-flare-1209-v",
+        "in_point": 81.2,
+        "focus_x": 0.5,
+        "caption": "A MASSIVE SOLAR FLARE ERUPTS",
+        "voice": "A solar storm erupts suddenly. This intense X-class flare was released by the sun on March 29, 2014."
+      },
+      {
+        "asset_id": "auto-the-best-observed-x-class-flare-1209-v",
+        "in_point": 29.9,
+        "focus_x": 0.5,
+        "caption": "UNPRECEDENTED OBSERVATIONS",
+        "voice": "Having a record of such an intense flare from so many observatories is unprecedented. This animation shows bright, abstract solar activity."
+      },
+      {
+        "asset_id": "auto-the-best-observed-x-class-flare-1209-v",
+        "in_point": 47.0,
+        "focus_x": 0.5,
+        "caption": "MANY TELESCOPES WATCHING",
+        "voice": "The sun was observed by IRIS, SDO, RHESSI, Hinode, and the Dunn Solar Telescope. These tools help research the catalyst for large explosions."
+      },
+      {
+        "asset_id": "auto-the-best-observed-x-class-flare-1209-v",
+        "in_point": 53.8,
+        "focus_x": 0.5,
+        "caption": "SATELLITES IN THE VOID",
+        "voice": "Research can help scientists better understand what sets off these explosions. This might allow us to predict their onset and forewarn of blackouts."
+      },
+      {
+        "asset_id": "auto-the-best-observed-x-class-flare-1209-v",
+        "in_point": 60.6,
+        "focus_x": 0.5,
+        "caption": "COMMUNICATIONS UNDER THREAT",
+        "voice": "Solar flares can cause radio blackouts near Earth. These blackouts can interfere with airplane, ship, and military communications."
+      },
+      {
+        "asset_id": "auto-the-best-observed-x-class-flare-1209-v",
+        "in_point": 9.4,
+        "focus_x": 0.5,
+        "caption": "THE SUN'S SURFACE",
+        "voice": "We watch the sun's surface for these events. It is incredible when a massive solar flare brightens significantly against the sun's surface."
+      }
+    ]
+  },
+  {
+    "topic_id": "auto-mars-sample-return-bringing-mars-rock-sa-1209",
+    "available_from": "2026-12-09",
+    "title": "Are Mars samples coming home?",
+    "scenes": [
+      {
+        "asset_id": "auto-mars-sample-return-bringing-mars-rock-sa-1209-v",
+        "in_point": 4.6,
+        "focus_x": 0.5,
+        "caption": "THE RED PLANET AWAITS",
+        "voice": "Mars rocks launch from surface. This campaign aims to bring the first samples of Mars material safely back to Earth."
+      },
+      {
+        "asset_id": "auto-mars-sample-return-bringing-mars-rock-sa-1209-v",
+        "in_point": 11.4,
+        "focus_x": 0.5,
+        "caption": "COLLECTING THE SAMPLES",
+        "voice": "A rover sits on a rocky surface. It is collecting a diverse set of scientifically curated samples for detailed study."
+      },
+      {
+        "asset_id": "auto-mars-sample-return-bringing-mars-rock-sa-1209-v",
+        "in_point": 45.4,
+        "focus_x": 0.5,
+        "caption": "SEARCHING FOR ANCIENT LIFE",
+        "voice": "A lander sits on a dusty surface. These samples could help answer if ancient life ever arose on the Red Planet."
+      },
+      {
+        "asset_id": "auto-mars-sample-return-bringing-mars-rock-sa-1209-v",
+        "in_point": 38.6,
+        "focus_x": 0.5,
+        "caption": "A COMPLEX MISSION PLAN",
+        "voice": "A mechanical structure is shown. This process would happen in several steps with multiple spacecraft in a synchronized manner."
+      },
+      {
+        "asset_id": "auto-mars-sample-return-bringing-mars-rock-sa-1209-v",
+        "in_point": 25.0,
+        "focus_x": 0.5,
+        "caption": "A SPACE ANIMATION",
+        "voice": "This animation shows key moments. It features landing on Mars, securing sample tubes, and launching them off the surface."
+      },
+      {
+        "asset_id": "auto-mars-sample-return-bringing-mars-rock-sa-1209-v",
+        "in_point": 18.2,
+        "focus_x": 0.5,
+        "caption": "THE JOURNEY HOME",
+        "voice": "A bright light shines as the mission ferries samples back to Earth. This brings the large reddish brown planet closer."
+      }
+    ]
+  },
+  {
+    "topic_id": "auto-how-perseverance-drives-on-mars-1209",
+    "available_from": "2026-12-09",
+    "title": "Is this rover crossing complex terrain?",
+    "scenes": [
+      {
+        "asset_id": "auto-how-perseverance-drives-on-mars-1209-v",
+        "in_point": 23.1,
+        "focus_x": 0.5,
+        "caption": "TREKKING JEZERO CRATER",
+        "voice": "The machine moves through jagged rocks. It is seeking signs of ancient life and gathering rock and soil samples for a planned return to Earth."
+      },
+      {
+        "asset_id": "auto-how-perseverance-drives-on-mars-1209-v",
+        "in_point": 29.9,
+        "focus_x": 0.5,
+        "caption": "PLANNING THE ROUTE",
+        "voice": "Drivers on Earth use special three dimensional glasses to plan routes with specific stops. They increasingly allow the rover to take the wheel instead."
+      },
+      {
+        "asset_id": "auto-how-perseverance-drives-on-mars-1209-v",
+        "in_point": 80.6,
+        "focus_x": 0.5,
+        "caption": "AUTONAV SYSTEM MAPS",
+        "voice": "This animation shows the auto navigation system known as AutoNav. It makes three dimensional maps of the terrain ahead to identify various hazards."
+      },
+      {
+        "asset_id": "auto-how-perseverance-drives-on-mars-1209-v",
+        "in_point": 43.4,
+        "focus_x": 0.5,
+        "caption": "AVOIDING OBSTACLES",
+        "voice": "The system plans a route around any obstacles without additional direction from controllers back on Earth. This helps the rover achieve its science goals."
+      },
+      {
+        "asset_id": "auto-how-perseverance-drives-on-mars-1209-v",
+        "in_point": 36.7,
+        "focus_x": 0.5,
+        "caption": "BREAKING DRIVING RECORDS",
+        "voice": "The rover can drive through more complex terrains. This capability helps the rover break driving records while it moves across the rocky landscape."
+      },
+      {
+        "asset_id": "auto-how-perseverance-drives-on-mars-1209-v",
+        "in_point": 67.1,
+        "focus_x": 0.5,
+        "caption": "AN ANCIENT RIVER DELTA",
+        "voice": "It moves toward an area where an ancient river flowed into a body of water and deposited sediments. A rover treks across Jezero Crater."
+      }
+    ]
+  },
+  {
+    "topic_id": "auto-how-sunlight-pushes-asteroids-1209",
+    "available_from": "2026-12-09",
+    "title": "Does sunlight push this asteroid?",
+    "scenes": [
+      {
+        "asset_id": "auto-how-sunlight-pushes-asteroids-1209-v",
+        "in_point": 46.3,
+        "focus_x": 0.5,
+        "caption": "A DARK ASTEROID FLOATS",
+        "voice": "How Sunlight Pushes Asteroids. Near-Earth asteroids like Bennu pose a potential danger to our planet, so it's important to predict their orbits with accuracy."
+      },
+      {
+        "asset_id": "auto-how-sunlight-pushes-asteroids-1209-v",
+        "in_point": 53.2,
+        "focus_x": 0.5,
+        "caption": "PREDICTING THE ORBIT",
+        "voice": "Unfortunately, a phenomenon called the Yarkovsky effect can make these predictions difficult over long time periods. How does this specific effect work?"
+      },
+      {
+        "asset_id": "auto-how-sunlight-pushes-asteroids-1209-v",
+        "in_point": 66.9,
+        "focus_x": 0.5,
+        "caption": "HEAT RELEASES A THRUST",
+        "voice": "When sunlight strikes a rotating asteroid, the dayside heats up; as the asteroid turns, the night side cools and releases the heat."
+      },
+      {
+        "asset_id": "auto-how-sunlight-pushes-asteroids-1209-v",
+        "in_point": 73.7,
+        "focus_x": 0.5,
+        "caption": "A SMALL DIRECTIONAL PUSH",
+        "voice": "This releases a small thrust that can change the asteroid's direction over time. NASA is sending a spacecraft called OSIRIS-REx to Bennu."
+      },
+      {
+        "asset_id": "auto-how-sunlight-pushes-asteroids-1209-v",
+        "in_point": 60.0,
+        "focus_x": 0.5,
+        "caption": "OBSERVING SURFACE FEATURES",
+        "voice": "The spacecraft will make detailed observations of Bennu's shape, brightness, and surface features. These factors are thought to influence the Yarkovsky effect."
+      },
+      {
+        "asset_id": "auto-how-sunlight-pushes-asteroids-1209-v",
+        "in_point": 25.7,
+        "focus_x": 0.5,
+        "caption": "TRACKING THE PATH",
+        "voice": "Understanding how will enable scientists to better predict the orbit of Bennu and other near-Earth asteroids. This process is very important."
+      }
+    ]
+  },
+  {
+    "topic_id": "auto-the-birth-of-a-new-island-press-material-1209",
+    "available_from": "2026-12-09",
+    "title": "Could this island exist on Mars?",
+    "scenes": [
+      {
+        "asset_id": "auto-the-birth-of-a-new-island-press-material-1209-v",
+        "in_point": 78.9,
+        "focus_x": 0.5,
+        "caption": "VIOLENT ERUPTION",
+        "voice": "Volcanic eruptions shape new worlds. In late December 2014, a submarine volcano in the South Pacific Kingdom of Tonga erupted, sending steam and ash."
+      },
+      {
+        "asset_id": "auto-the-birth-of-a-new-island-press-material-1209-v",
+        "in_point": 157.1,
+        "focus_x": 0.5,
+        "caption": "ASH CLOUDS RISE",
+        "voice": "The ash plumes rose as high as 30,000 feet into the sky, diverting flights. The ash finally settled in January 2015, forming an island."
+      },
+      {
+        "asset_id": "auto-the-birth-of-a-new-island-press-material-1209-v",
+        "in_point": 199.7,
+        "focus_x": 0.5,
+        "caption": "A NEW LANDFORM",
+        "voice": "A newborn island with a 400-foot summit nestled between two older islands. This newly formed Tongan island was visible to satellites in space."
+      },
+      {
+        "asset_id": "auto-the-birth-of-a-new-island-press-material-1209-v",
+        "in_point": 149.9,
+        "focus_x": 0.5,
+        "caption": "SATELLITE VIEW",
+        "voice": "The Tongan island is the third surtseyan volcanic island in the last 150 years to emerge and persist for more than a few months."
+      },
+      {
+        "asset_id": "auto-the-birth-of-a-new-island-press-material-1209-v",
+        "in_point": 164.2,
+        "focus_x": 0.5,
+        "caption": "LONG LIFE EXPECTED",
+        "voice": "The island was initially projected to last a few months. Now it has a 6- to 30-year lease on life, according to a NASA study."
+      },
+      {
+        "asset_id": "auto-the-birth-of-a-new-island-press-material-1209-v",
+        "in_point": 235.2,
+        "focus_x": 0.5,
+        "caption": "SOLAR SYSTEM CLUES",
+        "voice": "Understanding these processes could also provide insights into similar features in other parts of the solar system, including Mars, according to the new study."
+      }
+    ]
   }
 ]

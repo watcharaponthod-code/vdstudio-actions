@@ -1124,5 +1124,187 @@
         "source_label": "NASA"
       }
     ]
+  },
+  {
+    "id": "auto-sdo-year-4-1209",
+    "category": "sun",
+    "question": "Is a prominence eruption leaping from the sun?",
+    "hashtags": "#Shorts #Space #s #o",
+    "summary": "The Solar Dynamics Observatory captures images of the sun in ten different wavelengths to highlight various structures like solar flares and coronal loops.",
+    "tags": [
+      "solar flares",
+      "sunspots",
+      "space science",
+      "solar dynamics"
+    ],
+    "facts": [
+      "The sun is always changing and NASA's Solar Dynamics Observatory is always watching. Launched on Feb. 11, 2010, SDO keeps a 24-hour eye on the entire disk of the sun, with a prime view of the graceful dance of solar material coursing through the sun's atmosphere, the corona. SDO's fourth year in orbit was no exception: NASA is releasing a movie of some of SDO's best sightings of the year, including massive solar explosions and giant sunspot shows. SDO captures images of the sun in 10 different wavelengths, each of which helps highlight a different temperature of solar material. Different temperatures can, in turn, show specific structures on the sun such as solar flares, which are giant explosions of light and x-rays, or coronal loops, which are streams of solar material traveling up and down looping magnetic field lines. The movie shows examples of both, as well as what's called prominence eruptions, when masses of solar material leap off the sun. The movie also shows a sunspot group on the solar surface. This sunspot, a magnetically strong and complex region appearing in mid-January 2014, was one of the largest in nine years. Scientists study these images to better understand the complex electromagnetic system causing the constant movement on the sun, which can ultimately have an effect closer to Earth, too: Flares and another type of solar explosion called coronal mass ejections can sometimes disrupt technology in space. Moreover, studying our closest star is one way of learning about other stars in the galaxy. NASA's Goddard Space Flight Center in Greenbelt, Md. built, operates, and manages the SDO spacecraft for NASA's Science Mission Directorate in Washington, D.C."
+    ],
+    "sources": [
+      "https://images.nasa.gov/details/GSFC_20140211_SDO_m11460_Year4"
+    ],
+    "nasa_id": "GSFC_20140211_SDO_m11460_Year4",
+    "assets": [
+      {
+        "id": "auto-sdo-year-4-1209-v",
+        "source": "https://images.nasa.gov/details/GSFC_20140211_SDO_m11460_Year4",
+        "download": "https://images-assets.nasa.gov/video/GSFC_20140211_SDO_m11460_Year4/GSFC_20140211_SDO_m11460_Year4~mobile.mp4",
+        "credit": "NASA/GSFC",
+        "description": "SDO: Year 4",
+        "source_label": "NASA"
+      }
+    ],
+    "follow_up_of": "Where the Sun Never Rises on the Moon"
+  },
+  {
+    "id": "auto-the-best-observed-x-class-flare-1209",
+    "category": "sun",
+    "question": "Does this flare trigger blackouts?",
+    "hashtags": "#Shorts #Space #s #o",
+    "summary": "On March 29, 2014 the sun released an X-class flare.",
+    "tags": [
+      "solar flare",
+      "sun activity",
+      "space science",
+      "radio blackout"
+    ],
+    "facts": [
+      "On March 29, 2014 the sun released an X-class flare. It was observed by NASA's Interface Region Imaging Spectrograph, or IRIS; NASA's Solar Dynamics Observatory, or SDO; NASA's Reuven Ramaty High Energy Solar Spectroscopic Imager, or RHESSI; the Japanese Aerospace Exploration Agency's Hinode; and the National Solar Observatory's Dunn Solar Telescope located at Sacramento Peak in New Mexico. To have a record of such an intense flare from so many observatories is unprecedented. Such research can help scientists better understand what catalyst sets off these large explosions on the sun. Perhaps we may even some day be able to predict their onset and forewarn of the radio blackouts solar flares can cause near Earth \u2013 blackouts that can interfere with airplane, ship and military communications."
+    ],
+    "sources": [
+      "https://images.nasa.gov/details/GSFC_20140507_XClass_m11522_Flare"
+    ],
+    "nasa_id": "GSFC_20140507_XClass_m11522_Flare",
+    "assets": [
+      {
+        "id": "auto-the-best-observed-x-class-flare-1209-v",
+        "source": "https://images.nasa.gov/details/GSFC_20140507_XClass_m11522_Flare",
+        "download": "https://images-assets.nasa.gov/video/GSFC_20140507_XClass_m11522_Flare/GSFC_20140507_XClass_m11522_Flare~mobile.mp4",
+        "credit": "NASA/GSFC",
+        "description": "The Best Observed X-class Flare",
+        "source_label": "NASA"
+      }
+    ]
+  },
+  {
+    "id": "auto-mars-sample-return-bringing-mars-rock-sa-1209",
+    "category": "missions-and-instruments",
+    "question": "Are Mars samples coming home?",
+    "hashtags": "#Shorts #Space #m #a",
+    "summary": "NASA and the European Space Agency are developing plans for one of the most ambitious campaigns ever attempted in space: bringing the first samples of Mars material safely back to Earth for detailed study.",
+    "tags": [
+      "Mars samples",
+      "Space mission",
+      "Red Planet",
+      "Space exploration"
+    ],
+    "facts": [
+      "NASA and the European Space Agency are developing plans for one of the most ambitious campaigns ever attempted in space: bringing the first samples of Mars material safely back to Earth for detailed study. The diverse set of scientifically curated samples now being collected by NASA\u2019s Mars Perseverance rover could help scientists answer the question of whether ancient life ever arose on the Red Planet. Bringing samples of Mars to Earth for future study would happen in several steps with multiple spacecraft, and in some ways, in a synchronized manner. This short animation features key moments of the Mars Sample Return campaign: from landing on Mars and securing the sample tubes to launching them off the surface and ferrying them back to Earth. Animation is contributed by NASA\u2019s Jet Propulsion Laboratory, the European Space Agency, Goddard Space Flight Center, and Marshall Space Flight Center. Learn more: ."
+    ],
+    "sources": [
+      "https://images.nasa.gov/details/JPL-20221117-MSRf-0001-MSR%20Animation%20Trailer"
+    ],
+    "nasa_id": "JPL-20221117-MSRf-0001-MSR Animation Trailer",
+    "assets": [
+      {
+        "id": "auto-mars-sample-return-bringing-mars-rock-sa-1209-v",
+        "source": "https://images.nasa.gov/details/JPL-20221117-MSRf-0001-MSR%20Animation%20Trailer",
+        "download": "https://images-assets.nasa.gov/video/JPL-20221117-MSRf-0001-MSR%20Animation%20Trailer/JPL-20221117-MSRf-0001-MSR%20Animation%20Trailer~medium.mp4",
+        "credit": "NASA/JPL",
+        "description": "Mars Sample Return: Bringing Mars Rock Samples Back to Earth",
+        "source_label": "NASA VISUALIZATION"
+      }
+    ]
+  },
+  {
+    "id": "auto-how-perseverance-drives-on-mars-1209",
+    "category": "missions-and-instruments",
+    "question": "Is this rover crossing complex terrain?",
+    "hashtags": "#Shorts #Space #m #a",
+    "summary": "Perseverance's auto-navigation system, known as AutoNav, makes 3D maps of the terrain ahead, identifies hazards, and plans a route around any obstacles.",
+    "tags": [
+      "Mars rover",
+      "Jezero Crater",
+      "AutoNav system",
+      "Space exploration"
+    ],
+    "facts": [
+      "NASA\u2019s Perseverance Mars rover is using its self-driving capabilities as it treks across Jezero Crater seeking signs of ancient life and gathering rock and soil samples for planned return to Earth. With the help of special 3D glasses, rover drivers on Earth plan routes with specific stops, but increasingly allow the rover to \"take the wheel\" and choose how it gets to those stops. Perseverance's auto-navigation system, known as AutoNav, makes 3D maps of the terrain ahead, identifies hazards, and plans a route around any obstacles without additional direction from controllers back on Earth. Now the rover can drive through these more complex terrains, which helps Perseverance achieve its science goals and break driving records. The rover is traversing from an area near its landing site, \"Octavia E. Butler Landing,\" to an area where an ancient river flowed into a body of water and deposited sediments (known as a delta). To track Perseverance's drive, visit"
+    ],
+    "sources": [
+      "https://images.nasa.gov/details/JPL-20220405-M2020f-0001-How%20Perseverance%20Drives%20on%20Mars-1080cc"
+    ],
+    "nasa_id": "JPL-20220405-M2020f-0001-How Perseverance Drives on Mars-1080cc",
+    "assets": [
+      {
+        "id": "auto-how-perseverance-drives-on-mars-1209-v",
+        "source": "https://images.nasa.gov/details/JPL-20220405-M2020f-0001-How%20Perseverance%20Drives%20on%20Mars-1080cc",
+        "download": "https://images-assets.nasa.gov/video/JPL-20220405-M2020f-0001-How%20Perseverance%20Drives%20on%20Mars-1080cc/JPL-20220405-M2020f-0001-How%20Perseverance%20Drives%20on%20Mars-1080cc~mobile.mp4",
+        "credit": "NASA/JPL",
+        "description": "How Perseverance Drives on Mars",
+        "source_label": "NASA"
+      }
+    ],
+    "follow_up_of": "Mars Dust Devil Passes Over NASA's Perseverance Rover"
+  },
+  {
+    "id": "auto-how-sunlight-pushes-asteroids-1209",
+    "category": "solar-system",
+    "question": "Does sunlight push this asteroid?",
+    "hashtags": "#Shorts #Space #s #p",
+    "summary": "When sunlight strikes a rotating asteroid, the dayside heats up; as the asteroid turns, the night side cools and releases the heat, exerting a small thrust.",
+    "tags": [
+      "asteroid Bennu",
+      "Yarkovsky effect",
+      "space science",
+      "near-Earth objects"
+    ],
+    "facts": [
+      "Near-Earth asteroids like Bennu pose a potential danger to our planet, so it's important to predict their orbits with great accuracy. Unfortunately, a phenomenon called the Yarkovsky effect can make these predictions difficult over long time periods. How does this effect work? When sunlight strikes a rotating asteroid, the dayside heats up; as the asteroid turns, the night side cools and releases the heat, exerting a small thrust that can change the asteroid's direction over time. In order to learn more about this process on asteroid Bennu, NASA is sending a spacecraft called OSIRIS-REx to make detailed observations of Bennu's shape, brightness, and surface features. These factors are thought to influence the Yarkovsky effect, and understanding how will enable scientists to better predict the orbit of Bennu and other near-Earth asteroids."
+    ],
+    "sources": [
+      "https://images.nasa.gov/details/GSFC_20150729_Yarkovsky_m11964_Effect"
+    ],
+    "nasa_id": "GSFC_20150729_Yarkovsky_m11964_Effect",
+    "assets": [
+      {
+        "id": "auto-how-sunlight-pushes-asteroids-1209-v",
+        "source": "https://images.nasa.gov/details/GSFC_20150729_Yarkovsky_m11964_Effect",
+        "download": "https://images-assets.nasa.gov/video/GSFC_20150729_Yarkovsky_m11964_Effect/GSFC_20150729_Yarkovsky_m11964_Effect~medium.mp4",
+        "credit": "NASA/GSFC",
+        "description": "How Sunlight Pushes Asteroids",
+        "source_label": "NASA"
+      }
+    ]
+  },
+  {
+    "id": "auto-the-birth-of-a-new-island-press-material-1209",
+    "category": "earth-observation",
+    "question": "Could this island exist on Mars?",
+    "hashtags": "#Shorts #Space #s #p",
+    "summary": "The newly formed Tongan island is the first island of this type to erupt and persist in the modern satellite era.",
+    "tags": [
+      "volcano",
+      "tonga",
+      "island",
+      "space"
+    ],
+    "facts": [
+      "In late December 2014, a submarine volcano in the South Pacific Kingdom of Tonga erupted, sending a violent stream of steam, ash and rock into the air. The ash plumes rose as high as 30,000 feet (9 kilometers) into the sky, diverting flights. When the ash finally settled in January 2015, a newborn island with a 400-foot (120-meter) summit nestled between two older islands \u2013 visible to satellites in space. The newly formed Tongan island, unofficially known as Hunga Tonga-Hunga Ha'apai after its neighbors, was initially projected to last a few months. Now it has a 6- to 30-year lease on life, according to a new NASA study. Hunga Tonga-Hunga Ha'apai is the first island of this type to erupt and persist in the modern satellite era, it gives scientists an unprecedented view from space of its early life and evolution. The new study offers insight into its longevity and the erosion that shapes new islands. Understanding these processes could also provide insights into similar features in other parts of the solar system, including Mars. \"Volcanic islands are some of the simplest landforms to make,\" said first author Jim Garvin, chief scientist of NASA's Goddard Space Flight Center in Greenbelt, Maryland. \"Our interest is to calculate how much the 3D landscape changes over time, particularly its volume, which has only been measured a few times at other such islands. It's the first step to understand erosion rates and processes and to decipher why it has persisted longer than most people expected.\" The Tongan island is the third \u201csurtseyan\u201d volcanic island in the last 150 years to emerge and persist for more than a few months. Surtsey is an island that began forming during a similar kind of explosive, marine eruption off the coast of Iceland in 1963. From the Tongan island\u2019s beginning, it was tracked by monthly, high-resolution satellite observations, both with optical sensors and radar, which sees through clouds. Alerted to the volcanic eruption by NASA's Rapid Response program for the Moderate Resolution Imaging Spectroradiometer (MODIS) instruments, Garvin and his colleagues directed satellites to observe the island as soon as the eruption ended. Using this imagery, the research team made three-dimensional maps of the island\u2019s topography and studied its changing coastlines and volume above sea level. The team has calculated two potential scenarios affecting its lif"
+    ],
+    "sources": [
+      "https://images.nasa.gov/details/GSFC_20171211_Tonga_m12800_NewIsland1"
+    ],
+    "nasa_id": "GSFC_20171211_Tonga_m12800_NewIsland1",
+    "assets": [
+      {
+        "id": "auto-the-birth-of-a-new-island-press-material-1209-v",
+        "source": "https://images.nasa.gov/details/GSFC_20171211_Tonga_m12800_NewIsland1",
+        "download": "https://images-assets.nasa.gov/video/GSFC_20171211_Tonga_m12800_NewIsland1/GSFC_20171211_Tonga_m12800_NewIsland1~mobile.mp4",
+        "credit": "NASA/GSFC",
+        "description": "The Birth of a New Island: Press Materials",
+        "source_label": "NASA"
+      }
+    ]
   }
 ]

@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-09",
+ "insight": "Your most successful content focuses on high-action celestial phenomena and visual spectacles like dust devils, black holes, and solar effects. Viewers show a strong preference for dynamic, transformative events over static planetary descriptions or niche biological anomalies.",
+ "ideas": [
+  {
+   "query": "Jupiter Great Red Spot",
+   "category": "solar-system",
+   "from": "Mars Dust Devil Passes Over NASA's Perseverance Rover"
+  },
+  {
+   "query": "Lunar South Pole shadows",
+   "category": "solar-system",
+   "from": "Where the Sun Never Rises on the Moon"
+  },
+  {
+   "query": "Accretion disk simulation",
+   "category": "deep-universe",
+   "from": "How a Black Hole Tears a Star Apart"
+  },
+  {
+   "query": "Aurora Borealis timelapse",
+   "category": "earth-observation",
+   "from": "Why the Northern Lights Glow Green"
+  },
+  {
+   "query": "Enceladus water geysers",
+   "category": "solar-system",
+   "from": "The Saturn Moon That Sprays Its Ocean Into Space"
+  },
+  {
+   "query": "Solar flare eruption",
+   "category": "sun",
+   "from": "Where the Sun Never Rises on the Moon"
+  },
+  {
+   "query": "Supernova explosion visual",
+   "category": "deep-universe",
+   "from": "How a Black Hole Tears a Star Apart"
+  },
+  {
+   "query": "Perseverance rover driving",
+   "category": "missions-and-instruments",
+   "from": "Mars Dust Devil Passes Over NASA's Perseverance Rover"
+  }
+ ]
+}
