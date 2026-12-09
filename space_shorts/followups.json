@@ -1,19 +1,19 @@
 {
- "date": "2026-12-09",
- "insight": "Your most successful content focuses on high-action celestial phenomena and visual spectacles like dust devils, black holes, and solar effects. Viewers show a strong preference for dynamic, transformative events over static planetary descriptions or niche biological anomalies.",
+ "date": "2026-12-10",
+ "insight": "Your most successful content focuses on high-action celestial phenomena and immediate visual spectacles, such as dust devils, black holes, and solar events. Viewers show a clear preference for dynamic cosmic processes over slow-moving geological or theoretical astronomical concepts.",
  "ideas": [
   {
-   "query": "Jupiter Great Red Spot",
+   "query": "Mars dust storm",
    "category": "solar-system",
    "from": "Mars Dust Devil Passes Over NASA's Perseverance Rover"
   },
   {
-   "query": "Lunar South Pole shadows",
+   "query": "Lunar south pole",
    "category": "solar-system",
    "from": "Where the Sun Never Rises on the Moon"
   },
   {
-   "query": "Accretion disk simulation",
+   "query": "Black hole accretion",
    "category": "deep-universe",
    "from": "How a Black Hole Tears a Star Apart"
   },
@@ -23,7 +23,12 @@
    "from": "Why the Northern Lights Glow Green"
   },
   {
-   "query": "Enceladus water geysers",
+   "query": "Enceladus water geyser",
+   "category": "solar-system",
+   "from": "The Saturn Moon That Sprays Its Ocean Into Space"
+  },
+  {
+   "query": "Jupiter Great Red Spot",
    "category": "solar-system",
    "from": "The Saturn Moon That Sprays Its Ocean Into Space"
   },
@@ -31,11 +36,6 @@
    "query": "Solar flare eruption",
    "category": "sun",
    "from": "Where the Sun Never Rises on the Moon"
-  },
-  {
-   "query": "Supernova explosion visual",
-   "category": "deep-universe",
-   "from": "How a Black Hole Tears a Star Apart"
   },
   {
    "query": "Perseverance rover driving",

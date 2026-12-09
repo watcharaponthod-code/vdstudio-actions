@@ -1306,5 +1306,65 @@
         "source_label": "NASA"
       }
     ]
+  },
+  {
+    "id": "auto-nasa-spacecraft-uncover-mystery-behind-a-1210",
+    "category": "earth-observation",
+    "question": "Is a space storm forming here?",
+    "hashtags": "#Shorts #Space #s #p",
+    "summary": "A special type of aurora, draped east-west across the night sky like a glowing pearl necklace, is helping scientists better understand the science of auroras.",
+    "tags": [
+      "aurora beads",
+      "space science",
+      "themis mission",
+      "auroral displays"
+    ],
+    "facts": [
+      "A special type of aurora, draped east-west across the night sky like a glowing pearl necklace, is helping scientists better understand the science of auroras and their powerful drivers out in space. Known as auroral beads, these lights often show up just before large auroral displays, which are caused by electrical storms in space called substorms. Until now, scientists weren\u2019t sure if auroral beads are somehow connected to other auroral displays as a phenomenon in space that precedes substorms, or if they are caused by disturbances closer to Earth\u2019s atmosphere.But powerful new computer models, combined with observations from NASA\u2019s Time History of Events and Macroscale Interactions during Substorms \u2013 THEMIS \u2013 mission, have provided the first direct evidence of the events in space that lead to the appearance of these beads, and demonstrated the important role they play in our local space environment. ||"
+    ],
+    "sources": [
+      "https://svs.gsfc.nasa.gov/13687/"
+    ],
+    "nasa_id": "svs:13687",
+    "assets": [
+      {
+        "id": "auto-nasa-spacecraft-uncover-mystery-behind-a-1210-v",
+        "source": "https://svs.gsfc.nasa.gov/13687/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a010000/a013600/a013687/13687_AuroralBeads_Twitter.mp4",
+        "credit": "NASA's Scientific Visualization Studio",
+        "description": "NASA Spacecraft Uncover Mystery Behind Auroral Beads",
+        "source_label": "NASA"
+      }
+    ]
+  },
+  {
+    "id": "auto-global-model-of-asteroid-bennu-1210",
+    "category": "solar-system",
+    "question": "Could this roughness trap a spacecraft?",
+    "hashtags": "#Shorts #Space #s #p",
+    "summary": "Bennu is made of loose material weakly clumped together by gravity, and shaped like a spinning top.",
+    "tags": [
+      "asteroid Bennu",
+      "OSIRIS-REx mission",
+      "space exploration",
+      "rocky surface"
+    ],
+    "facts": [
+      "When NASA\u2019s OSIRIS-REx spacecraft arrived at asteroid Bennu in December 2018, its close-up images confirmed what mission planners had predicted nearly two decades before: Bennu is made of loose material weakly clumped together by gravity, and shaped like a spinning top. This major validation, however, was accompanied by a major surprise. Scientists had expected Bennu\u2019s surface to consist of fine-grained material like a sandy beach, but instead OSIRIS-REx was greeted by a rugged world littered with boulders \u2013 the size of cars, the size of houses, the size of football fields. The main science goal of OSIRIS-REx is to briefly touch down on Bennu and collect a sample for return to Earth, but the asteroid\u2019s unexpected roughness could pose a hazard to the spacecraft. Areas for safely touching down are fewer and smaller than anticipated, and OSIRIS-REx will have to navigate to them with unprecedented accuracy. The 3D animations on this page were created using laser altimetry data and imagery of Bennu taken by OSIRIS-REx."
+    ],
+    "sources": [
+      "https://images.nasa.gov/details/GSFC_20200226_M4795_BennuGlobal"
+    ],
+    "nasa_id": "GSFC_20200226_M4795_BennuGlobal",
+    "assets": [
+      {
+        "id": "auto-global-model-of-asteroid-bennu-1210-v",
+        "source": "https://images.nasa.gov/details/GSFC_20200226_M4795_BennuGlobal",
+        "download": "https://images-assets.nasa.gov/video/GSFC_20200226_M4795_BennuGlobal/GSFC_20200226_M4795_BennuGlobal~medium.mp4",
+        "credit": "NASA/GSFC",
+        "description": "Global Model of Asteroid Bennu",
+        "source_label": "NASA VISUALIZATION"
+      }
+    ]
   }
 ]

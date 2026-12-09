@@ -1494,5 +1494,103 @@
         "voice": "Understanding these processes could also provide insights into similar features in other parts of the solar system, including Mars, according to the new study."
       }
     ]
+  },
+  {
+    "topic_id": "auto-nasa-spacecraft-uncover-mystery-behind-a-1210",
+    "available_from": "2026-12-10",
+    "title": "Is a space storm forming here?",
+    "scenes": [
+      {
+        "asset_id": "auto-nasa-spacecraft-uncover-mystery-behind-a-1210-v",
+        "in_point": 2.4,
+        "focus_x": 0.5,
+        "caption": "GLOWING PEARL NECKLACE",
+        "voice": "These beads signal approaching space storms. These special lights are known as auroral beads and they help us understand auroras."
+      },
+      {
+        "asset_id": "auto-nasa-spacecraft-uncover-mystery-behind-a-1210-v",
+        "in_point": 50.0,
+        "focus_x": 0.5,
+        "caption": "BEFORE THE BIG DISPLAY",
+        "voice": "These lights often show up just before large auroral displays occur. These displays are caused by electrical storms in space called substorms."
+      },
+      {
+        "asset_id": "auto-nasa-spacecraft-uncover-mystery-behind-a-1210-v",
+        "in_point": 56.8,
+        "focus_x": 0.5,
+        "caption": "A SPACE MYSTERY",
+        "voice": "Scientists were not sure if these beads are connected to other displays in space or if they are caused by disturbances closer to Earth."
+      },
+      {
+        "asset_id": "auto-nasa-spacecraft-uncover-mystery-behind-a-1210-v",
+        "in_point": 43.2,
+        "focus_x": 0.5,
+        "caption": "COMPUTER MODELS REVEAL",
+        "voice": "This animation of computer models combined with observations from the THEMIS mission has provided the first direct evidence of events in space."
+      },
+      {
+        "asset_id": "auto-nasa-spacecraft-uncover-mystery-behind-a-1210-v",
+        "in_point": 107.8,
+        "focus_x": 0.5,
+        "caption": "LEADING TO THE BEADS",
+        "voice": "These models demonstrated the important role these events play in our local space environment and how they lead to the appearance of beads."
+      },
+      {
+        "asset_id": "auto-nasa-spacecraft-uncover-mystery-behind-a-1210-v",
+        "in_point": 114.6,
+        "focus_x": 0.5,
+        "caption": "THE AURORAL BEADS",
+        "voice": "The mystery of why a glowing pearl necklace drapes east-west across the night sky is being uncovered by these new space observations."
+      }
+    ]
+  },
+  {
+    "topic_id": "auto-global-model-of-asteroid-bennu-1210",
+    "available_from": "2026-12-10",
+    "title": "Could this roughness trap a spacecraft?",
+    "scenes": [
+      {
+        "asset_id": "auto-global-model-of-asteroid-bennu-1210-v",
+        "in_point": 1.6,
+        "focus_x": 0.5,
+        "caption": "A SPINNING TOP OF ROCK",
+        "voice": "Unexpected roughness poses a real hazard. This asteroid is made of loose material that is weakly clumped together by gravity."
+      },
+      {
+        "asset_id": "auto-global-model-of-asteroid-bennu-1210-v",
+        "in_point": 8.3,
+        "focus_x": 0.5,
+        "caption": "A SURPRISING LANDSCAPE",
+        "voice": "In December 2018, the OSIRIS-REx spacecraft arrived at Bennu. Close-up images confirmed what mission planners had predicted nearly two decades before."
+      },
+      {
+        "asset_id": "auto-global-model-of-asteroid-bennu-1210-v",
+        "in_point": 15.0,
+        "focus_x": 0.5,
+        "caption": "NOT A SANDY BEACH",
+        "voice": "Scientists expected the surface to consist of fine-grained material like a sandy beach. Instead, the world was rugged and littered with boulders."
+      },
+      {
+        "asset_id": "auto-global-model-of-asteroid-bennu-1210-v",
+        "in_point": 21.7,
+        "focus_x": 0.5,
+        "caption": "MASSIVE BOULDERS",
+        "voice": "These boulders are the size of cars, the size of houses, and even the size of football fields. This is a 3D animation."
+      },
+      {
+        "asset_id": "auto-global-model-of-asteroid-bennu-1210-v",
+        "in_point": 28.5,
+        "focus_x": 0.5,
+        "caption": "A HAZARDOUS MISSION",
+        "voice": "The main science goal is to touch down and collect a sample. However, the unexpected roughness could pose a hazard to the spacecraft."
+      },
+      {
+        "asset_id": "auto-global-model-of-asteroid-bennu-1210-v",
+        "in_point": 35.2,
+        "focus_x": 0.5,
+        "caption": "NAVIGATING THE ROCKS",
+        "voice": "Safe areas are fewer and smaller than anticipated. The spacecraft must navigate with unprecedented accuracy to reach this spinning top of rock."
+      }
+    ]
   }
 ]
