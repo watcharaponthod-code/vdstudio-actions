@@ -1577,5 +1577,35 @@
         "source_label": "ESO"
       }
     ]
+  },
+  {
+    "id": "auto-nasa-s-lunar-reconnaissance-orbiter-brin-1210",
+    "category": "sun",
+    "question": "Does Earth loom over the moon?",
+    "hashtags": "#Shorts #Space #s #p",
+    "summary": "Apollo 8 crew members became the first humans to photograph the Earth rising over the moon.",
+    "tags": [
+      "Apollo 8",
+      "Lunar Reconnaissance Orbiter",
+      "Earthrise",
+      "Moon maps"
+    ],
+    "facts": [
+      "On December 24, 1968, Apollo 8 Commander Frank Borman and crew members William A. Anders and James A. Lovell, Jr. became the first humans to photograph the Earth rising over the moon. Now, the rest of us can see what it was like in a new NASA visualization that draws on richly detailed maps of the moon's surface made from data gathered by NASA's Lunar Reconnaissance Orbiter!The narration in this visualization comes from the original audio recording of the Apollo 8 astronauts. The flight time has been compressed for effect. The Earth in this visualization is not an exact duplication of what the astronauts saw but a mosaic of more recent images taken by Earth-observing satellites. Representative clouds were then layered on top of the mosaic. ||"
+    ],
+    "sources": [
+      "https://svs.gsfc.nasa.gov/10961/"
+    ],
+    "nasa_id": "svs:10961",
+    "assets": [
+      {
+        "id": "auto-nasa-s-lunar-reconnaissance-orbiter-brin-1210-v",
+        "source": "https://svs.gsfc.nasa.gov/10961/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a000000/a003900/a003936/earthrise.mp4",
+        "credit": "NASA's Scientific Visualization Studio",
+        "description": "NASA's Lunar Reconnaissance Orbiter Brings \"Earthrise\" to Everyone",
+        "source_label": "NASA VISUALIZATION"
+      }
+    ]
   }
 ]

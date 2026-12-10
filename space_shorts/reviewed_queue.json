@@ -1935,5 +1935,54 @@
         "voice": "One of the four Auxiliary Telescopes comes into view behind Yepun. These additional movable instruments feed light into the VLT Interferometer, enabling higher resolution images."
       }
     ]
+  },
+  {
+    "topic_id": "auto-nasa-s-lunar-reconnaissance-orbiter-brin-1210",
+    "available_from": "2026-12-10",
+    "title": "Does Earth loom over the moon?",
+    "scenes": [
+      {
+        "asset_id": "auto-nasa-s-lunar-reconnaissance-orbiter-brin-1210-v",
+        "in_point": 18.9,
+        "focus_x": 0.5,
+        "caption": "EARTH RISES OVER THE MOON",
+        "voice": "Earth rises from the darkness. This is a new NASA visualization of a famous sight."
+      },
+      {
+        "asset_id": "auto-nasa-s-lunar-reconnaissance-orbiter-brin-1210-v",
+        "in_point": 6.2,
+        "focus_x": 0.5,
+        "caption": "A NEW VISUALIZATION",
+        "voice": "This animation draws on richly detailed maps of the moon surface made from data gathered by the Lunar Reconnaissance Orbiter to show the view."
+      },
+      {
+        "asset_id": "auto-nasa-s-lunar-reconnaissance-orbiter-brin-1210-v",
+        "in_point": 12.6,
+        "focus_x": 0.5,
+        "caption": "HISTORIC PHOTOGRAPH",
+        "voice": "In 1968, the Apollo 8 crew became the first humans to photograph the Earth rising over the moon during their historic mission to space."
+      },
+      {
+        "asset_id": "auto-nasa-s-lunar-reconnaissance-orbiter-brin-1210-v",
+        "in_point": 0.0,
+        "focus_x": 0.5,
+        "caption": "ORIGINAL AUDIO RECORDING",
+        "voice": "The narration in this visualization comes from the original audio recording of the Apollo 8 astronauts, though the flight time is compressed for effect."
+      },
+      {
+        "asset_id": "auto-nasa-s-lunar-reconnaissance-orbiter-brin-1210-v",
+        "in_point": 25.3,
+        "focus_x": 0.5,
+        "caption": "A MOSAIC OF IMAGES",
+        "voice": "The Earth in this visualization is a mosaic of more recent images taken by Earth observing satellites with representative clouds layered on top."
+      },
+      {
+        "asset_id": "auto-nasa-s-lunar-reconnaissance-orbiter-brin-1210-v",
+        "in_point": 31.7,
+        "focus_x": 0.5,
+        "caption": "THE VIEW FROM SPACE",
+        "voice": "The Earth hangs in the black void of space above the cratered surface of the Moon, just as the Earth is beginning to rise."
+      }
+    ]
   }
 ]

@@ -234,5 +234,21 @@
  "svs:4480": "footage lasts 27s",
  "svs:20297": "footage lasts 16s",
  "hubble:heic2016a": "footage lasts 24s",
- "hubble:heic2017a": "footage lasts 25s"
+ "hubble:heic2017a": "footage lasts 25s",
+ "svs:12772": "only 0 frames without writing, faces or darkness (local check)",
+ "eso:eso2116c": "footage lasts 28s",
+ "GSFC_20200227_M13565_Nightingale": "no draft passed the gates",
+ "eso:eso1836b": "only 1 frames without writing, faces or darkness (local check)",
+ "eso:eso2117c": "footage lasts 24s",
+ "eso:eso2117b": "only 2 frames without writing, faces or darkness (local check)",
+ "eso:eso2204b": "footage lasts 25s",
+ "svs:3604": "footage lasts 33s",
+ "eso:eso2209a": "footage lasts 26s",
+ "svs:11226": "only 0 frames without writing, faces or darkness (local check)",
+ "eso:eso2208-eht-mwe": "footage lasts 10s",
+ "eso:eso2116b": "only 5 clean segments (local check)",
+ "eso:potw2210a": "footage lasts 24s",
+ "eso:eso2110g": "footage lasts 17s",
+ "eso:ann22015a": "footage lasts 26s",
+ "eso:eso2110d": "footage lasts 17s"
 }
