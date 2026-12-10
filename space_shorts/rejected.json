@@ -289,5 +289,7 @@
  "eso:eso2110f": "footage lasts 17s",
  "eso:potw2207a": "footage lasts 16s",
  "eso:eso2208-eht-mwj": "only 4 frames without writing, faces or darkness (local check)",
- "hubble:heic2301a": "footage lasts 15s"
+ "hubble:heic2301a": "footage lasts 15s",
+ "svs:11215": "only 4 frames without writing, faces or darkness (local check)",
+ "hubble:heic1307d": "only 2 frames without writing, faces or darkness (local check)"
 }
