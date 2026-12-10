@@ -255,5 +255,10 @@
  "hubble:heic1412c": "footage lasts 28s",
  "eso:eso1840f": "footage lasts 12s",
  "eso:potw1850a": "footage lasts 14s",
- "webb:CEERS1": "only 0 frames without writing, faces or darkness (local check)"
+ "webb:CEERS1": "only 0 frames without writing, faces or darkness (local check)",
+ "svs:10807": "footage lasts 25s",
+ "svs:13865": "only 2 clean segments (local check)",
+ "eso:eso2610b": "footage lasts 20s",
+ "svs:5333": "only 3 frames without writing, faces or darkness (local check)",
+ "svs:13512": "footage lasts 30s"
 }
