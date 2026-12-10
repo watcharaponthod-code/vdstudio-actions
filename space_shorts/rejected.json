@@ -281,5 +281,13 @@
  "svs:11563": "footage lasts 20s",
  "eso:eso1733m": "only 5 clean segments (local check)",
  "JPL-20210425-TECHf-0001-Ingenuity Third Flight MastcamZ Video": "no draft passed the gates",
- "eso:ann17051a": "only 0 frames without writing, faces or darkness (local check)"
+ "eso:ann17051a": "only 0 frames without writing, faces or darkness (local check)",
+ "eso:eso2215a": "only 5 clean segments (local check)",
+ "hubble:hubblecast43e": "footage lasts 31s",
+ "eso:eso2208-eht-mwc": "footage lasts 19s",
+ "hubble:heic2212b": "footage lasts 2s",
+ "eso:eso2110f": "footage lasts 17s",
+ "eso:potw2207a": "footage lasts 16s",
+ "eso:eso2208-eht-mwj": "only 4 frames without writing, faces or darkness (local check)",
+ "hubble:heic2301a": "footage lasts 15s"
 }
