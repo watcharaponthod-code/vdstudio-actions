@@ -330,5 +330,6 @@
  "eso:eso2516c": "footage lasts 20s",
  "eso:eso2509b": "only 2 frames without writing, faces or darkness (local check)",
  "eso:eso1706e": "only 3 frames without writing, faces or darkness (local check)",
- "hubble:heic1116a": "only 3 clean segments (local check)"
+ "hubble:heic1116a": "only 3 clean segments (local check)",
+ "eso:horalek-pao-2017-9": "footage lasts 8s"
 }
