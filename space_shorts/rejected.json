@@ -230,5 +230,9 @@
  "hubble:heic1001a": "footage lasts 33s",
  "hubble:heic0910i": "footage lasts 30s",
  "svs:10886": "only 4 clean segments (local check)",
- "hubble:heic0910f": "footage lasts 26s"
+ "hubble:heic0910f": "footage lasts 26s",
+ "svs:4480": "footage lasts 27s",
+ "svs:20297": "footage lasts 16s",
+ "hubble:heic2016a": "footage lasts 24s",
+ "hubble:heic2017a": "footage lasts 25s"
 }
