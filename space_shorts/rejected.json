@@ -200,5 +200,17 @@
  "svs:5038": "only 0 frames without writing, faces or darkness (local check)",
  "eso:eso1709c": "footage lasts 30s",
  "eso:eso2510c": "only 0 frames without writing, faces or darkness (local check)",
- "eso:haeussler_comet_c2024_g3b": "footage lasts 20s"
+ "eso:haeussler_comet_c2024_g3b": "footage lasts 20s",
+ "svs:5032": "only 0 frames without writing, faces or darkness (local check)",
+ "webb:weic2501a": "footage lasts 4s",
+ "eso:eso2402c": "only 2 frames without writing, faces or darkness (local check)",
+ "hubble:heic1412b": "only 0 frames without writing, faces or darkness (local check)",
+ "eso:GravityQuasarFull": "footage lasts 36s",
+ "svs:11463": "only 5 clean segments (local check)",
+ "svs:11255": "footage lasts 34s",
+ "hubble:ngc7006_4kultrahd": "footage lasts 18s",
+ "eso:eso2407b": "footage lasts 33s",
+ "hubble:heic1109b": "only 5 frames without writing, faces or darkness (local check)",
+ "hubble:tarantula-neb_4kultrahd": "footage lasts 21s",
+ "hubble:astro_bn": "footage lasts 34s"
 }
