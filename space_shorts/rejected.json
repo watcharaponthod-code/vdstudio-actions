@@ -220,5 +220,15 @@
  "GSFC_20141118_M20220_BennuLetterbox_h264": "no draft passed the gates",
  "hubble:heic2013c": "footage lasts 16s",
  "hubble:potm2602c": "footage lasts 10s",
- "svs:4966": "no draft passed the gates"
+ "svs:4966": "no draft passed the gates",
+ "hubble:heic0911a": "only 2 frames without writing, faces or darkness (local check)",
+ "svs:11422": "only 2 frames without writing, faces or darkness (local check)",
+ "webb:weic2215b": "footage lasts 2s",
+ "hubble:heic0910c": "only 5 clean segments (local check)",
+ "hubble:heic0910h": "footage lasts 21s",
+ "eso:eso1835b": "footage lasts 15s",
+ "hubble:heic1001a": "footage lasts 33s",
+ "hubble:heic0910i": "footage lasts 30s",
+ "svs:10886": "only 4 clean segments (local check)",
+ "hubble:heic0910f": "footage lasts 26s"
 }
