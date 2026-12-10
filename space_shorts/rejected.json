@@ -297,5 +297,8 @@
  "eso:eso2209b": "no draft passed the gates",
  "hubble:opo1519a": "only 1 frames without writing, faces or darkness (local check)",
  "eso:eso2203c": "footage lasts 25s",
- "hubble:heic1308a": "only 5 clean segments (local check)"
+ "hubble:heic1308a": "only 5 clean segments (local check)",
+ "eso:eso1802e": "footage lasts 19s",
+ "hubble:heic0911b": "only 4 frames without writing, faces or darkness (local check)",
+ "hubble:heic0914b": "footage lasts 28s"
 }
