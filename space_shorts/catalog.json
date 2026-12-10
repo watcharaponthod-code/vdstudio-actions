@@ -1547,5 +1547,35 @@
         "source_label": "ESO"
       }
     ]
+  },
+  {
+    "id": "auto-yepun-to-the-universe-1210",
+    "category": "cosmic-mysteries",
+    "question": "Does this star exist naturally?",
+    "hashtags": "#Shorts #Space #s #p",
+    "summary": "The bright band of the Milky Way appears to rotate overhead during this timelapse panorama footage at ESO's Very Large Telescope (VLT).",
+    "tags": [
+      "Milky Way",
+      "VLT Telescope",
+      "Adaptive Optics",
+      "Space Science"
+    ],
+    "facts": [
+      "The bright band of the Milky Way appears to rotate overhead during this timelapse panorama footage at ESO 's Very Large Telescope (VLT). This is due to Earth's rotation, and to the movement of the camera, which pans round in the direction of the telescope, eventually bringing Unit Telescope 4 (Yepun) into view. Yepun is the origin of the laser light seen cutting across the top right corner earlier in the footage, and sends up the beams to create an artificial guide star. This is part of the Adaptive Optics system designed to counteract the intereference of the Earth's atmosphere with the light reaching us from the Universe, to create sharper astronomical images. In the last few seconds of the video, one of the four Auxiliary Telescopes comes into view just behind Yepun. These additional movable instruments feed light into the VLT Interferometer, enabling even higher resolution images."
+    ],
+    "sources": [
+      "https://www.eso.org/public/videos/uhd-cm-vlt2014-3/"
+    ],
+    "nasa_id": "eso:uhd-cm-vlt2014-3",
+    "assets": [
+      {
+        "id": "auto-yepun-to-the-universe-1210-v",
+        "source": "https://www.eso.org/public/videos/uhd-cm-vlt2014-3/",
+        "download": "https://cdn.eso.org/videos/hd_and_apple/uhd-cm-vlt2014-3.m4v",
+        "credit": "ESO/C. Malin (christophmalin.com) (CC BY 4.0, cropped and edited)",
+        "description": "Yepun to the Universe",
+        "source_label": "ESO"
+      }
+    ]
   }
 ]

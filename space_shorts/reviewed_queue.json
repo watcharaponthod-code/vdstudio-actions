@@ -1886,5 +1886,54 @@
         "voice": "This arrangement indicates that the star exploded with a double detonation, which is why a star died by detonating twice."
       }
     ]
+  },
+  {
+    "topic_id": "auto-yepun-to-the-universe-1210",
+    "available_from": "2026-12-10",
+    "title": "Does this star exist naturally?",
+    "scenes": [
+      {
+        "asset_id": "auto-yepun-to-the-universe-1210-v",
+        "in_point": 0.0,
+        "focus_x": 0.5,
+        "caption": "THE MILKY WAY ROTATES",
+        "voice": "A laser creates this star. This timelapse panorama footage shows the bright band of the Milky Way appears to rotate overhead during this footage."
+      },
+      {
+        "asset_id": "auto-yepun-to-the-universe-1210-v",
+        "in_point": 5.9,
+        "focus_x": 0.5,
+        "caption": "EARTH IS SPINNING",
+        "voice": "This is due to Earth's rotation, and to the movement of the camera, which pans round in the direction of the telescope, eventually."
+      },
+      {
+        "asset_id": "auto-yepun-to-the-universe-1210-v",
+        "in_point": 12.3,
+        "focus_x": 0.5,
+        "caption": "YEPUN ENTERS VIEW",
+        "voice": "The movement brings Unit Telescope 4, Yepun, into view. Yepun is the origin of the laser light seen cutting across the top right corner."
+      },
+      {
+        "asset_id": "auto-yepun-to-the-universe-1210-v",
+        "in_point": 18.6,
+        "focus_x": 0.5,
+        "caption": "A LASER GUIDE STAR",
+        "voice": "Yepun sends up the beams to create an artificial guide star. This is part of the Adaptive Optics system designed to counteract the interference."
+      },
+      {
+        "asset_id": "auto-yepun-to-the-universe-1210-v",
+        "in_point": 25.0,
+        "focus_x": 0.5,
+        "caption": "SHARPER SPACE IMAGES",
+        "voice": "The Adaptive Optics system counteracts the interference of the Earth's atmosphere with the light reaching us from the Universe, to create sharper astronomical images."
+      },
+      {
+        "asset_id": "auto-yepun-to-the-universe-1210-v",
+        "in_point": 31.3,
+        "focus_x": 0.5,
+        "caption": "HIGHER RESOLUTION",
+        "voice": "One of the four Auxiliary Telescopes comes into view behind Yepun. These additional movable instruments feed light into the VLT Interferometer, enabling higher resolution images."
+      }
+    ]
   }
 ]
