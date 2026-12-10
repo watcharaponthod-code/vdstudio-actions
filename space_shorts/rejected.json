@@ -300,5 +300,11 @@
  "hubble:heic1308a": "only 5 clean segments (local check)",
  "eso:eso1802e": "footage lasts 19s",
  "hubble:heic0911b": "only 4 frames without writing, faces or darkness (local check)",
- "hubble:heic0914b": "footage lasts 28s"
+ "hubble:heic0914b": "footage lasts 28s",
+ "eso:eso2514a": "no draft passed the gates",
+ "eso:eso1733f": "only 5 clean segments (local check)",
+ "eso:eso2516d": "footage lasts 28s",
+ "svs:13860": "footage lasts 16s",
+ "eso:eso2513a": "only 3 clean segments (local check)",
+ "svs:5136": "footage lasts 33s"
 }
