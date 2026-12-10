@@ -260,5 +260,11 @@
  "svs:13865": "only 2 clean segments (local check)",
  "eso:eso2610b": "footage lasts 20s",
  "svs:5333": "only 3 frames without writing, faces or darkness (local check)",
- "svs:13512": "footage lasts 30s"
+ "svs:13512": "footage lasts 30s",
+ "svs:4969": "only 5 frames without writing, faces or darkness (local check)",
+ "svs:5092": "footage lasts 30s",
+ "svs:10139": "footage lasts 7s",
+ "hubble:potw2432a": "footage lasts 30s",
+ "svs:20338": "footage lasts 11s",
+ "hubble:heic2404a": "footage lasts 31s"
 }
