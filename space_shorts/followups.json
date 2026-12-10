@@ -1,19 +1,19 @@
 {
- "date": "2026-12-10",
- "insight": "Your most successful content focuses on high-action celestial phenomena and immediate visual spectacles, such as dust devils, black holes, and solar events. Viewers show a clear preference for dynamic cosmic processes over slow-moving geological or theoretical astronomical concepts.",
+ "date": "2026-12-11",
+ "insight": "Your most successful content focuses on high-action celestial phenomena and direct interactions between space missions and planetary surfaces. Viewers show a clear preference for dramatic events like dust devils, black hole destruction, and extreme lunar environments over abstract astronomical concepts.",
  "ideas": [
   {
-   "query": "Mars dust storm",
+   "query": "Jupiter Great Red Spot",
    "category": "solar-system",
    "from": "Mars Dust Devil Passes Over NASA's Perseverance Rover"
   },
   {
-   "query": "Lunar south pole",
+   "query": "Lunar South Pole shadows",
    "category": "solar-system",
    "from": "Where the Sun Never Rises on the Moon"
   },
   {
-   "query": "Black hole accretion",
+   "query": "Supermassive black hole accretion",
    "category": "deep-universe",
    "from": "How a Black Hole Tears a Star Apart"
   },
@@ -28,19 +28,19 @@
    "from": "The Saturn Moon That Sprays Its Ocean Into Space"
   },
   {
-   "query": "Jupiter Great Red Spot",
-   "category": "solar-system",
-   "from": "The Saturn Moon That Sprays Its Ocean Into Space"
+   "query": "Deep sea hydrothermal vent",
+   "category": "earth-observation",
+   "from": "How an Octopus Helped Test a Deep-Sea Robot's Camera"
   },
   {
-   "query": "Solar flare eruption",
-   "category": "sun",
-   "from": "Where the Sun Never Rises on the Moon"
-  },
-  {
-   "query": "Perseverance rover driving",
+   "query": "Voyager 1 interstellar space",
    "category": "missions-and-instruments",
-   "from": "Mars Dust Devil Passes Over NASA's Perseverance Rover"
+   "from": "How an Alien Would Read Voyager's Golden Record"
+  },
+  {
+   "query": "Olympus Mons eruption simulation",
+   "category": "solar-system",
+   "from": "How This Volcano Shot Lava 200 Meters Into the Air"
   }
  ]
 }
