@@ -1607,5 +1607,35 @@
         "source_label": "NASA VISUALIZATION"
       }
     ]
+  },
+  {
+    "id": "auto-the-science-of-dragonfly-1210",
+    "category": "solar-system",
+    "question": "Does Titan hold life?",
+    "hashtags": "#Shorts #Space #s #p",
+    "summary": "Dragonfly's suite of science instruments will investigate the chemistry and habitability of Titan.",
+    "tags": [
+      "Titan moon",
+      "Dragonfly mission",
+      "Space exploration",
+      "Chemistry study"
+    ],
+    "facts": [
+      "Dragonfly\u2019s suite of science instruments will investigate the chemistry and habitability of Titan.Universal Production Music: \u201cClediss\u201d by Thomas Stempfle and Tom Sue, \u201cDownloading Landscapes\u201d by Andrew Michael Britton and David Stephen GoldsmithWatch this video on the NASA Goddard YouTube channel.Complete transcript available. || DragonflySciencePreview_print.jpg (1024x576) [96.9 KB] || DragonflySciencePreview.jpg (3840x2160) [637.4 KB] || DragonflySciencePreview_searchweb.png (320x180) [72.4 KB] || DragonflySciencePreview_thm.png (80x40) [5.5 KB] || TWITTER_720_13562_Dragonfly_Science_MASTER_twitter_720.mp4 (1280x720) [27.2 MB] || 13562_Dragonfly_Science_MASTER.webm (960x540) [46.9 MB] || FACEBOOK_720_13562_Dragonfly_Science_MASTER_facebook_720.mp4 (1280x720) [145.8 MB] || 13562_Dragonfly_Science_CAPTIONS.en_US.srt [3.4 KB] || 13562_Dragonfly_Science_CAPTIONS.en_US.vtt [3.4 KB] || 13562_Dragonfly_Science_4K_Small.mp4 (3840x2160) [363.0 MB] || 13562_Dragonfly_Science_YouTube.mp4 (3840x2160) [2.7 GB] || 13562_Dragonfly_Science_MASTER.mov (3840x2160) [16.6 GB] ||"
+    ],
+    "sources": [
+      "https://svs.gsfc.nasa.gov/13562/"
+    ],
+    "nasa_id": "svs:13562",
+    "assets": [
+      {
+        "id": "auto-the-science-of-dragonfly-1210-v",
+        "source": "https://svs.gsfc.nasa.gov/13562/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a010000/a013500/a013562/TWITTER_720_13562_Dragonfly_Science_MASTER_twitter_720.mp4",
+        "credit": "NASA's Scientific Visualization Studio",
+        "description": "The Science of Dragonfly",
+        "source_label": "NASA"
+      }
+    ]
   }
 ]

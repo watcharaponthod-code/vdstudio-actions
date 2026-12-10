@@ -277,5 +277,9 @@
  "eso:eso2315b": "only 4 frames without writing, faces or darkness (local check)",
  "svs:4222": "only 2 frames without writing, faces or darkness (local check)",
  "eso:eso2318b": "footage lasts 14s",
- "eso:eso1735b": "footage lasts 18s"
+ "eso:eso1735b": "footage lasts 18s",
+ "svs:11563": "footage lasts 20s",
+ "eso:eso1733m": "only 5 clean segments (local check)",
+ "JPL-20210425-TECHf-0001-Ingenuity Third Flight MastcamZ Video": "no draft passed the gates",
+ "eso:ann17051a": "only 0 frames without writing, faces or darkness (local check)"
 }

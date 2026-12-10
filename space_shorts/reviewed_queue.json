@@ -1984,5 +1984,54 @@
         "voice": "The Earth hangs in the black void of space above the cratered surface of the Moon, just as the Earth is beginning to rise."
       }
     ]
+  },
+  {
+    "topic_id": "auto-the-science-of-dragonfly-1210",
+    "available_from": "2026-12-10",
+    "title": "Does Titan hold life?",
+    "scenes": [
+      {
+        "asset_id": "auto-the-science-of-dragonfly-1210-v",
+        "in_point": 8.9,
+        "focus_x": 0.5,
+        "caption": "A DRONE IN THE SKY",
+        "voice": "A drone descends toward Titan. This mission will investigate the chemistry of the moon Titan."
+      },
+      {
+        "asset_id": "auto-the-science-of-dragonfly-1210-v",
+        "in_point": 15.6,
+        "focus_x": 0.5,
+        "caption": "SANDY DESERT DUNES",
+        "voice": "This animation shows an aerial view of a vast, sandy desert landscape with dunes. The mission aims to study the habitability of Titan."
+      },
+      {
+        "asset_id": "auto-the-science-of-dragonfly-1210-v",
+        "in_point": 2.1,
+        "focus_x": 0.5,
+        "caption": "YELLOWISH CLOUDS",
+        "voice": "A blurry, yellowish landscape of dunes or clouds stretches out. A suite of science instruments will be used to investigate this distant world."
+      },
+      {
+        "asset_id": "auto-the-science-of-dragonfly-1210-v",
+        "in_point": 22.4,
+        "focus_x": 0.5,
+        "caption": "MECHANICAL PARTS",
+        "voice": "A close-up view shows a mechanical part of a rover on a sandy surface. These tools are part of the Dragonfly science suite."
+      },
+      {
+        "asset_id": "auto-the-science-of-dragonfly-1210-v",
+        "in_point": 49.5,
+        "focus_x": 0.5,
+        "caption": "PARTICLES IN A TUBE",
+        "voice": "Small dark particles are inside a curved, thin tube. This equipment will help investigate the chemistry and habitability of the moon Titan."
+      },
+      {
+        "asset_id": "auto-the-science-of-dragonfly-1210-v",
+        "in_point": 63.0,
+        "focus_x": 0.5,
+        "caption": "SILVER CYLINDERS",
+        "voice": "Several silver, cylindrical objects are lined up in a row. This mission will see a white drone-like device hanging from a thin cable."
+      }
+    ]
   }
 ]
