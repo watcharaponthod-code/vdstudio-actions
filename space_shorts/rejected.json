@@ -362,5 +362,8 @@
  "hubble:heic1715b": "footage lasts 13s",
  "eso:eso2510b": "only 3 frames without writing, faces or darkness (local check)",
  "eso:ALMA16-MW14mm": "footage lasts 8s",
- "eso:eso2520b": "footage lasts 30s"
+ "eso:eso2520b": "footage lasts 30s",
+ "eso:eso2115b": "only 3 frames without writing, faces or darkness (local check)",
+ "eso:eso2213b": "footage lasts 23s",
+ "eso:eso2201a": "footage lasts 25s"
 }
