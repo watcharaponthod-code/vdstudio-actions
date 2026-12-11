@@ -1,6 +1,6 @@
 {
- "date": "2026-12-11",
- "insight": "Your most successful content focuses on high-action celestial phenomena and direct interactions between space missions and planetary surfaces. Viewers show a clear preference for dramatic events like dust devils, black hole destruction, and extreme lunar environments over abstract astronomical concepts.",
+ "date": "2026-12-12",
+ "insight": "The most watched videos focus heavily on dramatic celestial phenomena and high-action planetary events, such as dust devils, black holes, and solar activity. Conversely, niche astronomical mechanics and slow-moving planetary processes receive significantly less engagement.",
  "ideas": [
   {
    "query": "Jupiter Great Red Spot",
@@ -18,8 +18,8 @@
    "from": "How a Black Hole Tears a Star Apart"
   },
   {
-   "query": "Aurora Borealis timelapse",
-   "category": "earth-observation",
+   "query": "Solar flare aurora",
+   "category": "sun",
    "from": "Why the Northern Lights Glow Green"
   },
   {
@@ -38,7 +38,7 @@
    "from": "How an Alien Would Read Voyager's Golden Record"
   },
   {
-   "query": "Olympus Mons eruption simulation",
+   "query": "Olympus Mons eruption",
    "category": "solar-system",
    "from": "How This Volcano Shot Lava 200 Meters Into the Air"
   }
