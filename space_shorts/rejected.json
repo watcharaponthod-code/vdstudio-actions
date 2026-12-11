@@ -352,5 +352,6 @@
  "eso:uhd-cm-alma-osf1": "footage lasts 16s",
  "eso:potw2631a": "footage lasts 20s",
  "eso:eso1804b": "no draft passed the gates",
- "eso:eso2418c": "only 2 frames without writing, faces or darkness (local check)"
+ "eso:eso2418c": "only 2 frames without writing, faces or darkness (local check)",
+ "svs:11804": "footage lasts 27s"
 }
