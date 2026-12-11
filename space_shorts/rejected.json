@@ -359,5 +359,6 @@
  "eso:eso2612c": "only 2 frames without writing, faces or darkness (local check)",
  "hubble:opo1729b": "footage lasts 10s",
  "hubble:heic2303a": "only 3 frames without writing, faces or darkness (local check)",
- "hubble:heic1715b": "footage lasts 13s"
+ "hubble:heic1715b": "footage lasts 13s",
+ "eso:eso2510b": "only 3 frames without writing, faces or darkness (local check)"
 }
