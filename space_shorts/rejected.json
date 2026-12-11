@@ -337,5 +337,6 @@
  "svs:5196": "only 4 frames without writing, faces or darkness (local check)",
  "svs:13926": "footage lasts 20s",
  "eso:potw2612a": "only 0 frames without writing, faces or darkness (local check)",
- "eso:haeussler_comet_c2024_g3a": "footage lasts 20s"
+ "eso:haeussler_comet_c2024_g3a": "footage lasts 20s",
+ "hubble:potw1720a": "footage lasts 30s"
 }
