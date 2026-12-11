@@ -2033,5 +2033,54 @@
         "voice": "Several silver, cylindrical objects are lined up in a row. This mission will see a white drone-like device hanging from a thin cable."
       }
     ]
+  },
+  {
+    "topic_id": "auto-osiris-rex-sheds-light-on-hazardous-aste-1211",
+    "available_from": "2026-12-11",
+    "title": "Will Bennu strike Earth?",
+    "scenes": [
+      {
+        "asset_id": "auto-osiris-rex-sheds-light-on-hazardous-aste-1211-v",
+        "in_point": 29.6,
+        "focus_x": 0.5,
+        "caption": "A ROCKY BODY IN SPACE",
+        "voice": "An asteroid drifts near our orbit. This asteroid is Bennu, and its future impact hazard is being studied right now."
+      },
+      {
+        "asset_id": "auto-osiris-rex-sheds-light-on-hazardous-aste-1211-v",
+        "in_point": 36.4,
+        "focus_x": 0.5,
+        "caption": "TRACKING THE PATH",
+        "voice": "Pink wavy arrows point towards the asteroid. This animation shows how we are improving our understanding of the potential hazard from Bennu."
+      },
+      {
+        "asset_id": "auto-osiris-rex-sheds-light-on-hazardous-aste-1211-v",
+        "in_point": 43.3,
+        "focus_x": 0.5,
+        "caption": "LOST IN THE VOID",
+        "voice": "A single asteroid is shown floating in the dark void of space. It remains a subject of intense study for our planetary defense."
+      },
+      {
+        "asset_id": "auto-osiris-rex-sheds-light-on-hazardous-aste-1211-v",
+        "in_point": 53.5,
+        "focus_x": 0.5,
+        "caption": "THE SOLAR SYSTEM",
+        "voice": "An illustration shows a large yellow sun and a blue planet. These objects exist within the same solar system as the asteroid Bennu."
+      },
+      {
+        "asset_id": "auto-osiris-rex-sheds-light-on-hazardous-aste-1211-v",
+        "in_point": 60.4,
+        "focus_x": 0.5,
+        "caption": "ORBITING IN SPACE",
+        "voice": "A small purple object orbits a blue planet in this illustration. Understanding these orbits helps us assess the impact hazard of Bennu."
+      },
+      {
+        "asset_id": "auto-osiris-rex-sheds-light-on-hazardous-aste-1211-v",
+        "in_point": 22.8,
+        "focus_x": 0.5,
+        "caption": "A GLOWING GRID",
+        "voice": "A blue globe sits atop a green glowing grid. This data helps us understand if a cratered, rocky celestial body is a hazard."
+      }
+    ]
   }
 ]
