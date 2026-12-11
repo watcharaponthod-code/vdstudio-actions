@@ -333,5 +333,9 @@
  "hubble:heic1116a": "only 3 clean segments (local check)",
  "eso:horalek-pao-2017-9": "footage lasts 8s",
  "hubble:heic1003b": "footage lasts 30s",
- "svs:13623": "footage lasts 7s"
+ "svs:13623": "footage lasts 7s",
+ "svs:5196": "only 4 frames without writing, faces or darkness (local check)",
+ "svs:13926": "footage lasts 20s",
+ "eso:potw2612a": "only 0 frames without writing, faces or darkness (local check)",
+ "eso:haeussler_comet_c2024_g3a": "footage lasts 20s"
 }
