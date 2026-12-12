@@ -257,5 +257,12 @@
   "category": "earth-observation",
   "views": 14,
   "age_hours": 48
+ },
+ "VA8AyvaZYgk": {
+  "topic_id": "auto-global-model-of-asteroid-bennu-1210",
+  "title": "Could this roughness trap a spacecraft?",
+  "category": "solar-system",
+  "views": 112,
+  "age_hours": 48
  }
 }
