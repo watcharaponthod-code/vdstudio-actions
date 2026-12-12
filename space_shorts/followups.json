@@ -1,25 +1,25 @@
 {
- "date": "2026-12-12",
- "insight": "The most watched videos focus heavily on dramatic celestial phenomena and high-action planetary events, such as dust devils, black holes, and solar activity. Conversely, niche astronomical mechanics and slow-moving planetary processes receive significantly less engagement.",
+ "date": "2026-12-13",
+ "insight": "The most watched content focuses on dramatic cosmic phenomena and planetary exploration, specifically involving Mars, the Moon, and black holes. There is a clear preference for high-action celestial events over speculative 'what if' questions or technical rover observations.",
  "ideas": [
   {
-   "query": "Jupiter Great Red Spot",
+   "query": "Mars dust storm",
    "category": "solar-system",
    "from": "Mars Dust Devil Passes Over NASA's Perseverance Rover"
   },
   {
-   "query": "Lunar South Pole shadows",
+   "query": "Lunar eclipse shadows",
    "category": "solar-system",
    "from": "Where the Sun Never Rises on the Moon"
   },
   {
-   "query": "Supermassive black hole accretion",
+   "query": "Black hole accretion disk",
    "category": "deep-universe",
    "from": "How a Black Hole Tears a Star Apart"
   },
   {
-   "query": "Solar flare aurora",
-   "category": "sun",
+   "query": "Aurora Borealis timelapse",
+   "category": "earth-observation",
    "from": "Why the Northern Lights Glow Green"
   },
   {
@@ -28,18 +28,18 @@
    "from": "The Saturn Moon That Sprays Its Ocean Into Space"
   },
   {
-   "query": "Deep sea hydrothermal vent",
+   "query": "Deep sea submersible",
    "category": "earth-observation",
    "from": "How an Octopus Helped Test a Deep-Sea Robot's Camera"
   },
   {
-   "query": "Voyager 1 interstellar space",
+   "query": "Voyager spacecraft flight",
    "category": "missions-and-instruments",
    "from": "How an Alien Would Read Voyager's Golden Record"
   },
   {
-   "query": "Olympus Mons eruption",
-   "category": "solar-system",
+   "query": "Volcanic eruption lava",
+   "category": "earth-observation",
    "from": "How This Volcano Shot Lava 200 Meters Into the Air"
   }
  ]
