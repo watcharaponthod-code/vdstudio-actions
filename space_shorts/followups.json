@@ -1,6 +1,6 @@
 {
- "date": "2026-12-14",
- "insight": "The most watched content focuses heavily on dramatic celestial phenomena and planetary exploration, specifically involving Mars, the Moon, and black holes. High engagement is driven by visual spectacles like dust devils, solar effects, and cosmic destruction rather than speculative questions.",
+ "date": "2026-12-15",
+ "insight": "The most watched content focuses heavily on dramatic celestial phenomena and planetary exploration, specifically involving Mars, the Moon, and black holes. High engagement is driven by visual spectacles like dust devils, solar activity, and extreme cosmic events.",
  "ideas": [
   {
    "query": "Mars dust storm",
@@ -8,12 +8,12 @@
    "from": "Mars Dust Devil Passes Over NASA's Perseverance Rover"
   },
   {
-   "query": "Lunar south pole crater",
+   "query": "Lunar south pole",
    "category": "solar-system",
    "from": "Where the Sun Never Rises on the Moon"
   },
   {
-   "query": "Black hole accretion disk",
+   "query": "Black hole accretion",
    "category": "deep-universe",
    "from": "How a Black Hole Tears a Star Apart"
   },
@@ -33,14 +33,14 @@
    "from": "How an Alien Would Read Voyager's Golden Record"
   },
   {
-   "query": "Solar flare eruption",
-   "category": "sun",
-   "from": "Where the Sun Never Rises on the Moon"
-  },
-  {
    "query": "Perseverance rover driving",
    "category": "missions-and-instruments",
    "from": "Mars Dust Devil Passes Over NASA's Perseverance Rover"
+  },
+  {
+   "query": "Solar flare eruption",
+   "category": "sun",
+   "from": "Where the Sun Never Rises on the Moon"
   }
  ]
 }
