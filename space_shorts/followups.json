@@ -1,46 +1,46 @@
 {
- "date": "2026-12-17",
- "insight": "The most watched videos focus on dramatic celestial phenomena and active planetary exploration, particularly involving Mars and extreme cosmic events. Content centered on specific, high-action visual events like dust devils or black holes significantly outperforms abstract or speculative questions.",
+ "date": "2026-12-18",
+ "insight": "The most watched videos focus heavily on dramatic celestial phenomena and planetary exploration, specifically involving Mars, the Moon, and black holes. Content centered on extreme physical processes or specific planetary missions significantly outperforms general observational questions.",
  "ideas": [
   {
-   "query": "Perseverance rover driving",
-   "category": "missions-and-instruments",
+   "query": "Jupiter Great Red Spot",
+   "category": "solar-system",
    "from": "Mars Dust Devil Passes Over NASA's Perseverance Rover"
   },
   {
-   "query": "Lunar south pole shadow",
+   "query": "Lunar South Pole crater",
    "category": "solar-system",
    "from": "Where the Sun Never Rises on the Moon"
   },
   {
-   "query": "Black hole accretion disk",
+   "query": "Supermassive black hole accretion",
    "category": "deep-universe",
    "from": "How a Black Hole Tears a Star Apart"
   },
   {
-   "query": "Aurora borealis timelapse",
-   "category": "earth-observation",
+   "query": "Solar flare aurora effect",
+   "category": "sun",
    "from": "Why the Northern Lights Glow Green"
   },
   {
-   "query": "Enceladus water geyser",
+   "query": "Enceladus water geyser plume",
    "category": "solar-system",
    "from": "The Saturn Moon That Sprays Its Ocean Into Space"
   },
   {
-   "query": "Deep sea submersible camera",
-   "category": "earth-observation",
-   "from": "How an Octopus Helped Test a Deep-Sea Robot's Camera"
+   "query": "James Webb deep field",
+   "category": "deep-universe",
+   "from": "How a Black Hole Tears a Star Apart"
   },
   {
-   "query": "Voyager spacecraft spinning",
+   "query": "Perseverance rover sample collection",
    "category": "missions-and-instruments",
-   "from": "How an Alien Would Read Voyager's Golden Record"
+   "from": "Mars Dust Devil Passes Over NASA's Perseverance Rover"
   },
   {
-   "query": "Volcanic eruption lava",
-   "category": "earth-observation",
-   "from": "How This Volcano Shot Lava 200 Meters Into the Air"
+   "query": "Sun solar wind particles",
+   "category": "sun",
+   "from": "Where the Sun Never Rises on the Moon"
   }
  ]
 }
