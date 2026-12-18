@@ -1,6 +1,6 @@
 {
- "date": "2026-12-18",
- "insight": "The most watched videos focus heavily on dramatic celestial phenomena and planetary exploration, specifically involving Mars, the Moon, and black holes. Content centered on extreme physical processes or specific planetary missions significantly outperforms general observational questions.",
+ "date": "2026-12-19",
+ "insight": "The most watched videos focus on high-action celestial phenomena and specific planetary exploration, such as dust devils, black holes, and solar events. Content that poses direct questions or lacks a strong visual hook appears to struggle significantly with engagement.",
  "ideas": [
   {
    "query": "Jupiter Great Red Spot",
@@ -8,7 +8,7 @@
    "from": "Mars Dust Devil Passes Over NASA's Perseverance Rover"
   },
   {
-   "query": "Lunar South Pole crater",
+   "query": "Lunar South Pole shadows",
    "category": "solar-system",
    "from": "Where the Sun Never Rises on the Moon"
   },
@@ -18,29 +18,29 @@
    "from": "How a Black Hole Tears a Star Apart"
   },
   {
-   "query": "Solar flare aurora effect",
-   "category": "sun",
+   "query": "Aurora Borealis timelapse",
+   "category": "earth-observation",
    "from": "Why the Northern Lights Glow Green"
   },
   {
-   "query": "Enceladus water geyser plume",
+   "query": "Enceladus water geyser",
    "category": "solar-system",
    "from": "The Saturn Moon That Sprays Its Ocean Into Space"
   },
   {
-   "query": "James Webb deep field",
-   "category": "deep-universe",
-   "from": "How a Black Hole Tears a Star Apart"
+   "query": "Deep sea hydrothermal vent",
+   "category": "earth-observation",
+   "from": "How an Octopus Helped Test a Deep-Sea Robot's Camera"
   },
   {
-   "query": "Perseverance rover sample collection",
+   "query": "Voyager 1 interstellar space",
    "category": "missions-and-instruments",
-   "from": "Mars Dust Devil Passes Over NASA's Perseverance Rover"
+   "from": "How an Alien Would Read Voyager's Golden Record"
   },
   {
-   "query": "Sun solar wind particles",
-   "category": "sun",
-   "from": "Where the Sun Never Rises on the Moon"
+   "query": "Olympus Mons eruption simulation",
+   "category": "solar-system",
+   "from": "How This Volcano Shot Lava 200 Meters Into the Air"
   }
  ]
 }
