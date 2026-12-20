@@ -1,6 +1,6 @@
 {
- "date": "2026-12-20",
- "insight": "The most watched content focuses heavily on dramatic celestial phenomena and active planetary exploration, particularly involving Mars and extreme cosmic events. High engagement is driven by visual spectacles like dust devils, black holes, and solar-system mysteries rather than abstract or speculative questions.",
+ "date": "2026-12-21",
+ "insight": "The most watched content focuses on dramatic celestial phenomena and planetary exploration, particularly involving Mars and extreme cosmic events. High engagement is driven by visual spectacles like dust devils, black holes, and solar mysteries rather than abstract questions.",
  "ideas": [
   {
    "query": "Mars dust storm",
@@ -8,7 +8,7 @@
    "from": "Mars Dust Devil Passes Over NASA's Perseverance Rover"
   },
   {
-   "query": "Lunar south pole shadow",
+   "query": "Lunar south pole crater",
    "category": "solar-system",
    "from": "Where the Sun Never Rises on the Moon"
   },
@@ -18,7 +18,7 @@
    "from": "How a Black Hole Tears a Star Apart"
   },
   {
-   "query": "Aurora borealis timelapse",
+   "query": "Aurora Borealis timelapse",
    "category": "earth-observation",
    "from": "Why the Northern Lights Glow Green"
   },
@@ -33,13 +33,13 @@
    "from": "How an Octopus Helped Test a Deep-Sea Robot's Camera"
   },
   {
-   "query": "Voyager spacecraft golden record",
+   "query": "Voyager spacecraft gold record",
    "category": "missions-and-instruments",
    "from": "How an Alien Would Read Voyager's Golden Record"
   },
   {
-   "query": "Volcanic eruption lava",
-   "category": "earth-observation",
+   "query": "Olympus Mons volcano Mars",
+   "category": "solar-system",
    "from": "How This Volcano Shot Lava 200 Meters Into the Air"
   }
  ]
