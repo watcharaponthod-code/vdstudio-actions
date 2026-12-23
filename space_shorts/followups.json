@@ -1,25 +1,20 @@
 {
- "date": "2026-12-23",
- "insight": "The most watched content focuses heavily on high-action celestial phenomena and planetary exploration, particularly involving Mars and extreme cosmic events. Videos centered on specific, dramatic visual occurrences like dust devils or black holes significantly outperform abstract or speculative questions.",
+ "date": "2026-12-24",
+ "insight": "The most watched content focuses heavily on dramatic celestial phenomena and planetary exploration, specifically involving Mars, the Moon, and black holes. There is a clear preference for high-action cosmic events over abstract or speculative questions.",
  "ideas": [
   {
-   "query": "Mars dust storm",
+   "query": "Jupiter Great Red Spot",
+   "category": "solar-system",
+   "from": "How a Black Hole Tears a Star Apart"
+  },
+  {
+   "query": "Mars rover dust storm",
    "category": "solar-system",
    "from": "Mars Dust Devil Passes Over NASA's Perseverance Rover"
   },
   {
-   "query": "Lunar south pole crater",
-   "category": "solar-system",
-   "from": "Where the Sun Never Rises on the Moon"
-  },
-  {
-   "query": "Black hole accretion disk",
-   "category": "deep-universe",
-   "from": "How a Black Hole Tears a Star Apart"
-  },
-  {
-   "query": "Aurora Borealis timelapse",
-   "category": "earth-observation",
+   "query": "Solar flare eruption",
+   "category": "sun",
    "from": "Why the Northern Lights Glow Green"
   },
   {
@@ -28,19 +23,24 @@
    "from": "The Saturn Moon That Sprays Its Ocean Into Space"
   },
   {
-   "query": "Deep sea submersible footage",
-   "category": "earth-observation",
-   "from": "How an Octopus Helped Test a Deep-Sea Robot's Camera"
+   "query": "Lunar south pole crater",
+   "category": "solar-system",
+   "from": "Where the Sun Never Rises on the Moon"
   },
   {
-   "query": "Voyager spacecraft animation",
+   "query": "Supernova remnant nebula",
+   "category": "deep-universe",
+   "from": "How a Black Hole Tears a Star Apart"
+  },
+  {
+   "query": "Voyager spacecraft trajectory",
    "category": "missions-and-instruments",
    "from": "How an Alien Would Read Voyager's Golden Record"
   },
   {
-   "query": "Volcanic eruption lava",
-   "category": "earth-observation",
-   "from": "How This Volcano Shot Lava 200 Meters Into the Air"
+   "query": "Olympus Mons volcano Mars",
+   "category": "solar-system",
+   "from": "Mars Dust Devil Passes Over NASA's Perseverance Rover"
   }
  ]
 }
