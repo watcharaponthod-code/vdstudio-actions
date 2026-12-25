@@ -1,6 +1,6 @@
 {
- "date": "2026-12-25",
- "insight": "Your most watched content focuses heavily on dramatic celestial phenomena and planetary exploration, particularly involving Mars and extreme cosmic events. There is a clear preference for high-action visuals like dust devils, black holes, and volcanic eruptions over abstract or speculative questions.",
+ "date": "2026-12-26",
+ "insight": "The most watched content focuses heavily on dramatic celestial phenomena and planetary exploration, specifically involving Mars and extreme cosmic events. Viewers show a clear preference for high-action visuals like dust devils, black holes, and solar dynamics over abstract or speculative questions.",
  "ideas": [
   {
    "query": "Mars dust storm",
@@ -33,12 +33,12 @@
    "from": "How an Octopus Helped Test a Deep-Sea Robot's Camera"
   },
   {
-   "query": "Voyager spacecraft flight",
+   "query": "Voyager spacecraft telemetry",
    "category": "missions-and-instruments",
    "from": "How an Alien Would Read Voyager's Golden Record"
   },
   {
-   "query": "Olympus Mons eruption",
+   "query": "Olympus Mons eruption simulation",
    "category": "solar-system",
    "from": "How This Volcano Shot Lava 200 Meters Into the Air"
   }
