@@ -1,25 +1,25 @@
 {
- "date": "2026-12-26",
- "insight": "The most watched content focuses heavily on dramatic celestial phenomena and planetary exploration, specifically involving Mars and extreme cosmic events. Viewers show a clear preference for high-action visuals like dust devils, black holes, and solar dynamics over abstract or speculative questions.",
+ "date": "2026-12-27",
+ "insight": "The most watched content focuses heavily on high-action celestial phenomena and planetary exploration, particularly involving Mars and extreme cosmic events. Videos featuring direct observations of space objects or dramatic physical processes significantly outperform abstract or speculative questions.",
  "ideas": [
   {
-   "query": "Mars dust storm",
+   "query": "Jupiter Great Red Spot",
    "category": "solar-system",
    "from": "Mars Dust Devil Passes Over NASA's Perseverance Rover"
   },
   {
-   "query": "Lunar south pole crater",
+   "query": "Lunar South Pole crater",
    "category": "solar-system",
    "from": "Where the Sun Never Rises on the Moon"
   },
   {
-   "query": "Black hole accretion disk",
+   "query": "Supermassive black hole accretion",
    "category": "deep-universe",
    "from": "How a Black Hole Tears a Star Apart"
   },
   {
-   "query": "Aurora Borealis timelapse",
-   "category": "earth-observation",
+   "query": "Solar wind aurora",
+   "category": "sun",
    "from": "Why the Northern Lights Glow Green"
   },
   {
@@ -28,19 +28,19 @@
    "from": "The Saturn Moon That Sprays Its Ocean Into Space"
   },
   {
-   "query": "Deep sea hydrothermal vent",
-   "category": "earth-observation",
-   "from": "How an Octopus Helped Test a Deep-Sea Robot's Camera"
+   "query": "James Webb deep field",
+   "category": "deep-universe",
+   "from": "How a Black Hole Tears a Star Apart"
   },
   {
-   "query": "Voyager spacecraft telemetry",
+   "query": "Mars Curiosity rover descent",
    "category": "missions-and-instruments",
-   "from": "How an Alien Would Read Voyager's Golden Record"
+   "from": "Mars Dust Devil Passes Over NASA's Perseverance Rover"
   },
   {
-   "query": "Olympus Mons eruption simulation",
-   "category": "solar-system",
-   "from": "How This Volcano Shot Lava 200 Meters Into the Air"
+   "query": "Solar flare eruption",
+   "category": "sun",
+   "from": "Where the Sun Never Rises on the Moon"
   }
  ]
 }
