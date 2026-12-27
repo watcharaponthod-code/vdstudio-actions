@@ -1,25 +1,25 @@
 {
- "date": "2026-12-27",
- "insight": "The most watched content focuses heavily on high-action celestial phenomena and planetary exploration, particularly involving Mars and extreme cosmic events. Videos featuring direct observations of space objects or dramatic physical processes significantly outperform abstract or speculative questions.",
+ "date": "2026-12-28",
+ "insight": "The most watched content focuses heavily on dramatic celestial phenomena and active planetary exploration, particularly regarding Mars and extreme cosmic events. There is a clear preference for high-action topics like dust devils, black holes, and solar effects over abstract or speculative questions.",
  "ideas": [
   {
-   "query": "Jupiter Great Red Spot",
+   "query": "Mars dust storm",
    "category": "solar-system",
    "from": "Mars Dust Devil Passes Over NASA's Perseverance Rover"
   },
   {
-   "query": "Lunar South Pole crater",
+   "query": "Lunar south pole crater",
    "category": "solar-system",
    "from": "Where the Sun Never Rises on the Moon"
   },
   {
-   "query": "Supermassive black hole accretion",
+   "query": "Black hole accretion disk",
    "category": "deep-universe",
    "from": "How a Black Hole Tears a Star Apart"
   },
   {
-   "query": "Solar wind aurora",
-   "category": "sun",
+   "query": "Aurora Borealis timelapse",
+   "category": "earth-observation",
    "from": "Why the Northern Lights Glow Green"
   },
   {
@@ -28,19 +28,19 @@
    "from": "The Saturn Moon That Sprays Its Ocean Into Space"
   },
   {
-   "query": "James Webb deep field",
-   "category": "deep-universe",
-   "from": "How a Black Hole Tears a Star Apart"
+   "query": "Deep sea submersible footage",
+   "category": "earth-observation",
+   "from": "How an Octopus Helped Test a Deep-Sea Robot's Camera"
   },
   {
-   "query": "Mars Curiosity rover descent",
+   "query": "Voyager spacecraft telemetry",
    "category": "missions-and-instruments",
-   "from": "Mars Dust Devil Passes Over NASA's Perseverance Rover"
+   "from": "How an Alien Would Read Voyager's Golden Record"
   },
   {
-   "query": "Solar flare eruption",
-   "category": "sun",
-   "from": "Where the Sun Never Rises on the Moon"
+   "query": "Olympus Mons eruption animation",
+   "category": "solar-system",
+   "from": "How This Volcano Shot Lava 200 Meters Into the Air"
   }
  ]
 }
