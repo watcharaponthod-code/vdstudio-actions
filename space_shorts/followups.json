@@ -1,14 +1,14 @@
 {
- "date": "2026-12-28",
- "insight": "The most watched content focuses heavily on dramatic celestial phenomena and active planetary exploration, particularly regarding Mars and extreme cosmic events. There is a clear preference for high-action topics like dust devils, black holes, and solar effects over abstract or speculative questions.",
+ "date": "2026-12-29",
+ "insight": "The most watched content focuses heavily on dramatic celestial phenomena and active planetary exploration, particularly involving Mars and extreme cosmic events. There is a clear preference for 'how' and 'why' questions regarding visible, high-action space occurrences.",
  "ideas": [
   {
-   "query": "Mars dust storm",
-   "category": "solar-system",
+   "query": "Perseverance rover driving",
+   "category": "missions-and-instruments",
    "from": "Mars Dust Devil Passes Over NASA's Perseverance Rover"
   },
   {
-   "query": "Lunar south pole crater",
+   "query": "Lunar south pole shadows",
    "category": "solar-system",
    "from": "Where the Sun Never Rises on the Moon"
   },
@@ -18,7 +18,7 @@
    "from": "How a Black Hole Tears a Star Apart"
   },
   {
-   "query": "Aurora Borealis timelapse",
+   "query": "Aurora borealis timelapse",
    "category": "earth-observation",
    "from": "Why the Northern Lights Glow Green"
   },
@@ -33,12 +33,12 @@
    "from": "How an Octopus Helped Test a Deep-Sea Robot's Camera"
   },
   {
-   "query": "Voyager spacecraft telemetry",
+   "query": "Voyager spacecraft golden record",
    "category": "missions-and-instruments",
    "from": "How an Alien Would Read Voyager's Golden Record"
   },
   {
-   "query": "Olympus Mons eruption animation",
+   "query": "Olympus Mons eruption simulation",
    "category": "solar-system",
    "from": "How This Volcano Shot Lava 200 Meters Into the Air"
   }
