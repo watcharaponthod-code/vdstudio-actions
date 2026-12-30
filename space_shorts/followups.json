@@ -1,6 +1,6 @@
 {
- "date": "2026-12-30",
- "insight": "The most watched content focuses heavily on dramatic celestial phenomena and planetary exploration, specifically involving Mars, the Moon, and black holes. High engagement is driven by active processes like dust devils, solar effects, and extreme cosmic destruction.",
+ "date": "2026-12-31",
+ "insight": "The most watched content focuses heavily on high-action celestial phenomena and planetary exploration, specifically involving Mars and extreme cosmic events. There is a clear preference for dynamic processes like dust devils, black holes, and solar interactions over abstract or speculative questions.",
  "ideas": [
   {
    "query": "Mars dust storm",
@@ -8,7 +8,7 @@
    "from": "Mars Dust Devil Passes Over NASA's Perseverance Rover"
   },
   {
-   "query": "Lunar south pole crater",
+   "query": "Lunar south pole shadow",
    "category": "solar-system",
    "from": "Where the Sun Never Rises on the Moon"
   },
@@ -28,19 +28,19 @@
    "from": "The Saturn Moon That Sprays Its Ocean Into Space"
   },
   {
-   "query": "Deep sea submersible footage",
-   "category": "missions-and-instruments",
+   "query": "Deep sea hydrothermal vent",
+   "category": "earth-observation",
    "from": "How an Octopus Helped Test a Deep-Sea Robot's Camera"
   },
   {
-   "query": "Voyager spacecraft telemetry",
+   "query": "Voyager spacecraft flight",
    "category": "missions-and-instruments",
    "from": "How an Alien Would Read Voyager's Golden Record"
   },
   {
-   "query": "Solar flare eruption",
-   "category": "sun",
-   "from": "Where the Sun Never Rises on the Moon"
+   "query": "Volcanic eruption lava",
+   "category": "earth-observation",
+   "from": "How This Volcano Shot Lava 200 Meters Into the Air"
   }
  ]
 }
